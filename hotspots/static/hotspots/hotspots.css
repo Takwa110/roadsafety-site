@@ -1,0 +1,63 @@
+/* Axe 6 : hotspots et patrouilles (complète risque_vehicule/route.css) */
+.carte { height: 580px; border-radius: 10px; overflow: hidden; background: #dfe5ea; }
+.carte-cadre { padding: 8px; }
+.carte-et-liste { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: start; }
+
+.classement { list-style: none; margin: 0; padding: 0; }
+.classement li { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; padding: 9px 0;
+                 border-bottom: 1px solid var(--trait); cursor: pointer; }
+.classement li:last-child { border-bottom: 0; }
+.classement li:hover .lieu { text-decoration: underline; }
+.classement .rang { grid-row: span 2; background: var(--mortel); color: #fff; font-weight: 900; border-radius: 6px;
+                    display: grid; place-items: center; height: 30px; padding-top: 2px; }
+.classement .lieu { font-weight: 800; }
+.classement .chiffres { color: var(--encre-2); font-size: .9rem; }
+
+.defilable { overflow-x: auto; }
+.chaleur { border-collapse: separate; border-spacing: 2px; width: 100%; min-width: 640px; font-size: .78rem; }
+.chaleur th { color: var(--encre-2); font-weight: 700; padding: 2px; }
+.chaleur tbody th { text-align: right; padding-right: 8px; font-size: .85rem; }
+.chaleur td { height: 30px; border-radius: 3px;
+              background: color-mix(in srgb, var(--mortel) calc(var(--p) * 1%), #f3f4f1); }
+.legende-chaleur { display: flex; gap: 10px; align-items: center; justify-content: flex-end; margin-top: 10px;
+                   font-size: .85rem; color: var(--encre-2); }
+.legende-chaleur .degrade { width: 140px; height: 10px; border-radius: 5px;
+                            background: linear-gradient(90deg, #f3f4f1, var(--mortel)); }
+
+.reglage { display: grid; grid-template-columns: auto 1fr 56px; gap: 16px; align-items: center; margin-bottom: 16px; }
+.reglage label { font-weight: 800; }
+.reglage output { font-weight: 900; font-size: 1.5rem; text-align: right; font-variant-numeric: tabular-nums; }
+.stats-patrouilles { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+.stats-patrouilles > div { background: var(--bitume); color: #c9cdd2; border-radius: 10px; padding: 16px 18px;
+                           display: grid; gap: 2px; }
+.stats-patrouilles .grand { color: var(--jaune-route); font-size: 2.2rem; font-weight: 900; line-height: 1.1;
+                            font-variant-numeric: tabular-nums; }
+#table-plan tr.cache { display: none; }
+#carte-patrouilles { height: 340px; }
+
+.badge-patrouille { background: var(--jaune-route); color: var(--encre); border: 2px solid var(--encre);
+                    border-radius: 6px; font: 800 12px/1 var(--police); padding: 4px 5px 2px; white-space: nowrap;
+                    box-shadow: 0 2px 4px rgba(0,0,0,.3); }
+.badge-hotspot { background: var(--mortel); color: #fff; border: 2px solid #fff; border-radius: 50%;
+                 width: 24px; height: 24px; display: grid; place-items: center; font: 900 12px/1 var(--police);
+                 padding-top: 2px; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+
+.lib.code, td.code { font-family: var(--police); font-size: .85rem; word-break: break-word; }
+.ok { color: #006c10; font-weight: 900; }
+.profil-l { grid-template-columns: minmax(160px, 260px) 1fr 64px; }
+.leaflet-container { font-family: var(--police); }
+
+@media (max-width: 980px) {
+  .carte-et-liste, .stats-patrouilles { grid-template-columns: 1fr; }
+}
+.recentrer { background: #fff; border: 2px solid rgba(0,0,0,.25); border-radius: 6px; font: 700 13px/1 var(--police);
+             padding: 7px 10px 5px; cursor: pointer; }
+.recentrer:hover { background: var(--jaune-route); }
+.tuiles-claires { filter: grayscale(1) brightness(1.06) contrast(.88); }
+
+/* fond de carte : repli quand aucune tuile ne charge */
+.carte.sans-fond { background: #e9ecef; }
+.etiquette-ville span { display: inline-block; transform: translate(-50%, -50%); white-space: nowrap;
+  font: 800 12px/1 var(--police); color: #2e3135; background: rgba(255,255,255,.8); padding: 3px 5px 1px; border-radius: 4px; }
+.carte.carte-absente { display: grid; place-items: center; padding: 24px; text-align: center; color: #5b6168; }
+@media (max-width: 900px) { .carte { height: 440px; } }

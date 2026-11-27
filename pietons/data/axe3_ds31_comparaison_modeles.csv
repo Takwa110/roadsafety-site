@@ -1,0 +1,3 @@
+modèle,famille,temps (s),"F1 train (0,5)","F1 test (0,5)",seuil,F1 test (seuil),précision,rappel,accuracy,ROC-AUC,PR-AUC,écart train−test
+XGBoost (réglé),Boosting,52.9,0.834,0.832,0.779,0.841,0.809,0.875,0.941,0.966,0.896,0.002
+XGBoost (réglé) — ACP,Boosting,57.5,0.848,0.825,0.696,0.835,0.793,0.882,0.938,0.958,0.875,0.024

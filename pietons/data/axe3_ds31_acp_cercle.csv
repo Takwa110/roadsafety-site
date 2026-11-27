@@ -1,0 +1,24 @@
+variable,CP1,CP2,cos2_plan,contrib_CP1_pct,contrib_CP2_pct,type
+age_of_casualty,0.0013,-0.2907,0.0845,0.0001,3.7866,active
+casualty_imd_decile,0.1263,-0.23,0.0688,0.6322,2.3709,active
+speed_limit,0.653,-0.4597,0.6378,16.9107,9.4712,active
+log_vehicles,0.0693,-0.2481,0.0664,0.1906,2.7584,active
+is_male,0.0642,0.1166,0.0177,0.1635,0.6092,active
+is_weekend,0.0715,0.0407,0.0068,0.2027,0.0741,active
+is_dark,0.5192,0.6588,0.7036,10.6895,19.4501,active
+is_dark_unlit,0.5553,0.2544,0.3731,12.228,2.8995,active
+adverse_weather,0.3312,0.2421,0.1683,4.3499,2.6262,active
+wet_road,0.3943,0.2617,0.2239,6.1644,3.0686,active
+is_urban,-0.5288,0.3923,0.4335,11.0886,6.8959,active
+time_slot_journee,-0.3577,-0.5285,0.4073,5.0738,12.5186,active
+time_slot_nuit,0.2781,0.2286,0.1296,3.0667,2.3417,active
+time_slot_pointe_matin,-0.0664,-0.1472,0.0261,0.175,0.9708,active
+time_slot_pointe_soir,0.0733,0.2258,0.0564,0.213,2.2847,active
+time_slot_soiree,0.2756,0.4415,0.2709,3.0122,8.7368,active
+road_type_grp_bretelle,0.1131,-0.1052,0.0239,0.5074,0.4963,active
+road_type_grp_double_voie,0.4709,-0.365,0.355,8.7923,5.9717,active
+road_type_grp_rond_point,0.1454,-0.1761,0.0521,0.8383,1.3893,active
+road_type_grp_sens_unique,-0.0568,0.0383,0.0047,0.128,0.0656,active
+road_type_grp_voie_simple,-0.4834,0.4162,0.4069,9.267,7.7625,active
+junction_grp_hors_intersection,0.3988,-0.2775,0.236,6.3061,3.4512,active
+piéton (illustrative),-0.1996,0.1874,0.0749,0.0,0.0,illustrative

@@ -1,0 +1,9 @@
+code,modalite,n_victimes,n_pietons,part_pietons_pct,part_du_total_pct
+1,Beau temps,439275,78879,17.96,83.56
+2,Pluie,57605,10120,17.57,10.72
+3,Neige,1807,276,15.27,0.29
+4,"Beau temps, vent fort",4648,875,18.83,0.93
+5,"Pluie, vent fort",5324,946,17.77,1.0
+6,"Neige, vent fort",256,40,15.62,0.04
+7,Brouillard,2198,231,10.51,0.24
+8,Autre,16168,3031,18.75,3.21

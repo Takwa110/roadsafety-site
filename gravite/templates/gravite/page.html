@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+{% load static l10n %}
+{% block titre %}Gravité et prévisions{% endblock %}
+
+{% block entete %}
+<link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
+<link rel="stylesheet" href="{% static 'gravite/gravite.css' %}">
+{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>Anticiper la gravité d'un accident dès sa déclaration.</h1>
+      <p>Deux questions : un accident qu'on vient de signaler sera-t-il mortel, grave ou léger ? Et combien
+        d'accidents de chaque gravité faut-il attendre dans les douze prochains mois ?</p>
+    </div>
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Collisions analysées (2021-2025)</span><span class="dist">513 748</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Mortels attendus en 2026</span><span class="dist">{{ d.series.Mortel.tot_2026 }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Graves attendus en 2026</span><span class="dist">{{ d.series.Grave.tot_2026 }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Mortels repérés (meilleur modèle)</span><span class="dist">{{ d.modeles.0.r_mortel_pct }} %</span></div>
+    </div>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      <li><a href="#classification"><span class="num">1</span>La gravité</a></li>
+      <li><a href="#prevision"><span class="num">2</span>Les prévisions</a></li>
+      <li><a href="#methodes"><span class="num">3</span>Les méthodes</a></li>
+      <li><a href="#pipeline"><span class="num">4</span>Le pipeline</a></li>
+    </ol>
+  </nav>
+
+  <div>
+    <!-- ============ DS 1.1 ============ -->
+    <section class="chapitre" id="classification">
+      <div class="panneau-bleu"><span class="num">1</span><h2>La gravité</h2></div>
+      <p class="constat">XGBoost a la meilleure accuracy, mais ne repère que <strong>{{ xgb.r_mortel_pct }} %</strong> des accidents mortels. La régression logistique en repère {{ d.modeles.0.r_mortel_pct }} %.</p>
+      <p class="explication">Classification en trois classes (mortel, grave, léger), avec seulement les informations connues au moment de la déclaration :
+        la présence de la police sur place a été retirée. Les accidents mortels ne font que 1,5 % des cas. Un modèle qui répond presque
+        toujours « léger » obtient donc une bonne accuracy tout en ratant les accidents qui comptent le plus.</p>
+
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <div style="height: 290px"><canvas id="g-classif" aria-label="Comparaison des trois modèles de gravité"></canvas></div>
+        <div class="defilable">
+          <table class="simple">
+            <thead><tr><th>Modèle</th><th>Accuracy</th><th>Balanced accuracy</th><th>Macro-F1</th><th>Mortels repérés</th><th>Graves repérés</th></tr></thead>
+            <tbody>
+              {% for m in d.modeles %}
+              <tr class="{% if forloop.first %}retenu{% endif %}"><td>{{ m.nom }}</td><td>{{ m.acc_pct }} %</td><td>{{ m.bacc_pct }} %</td>
+                <td>{{ m.f1_pct }} %</td><td>{{ m.r_mortel_pct }} %</td><td>{{ m.r_grave_pct }} %</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="plaque-blanche">
+        <div class="bascule onglets" role="tablist" aria-label="Modèle affiché">
+          {% for c in d.confusions %}
+          <button type="button" role="tab" data-onglet="conf-{{ forloop.counter }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ c.nom }}</button>
+          {% endfor %}
+        </div>
+        {% for c in d.confusions %}
+        <div class="onglet" id="conf-{{ forloop.counter }}" {% if not forloop.first %}hidden{% endif %}>
+          <div class="deux">
+            <table class="matrice">
+              <thead><tr><th></th><th>Prédit mortel</th><th>Prédit grave</th><th>Prédit léger</th></tr></thead>
+              <tbody>
+                {% for l in c.lignes %}
+                <tr><th class="ligne" scope="row">{{ l.reel }}</th>
+                  {% for x in l.cellules %}<td style="--p: {{ x.pct }}" class="{% if x.pct >= 45 %}fonce{% endif %}">{{ x.pct }} %<small>{{ x.n }}</small></td>{% endfor %}
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+            <div class="lecture">
+              <h3>Le prix des alertes</h3>
+              <p>{{ c.nom }} déclenche <strong>{{ c.alertes }} alertes « mortel »</strong> sur 102 750 accidents de test, dont {{ c.vrais }} le sont vraiment.</p>
+              {% if c.ratio %}<p>Il faut donc traiter environ <strong>{{ c.ratio }} alertes</strong> pour trouver un accident mortel.</p>{% endif %}
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+        <p class="note">Chaque ligne fait 100 % : elle montre ce que le modèle a prédit pour les accidents réellement mortels, graves ou légers.</p>
+      </div>
+    </section>
+
+    <!-- ============ DS 1.2 ============ -->
+    <section class="chapitre" id="prevision">
+      <div class="panneau-bleu"><span class="num">2</span><h2>Les prévisions</h2></div>
+      <p class="constat" id="constat-prev">En 2026 : environ <strong>{{ d.series.Mortel.tot_2026 }} accidents mortels</strong>, contre {{ d.series.Mortel.tot_2025 }} en 2025.</p>
+      <p class="explication">Nombre mensuel de collisions par gravité, de 2021 à 2025, puis prévision des 12 mois de 2026 avec un intervalle approximatif
+        (± 1,96 fois l'erreur moyenne observée). En pointillés : ce que le modèle retenu aurait prévu pour 2025, comparé à la réalité.</p>
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Gravité affichée" id="bascule-gravite">
+          {% for g, s in d.series.items %}
+          <button type="button" data-gravite="{{ g }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ s.libelle }}</button>
+          {% endfor %}
+        </div>
+        <div style="height: 340px"><canvas id="g-prev" aria-label="Collisions mensuelles et prévisions"></canvas></div>
+        <div class="stats-patrouilles" style="margin: 18px 0 0">
+          <div><span class="grand" id="p-2026">{{ d.series.Mortel.tot_2026 }}</span><span id="p-2026-lib">accidents mortels prévus en 2026</span></div>
+          <div><span class="grand" id="p-modele">{{ d.series.Mortel.modele }}</span><span>modèle retenu sur la validation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Méthodes ============ -->
+    <section class="chapitre" id="methodes">
+      <div class="panneau-bleu"><span class="num">3</span><h2>Les méthodes</h2></div>
+      <p class="constat">Sur 2025, le modèle retenu se trompe en moyenne de <strong>{{ d.gains.0.mape }} %</strong> pour les mortels, {{ d.gains.1.mape }} % pour les graves et {{ d.gains.2.mape }} % pour les légers.</p>
+      <p class="explication">Cinq méthodes comparées : deux références simples (naïf saisonnier : même mois l'an dernier ; moyenne saisonnière : moyenne du même mois
+        sur les années passées) et trois modèles d'apprentissage. Le modèle est choisi sur la validation (2024), puis jugé une seule fois sur le test (2025).
+        MAE : erreur moyenne en nombre d'accidents par mois. MAPE : la même erreur, en pourcentage.</p>
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Période" data-cible-periode>
+          <button type="button" data-periode="test" aria-pressed="true">Test (2025)</button>
+          <button type="button" data-periode="validation" aria-pressed="false">Validation (2024)</button>
+        </div>
+        <div class="defilable">
+          {% for t in d.tableau_prev %}
+          <table class="simple tableau-prev" data-periode="{{ t.periode }}" {% if t.periode != "test" %}hidden{% endif %}>
+            <caption>{{ t.gravite }}</caption>
+            <thead><tr><th>Méthode</th><th>MAE</th><th>RMSE</th><th>MAPE</th><th></th></tr></thead>
+            <tbody>
+              {% for m in t.modeles %}
+              <tr class="{% if m.choisi %}retenu{% endif %}"><td>{{ m.nom }}</td><td>{{ m.mae }}</td><td>{{ m.rmse }}</td><td>{{ m.mape }} %</td>
+                <td>{% if m.choisi %}<span class="etiquette-retenu">Retenu</span>{% endif %}{% if m.meilleur and not m.choisi %}<span class="etiquette-meilleur">Plus faible erreur</span>{% endif %}</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          {% endfor %}
+        </div>
+        <p class="note">Pour les mortels, Ridge fait mieux sur le test que la moyenne saisonnière retenue : avec seulement 12 mois de validation,
+          le choix du modèle reste fragile pour une série aussi petite (environ 125 accidents mortels par mois).</p>
+      </div>
+    </section>
+
+    <!-- ============ Pipeline ============ -->
+    <section class="chapitre" id="pipeline">
+      <div class="panneau-bleu"><span class="num">4</span><h2>Le pipeline</h2></div>
+      <p class="constat">Dix étapes, toutes enregistrées dans un journal pour être reproduites.</p>
+      <ol class="pipeline">
+        {% for e in d.pipeline %}
+        <li><span class="etape-num">{{ e.etape }}</span><div><strong>{{ e.titre }}</strong><span>{{ e.detail }}</span></div></li>
+        {% endfor %}
+      </ol>
+    </section>
+  </div>
+</div>
+{{ graph|json_script:"donnees-gravite" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'gravite/gravite.js' %}"></script>
+{% endblock %}

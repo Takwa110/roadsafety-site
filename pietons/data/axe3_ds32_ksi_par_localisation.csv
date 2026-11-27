@@ -1,0 +1,6 @@
+code,modalite,n_pietons,n_ksi,taux_ksi_pct,part_du_total_pct
+chaussee_hors_traversee,Sur la chaussée sans traverser,16962,5422,31.97,18.64
+pres_passage_50m,À moins de 50 m d'un passage,5473,2008,36.69,6.9
+sur_passage,Sur un passage piéton,16082,4841,30.1,16.64
+traverse_ailleurs,Traverse ailleurs,43646,13588,31.13,46.71
+trottoir_accotement,Trottoir ou accotement,12235,3233,26.42,11.11

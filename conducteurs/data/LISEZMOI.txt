@@ -1,0 +1,5 @@
+Déjà fournis : profils_base.csv, choix_k.csv, comparaison_clustering.csv, acp_variance.csv,
+importance_xgb.csv, metriques_xgb.json, roc.csv, seuils.csv (tirés du notebook et de xgb_test_predictions.csv).
+
+À ajouter (cellule d'export de l'axe 4, dossier export_axe4) :
+profils_conducteurs.csv, manoeuvres.csv, age_sexe.csv, vehicules.csv, annees.csv, profil_manoeuvre.csv

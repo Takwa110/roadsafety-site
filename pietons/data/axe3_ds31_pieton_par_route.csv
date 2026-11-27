@@ -1,0 +1,6 @@
+code,modalite,n_victimes,n_pietons,part_pietons_pct,part_du_total_pct
+bretelle,bretelle,8905,942,10.58,1.0
+double_voie,double_voie,78862,8363,10.6,8.86
+rond_point,rond_point,30295,1763,5.82,1.87
+sens_unique,sens_unique,11472,4084,35.6,4.33
+voie_simple,voie_simple,397747,79246,19.92,83.95

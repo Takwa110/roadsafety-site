@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+{% load static l10n %}
+{% block titre %}Piétons{% endblock %}
+
+{% block entete %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
+<link rel="stylesheet" href="{% static 'police/police.css' %}">
+<link rel="stylesheet" href="{% static 'conditions/conditions.css' %}">
+<link rel="stylesheet" href="{% static 'pietons/pietons.css' %}">
+{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>Près d'un piéton heurté sur trois est tué ou gravement blessé.</h1>
+      <p>Dans quels contextes la victime d'un accident est-elle un piéton plutôt qu'un conducteur ? Qui sont les piétons blessés,
+        et lesquels risquent le plus ? Un modèle XGBoost et huit profils de piétons pour cibler la prévention.</p>
+    </div>
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Victimes analysées (2021-2025)</span><span class="dist">{{ d.n_victimes }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Dont piétons</span><span class="dist">{{ d.taux_pietons_fr }} %</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Piétons tués ou gravement blessés</span><span class="dist">{{ d.taux_ksi_fr }} %</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Score F1 du modèle (objectif 0,75)</span><span class="dist">{{ d.f1 }}</span></div>
+    </div>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      <li><a href="#qui"><span class="num">1</span>Qui est piéton ?</a></li>
+      <li><a href="#gravite"><span class="num">2</span>Quand c'est grave</a></li>
+      <li><a href="#carte"><span class="num">3</span>La carte</a></li>
+      <li><a href="#modele"><span class="num">4</span>Le modèle</a></li>
+      <li><a href="#profils"><span class="num">5</span>Les profils</a></li>
+      <li><a href="#simulateur"><span class="num">6</span>Le simulateur</a></li>
+    </ol>
+  </nav>
+
+  <div>
+    <!-- ================= DS 3.1 descriptif ================= -->
+    <section class="chapitre" id="qui">
+      <div class="panneau-bleu"><span class="num">1</span><h2>Qui est piéton ?</h2></div>
+      <p class="constat">Quand un enfant est blessé sur la route, c'est un piéton <strong>{{ d.enfants }}&nbsp;% du temps</strong>.</p>
+      <p class="explication">Part des piétons parmi toutes les victimes (DS 3.1), selon une caractéristique. La ligne pointillée marque la moyenne :
+        {{ d.taux_pietons_fr }} % des victimes sont des piétons. Choisissez une caractéristique.</p>
+      <div class="plaque-blanche">
+        <div class="bascule onglets" role="group" aria-label="Caractéristique affichée" data-cible="g-ds31">
+          {% for cle, nom in vars31 %}<button type="button" data-var="{{ cle }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ nom }}</button>{% endfor %}
+        </div>
+        <div style="height: 300px; margin-top: 14px"><canvas id="g-ds31" aria-label="Part des piétons parmi les victimes"></canvas></div>
+        <p class="note">À retenir : les piétons sont surtout touchés en ville, à basse vitesse (28 % des victimes à 20 mph contre 2 % à 70 mph),
+          dans les rues à sens unique, et à 15 h, à la sortie des écoles.</p>
+      </div>
+    </section>
+
+    <!-- ================= DS 3.2 descriptif ================= -->
+    <section class="chapitre" id="gravite">
+      <div class="panneau-bleu"><span class="num">2</span><h2>Quand c'est grave</h2></div>
+      <p class="constat">Heurté à 70 mph, un piéton est tué ou gravement blessé <strong>{{ d.ksi_70 }}&nbsp;% du temps</strong>, contre {{ d.ksi_20 }} % à 20 mph.</p>
+      <p class="explication">Taux de KSI (tués ou blessés graves) parmi les piétons blessés. La ligne pointillée marque la moyenne des piétons ({{ d.taux_ksi_fr }} %).
+        La nuit sans éclairage ({{ d.ksi_noir }} % contre {{ d.ksi_jour }} % le jour) et l'âge ({{ d.seniors_ksi }} % après 65 ans) pèsent aussi.</p>
+      <div class="plaque-blanche">
+        <div class="bascule onglets" role="group" aria-label="Caractéristique affichée" data-cible="g-ds32">
+          {% for cle, nom in vars32 %}<button type="button" data-var="{{ cle }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ nom }}</button>{% endfor %}
+        </div>
+        <div style="height: 300px; margin-top: 14px"><canvas id="g-ds32" aria-label="Taux de KSI des piétons"></canvas></div>
+        <p class="note">Les vitesses peu fréquentes reposent sur peu de piétons (589 à 70 mph) : les taux restent nets mais moins précis.</p>
+      </div>
+    </section>
+
+    <!-- ================= Carte ================= -->
+    <section class="chapitre" id="carte">
+      <div class="panneau-bleu"><span class="num">3</span><h2>La carte</h2></div>
+      <p class="constat">Les piétons sont blessés dans les grandes villes ; <strong>{{ d.n_tues }}</strong> ont été tués en cinq ans.</p>
+      <p class="explication">Un cercle par carré de 0,1° : sa taille suit le nombre de piétons blessés, sa couleur leur taux de KSI.
+        Survolez un cercle pour lire aussi la part des piétons parmi les victimes. Les points noirs sont les piétons tués ;
+        {{ d.tues_65 }} % d'entre eux avaient 65 ans ou plus.</p>
+      <div class="bascule" role="group" aria-label="Couches de la carte" style="margin-bottom: 14px">
+        <button type="button" data-couche="grille" aria-pressed="true">Piétons blessés</button>
+        <button type="button" data-couche="tues" aria-pressed="true">Piétons tués</button>
+      </div>
+      <div class="carte-et-liste">
+        <div class="plaque-blanche carte-cadre">
+          <div id="carte-pietons" class="carte" role="img" aria-label="Carte des piétons blessés et tués"></div>
+          <div class="legende-chaleur"><span>20 %</span><span class="degrade"></span><span>50 % de KSI</span>
+            <span class="point-tue" aria-hidden="true"></span><span>piéton tué</span></div>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Où les victimes sont le plus souvent des piétons</h3>
+          <ol class="classement mailles bleu">
+            {% for c in d.carres_pietons %}<li data-lat="{{ c.lat }}" data-lon="{{ c.lon }}" tabindex="0"><span class="rang">{{ forloop.counter }}</span>
+              <span class="lieu">{{ c.lieu }}</span><span class="chiffres">{{ c.part }} % des victimes ({{ c.n }} piétons)</span></li>{% endfor %}
+          </ol>
+          <h3>Où leurs blessures sont les plus graves</h3>
+          <ol class="classement mailles">
+            {% for c in d.carres_ksi %}<li data-lat="{{ c.lat }}" data-lon="{{ c.lon }}" tabindex="0"><span class="rang">{{ forloop.counter }}</span>
+              <span class="lieu">{{ c.lieu }}</span><span class="chiffres">{{ c.ksi }} % de KSI ({{ c.n }} piétons)</span></li>{% endfor %}
+          </ol>
+          <p class="note">Carrés d'au moins 200 piétons blessés. Cliquez pour zoomer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DS 3.1 modèle ================= -->
+    <section class="chapitre" id="modele">
+      <div class="panneau-bleu"><span class="num">4</span><h2>Le modèle</h2></div>
+      <p class="constat">XGBoost reconnaît un piéton avec un <strong>F1 de {{ d.f1 }}</strong>, au-dessus de l'objectif de 0,75.</p>
+      <p class="explication">DS 3.1, classification binaire : la victime est-elle un piéton ou un conducteur ? Le modèle est XGBoost réglé (boosting d'arbres), testé aussi sur les composantes de l'ACP (F1 de 0,835 contre 0,841).
+        Le seuil de décision est réglé pour maximiser le F1 ({{ d.seuil }} au lieu de 0,5). Le nombre de véhicules pèse {{ d.imp_vehicules }} % de la décision :
+        un accident de piéton n'implique presque toujours qu'un seul véhicule.</p>
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <div class="defilable">
+          <table class="simple">
+            <thead><tr><th>Modèle</th><th>Famille</th><th>F1 test</th><th>Précision</th><th>Rappel</th><th>ROC-AUC</th><th>PR-AUC</th><th>Écart train-test</th><th>Temps</th></tr></thead>
+            <tbody>
+              {% for m in d.modeles %}
+              <tr class="{% if m.retenu %}retenu{% endif %}"><td>{{ m.nom }}</td><td>{{ m.famille }}</td><td>{{ m.f1_fr }}</td><td>{{ m.prec_fr }}</td>
+                <td>{{ m.rappel_fr }}</td><td>{{ m.auc_fr }}</td><td>{{ m.pr_fr }}</td><td>{{ m.ecart_fr }}</td><td>{{ m.temps }} s</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Ligne surlignée : le modèle utilisé par le simulateur. Entraîner XGBoost sur les composantes de l'ACP ne fait pas mieux
+          (F1 de 0,835 contre 0,841) et creuse l'écart entre entraînement et test (0,024 contre 0,002) : le modèle retenu travaille sur les variables d'origine.</p>
+      </div>
+      <div class="deux">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Ce qui pèse dans la décision</h3>
+          <div style="height: 320px"><canvas id="g-importance" aria-label="Importance des variables pour XGBoost"></canvas></div>
+          <p class="note">Part du gain total de XGBoost (10 premières variables) : le nombre de véhicules domine, devant la vitesse limite et l'agglomération.</p>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Cercle des corrélations (ACP, {{ d.acp_ds31.plan }} % sur le plan)</h3>
+          <div class="cercle-cadre"><canvas id="g-cercle31" aria-label="Cercle des corrélations de l'ACP DS 3.1"></canvas></div>
+          <p class="note">L'axe 1 oppose les routes rapides et la nuit à la ville. La variable « piéton » (illustrative, en rouge) est du côté de la ville.
+            Le plan ne résume que {{ d.acp_ds31.plan }} % de l'information : les variables se recoupent peu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DS 3.2 profils ================= -->
+    <section class="chapitre" id="profils">
+      <div class="panneau-bleu"><span class="num">5</span><h2>Les profils</h2></div>
+      <p class="constat">Les piétons qui <strong>marchent au bord de la route</strong> sont les plus exposés : 38 % de KSI.</p>
+      <p class="explication">DS 3.2 : K-Means sur les piétons blessés, après une ACP qui garde {{ d.variance_acp }} % de la variance. {{ d.k }} profils, classés du plus grave au moins grave.
+        Cliquez sur un profil pour le faire ressortir dans le nuage de points.</p>
+      <div class="cartes-profils pietons" role="group" aria-label="Profils de piétons">
+        {% for p in d.profils %}
+        <button type="button" class="profil" data-profil="{{ p.id }}" aria-pressed="false" style="--couleur: var(--p{{ p.id }})">
+          <span class="profil-tete"><span class="profil-num">{{ p.id }}</span><span class="profil-part">{{ p.ksi }} % KSI</span></span>
+          <strong>{{ p.titre }}</strong>
+          <span class="jauge-ksi"><span style="--w: {{ p.w }}%"></span></span>
+          {% for t in p.traits %}<span class="trait">{{ t }}</span>{% endfor %}
+          <span class="profil-pied">{{ p.part }} % des piétons · âge moyen {{ p.age }} ans</span>
+        </button>
+        {% endfor %}
+      </div>
+      <div class="deux" style="margin-top: 24px">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Les piétons sur le plan de l'ACP</h3>
+          <div class="cercle-cadre large"><canvas id="g-nuage" aria-label="Nuage des piétons sur le plan CP1-CP2, coloré par profil"></canvas></div>
+          <p class="note" id="legende-nuage">Échantillon de 3 000 piétons, coloré par profil.</p>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Pourquoi {{ d.k }} profils ?</h3>
+          <div style="height: 280px"><canvas id="g-choix-k" aria-label="Silhouette et inertie inter-classes selon k"></canvas></div>
+          <p class="note">k = {{ d.k }} donne une des meilleures silhouettes ({{ d.silhouette }}) tout en gardant des profils lisibles.
+            Une silhouette aussi basse signale des groupes qui se chevauchent : les profils décrivent des tendances, pas des cases étanches.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Simulateur ================= -->
+    <section class="chapitre" id="simulateur">
+      <div class="panneau-bleu"><span class="num">6</span><h2>Le simulateur</h2></div>
+      <p class="constat">Décrivez une victime et l'accident : <strong>piéton ou conducteur</strong>, puis son profil.</p>
+      <div class="scenarios-troncon" role="group" aria-label="Exemples">
+        {% for nom, s in scenarios %}<button type="button" class="puce-scenario" data-i="{{ forloop.counter0 }}">{{ nom }}</button>{% endfor %}
+      </div>
+      <div class="simu-police">
+        <form id="form-pietons" class="plaque-blanche" data-api="{% url 'pietons:api' %}">
+          {% csrf_token %}
+          <fieldset><legend>La victime</legend><div class="grille-simu">
+            {% for champ in victime %}{% include "pietons/champ.html" %}{% endfor %}</div></fieldset>
+          <fieldset><legend>L'accident</legend><div class="grille-simu">
+            {% for champ in contexte %}{% include "pietons/champ.html" %}{% endfor %}</div></fieldset>
+          <fieldset><legend>Si la victime est un piéton</legend><div class="grille-simu">
+            {% for champ in pieton %}{% include "pietons/champ.html" %}{% endfor %}</div></fieldset>
+        </form>
+        <div class="resultat-police" aria-live="polite">
+          <div class="cadran">
+            <h2>Probabilité que la victime soit un piéton</h2>
+            <div class="valeur" id="r-proba" style="margin-top: 8px">-</div>
+            <div class="jauge-police"><div class="rempli" id="r-barre"></div><div class="repere" style="left: {{ d.taux_pietons }}%"></div></div>
+            <p class="aide">Le trait blanc marque la moyenne ({{ d.taux_pietons_fr }} % des victimes sont des piétons).</p>
+            <div class="statut moyen" id="r-statut"><span id="r-icone" aria-hidden="true">●</span><span id="r-texte">Calcul en cours</span></div>
+          </div>
+          <div class="plaque-blanche profil-resultat" id="r-profil">
+            <p class="sur-titre">Son profil de piéton blessé</p>
+            <h3><span class="profil-num" id="r-num">-</span><span id="r-titre">-</span></h3>
+            <p class="ksi-ligne"><strong id="r-ksi">-</strong> de ce profil sont tués ou gravement blessés (moyenne {{ d.taux_ksi_fr }} %).</p>
+            <ul id="r-traits"></ul>
+          </div>
+          <p class="note">Modèle XGBoost d'Eya ({{ d.n_arbres }} arbres, seuil {{ d.seuil }}), calculé en Python pur avec son module <code>axe3_predict.py</code>.
+            Le pourcentage est recalibré pour tenir compte de la pondération des classes à l'entraînement.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+{{ graph|json_script:"donnees-pietons" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'pietons/pietons.js' %}"></script>
+{% endblock %}

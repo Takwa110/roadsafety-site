@@ -1,0 +1,15 @@
+/* Axe 1 : gravité et prévisions (complète route.css et hotspots.css) */
+.lecture { background: var(--beton); border-radius: 10px; padding: 16px 18px; align-self: start; }
+.lecture h3 { margin: 0 0 8px; }
+.lecture p { margin: 0 0 8px; }
+.tableau-prev caption { text-align: left; font-weight: 800; padding: 14px 0 4px; font-size: 1rem; }
+.etiquette-retenu { background: var(--encre); color: #fff; border-radius: 999px; padding: 2px 10px 0; font-size: .8rem; font-weight: 800; }
+.etiquette-meilleur { background: #e6f4ea; color: #0b6b1f; border-radius: 999px; padding: 2px 10px 0; font-size: .8rem; font-weight: 800; }
+.pipeline { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 4px dashed var(--bitume); }
+.pipeline li { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; padding: 10px 0 10px 16px; position: relative; }
+.pipeline li::before { content: ""; position: absolute; left: -8px; top: 20px; width: 12px; height: 12px; border-radius: 50%;
+                       background: var(--jaune-route); border: 2px solid var(--bitume); }
+.pipeline .etape-num { background: var(--bleu-autoroute); color: #fff; font-weight: 900; border-radius: 6px; text-align: center;
+                       padding: 4px 0 2px; }
+.pipeline div { display: grid; gap: 2px; }
+.pipeline div span { color: var(--encre-2); }

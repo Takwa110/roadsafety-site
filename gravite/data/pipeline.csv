@@ -1,0 +1,11 @@
+etape,titre,detail
+1,Chargement,"513 801 collisions et 44 colonnes (2021-2025)"
+2,Doublons,"0 doublon trouvé"
+3,Valeurs manquantes,"Codes -1 et 99 remplacés ; 1 colonne à 99,96 % vide supprimée ; 53 collisions sans position retirées"
+4,Imputation,"Médiane pour les nombres, valeur la plus fréquente pour les catégories : 0 manquant restant"
+5,Valeurs aberrantes,"Détection IQR (vitesse, véhicules, victimes), gardées car réelles"
+6,Transformation log,"log(1 + x) sur le nombre de véhicules et de victimes"
+7,Nouvelles variables,"Heure, week-end (25 %), nuit 22 h-6 h (11 %)"
+8,Encodage,"One-Hot + encodage fréquentiel de la force de police : 94 variables"
+9,Standardisation et ACP,"Z-score ; ACP : 42 axes par Kaiser, 54 pour 80 % de variance"
+10,Découpage,"80 % entraînement (dont 20 % de validation), 20 % test, stratifié ; présence policière retirée (inconnue à la déclaration)"

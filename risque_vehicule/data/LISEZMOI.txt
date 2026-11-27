@@ -1,0 +1,9 @@
+Copie ici les fichiers du dossier Google Drive "Projet_RoadSafety/export_django" :
+  modele_xgb.json
+  modele_meta.json
+  comparaison_modeles.csv
+  importance_variables.csv
+  risque_par_profil.csv
+  risque_par_vehicule.csv
+  risque_par_age.csv
+  risque_par_vitesse.csv

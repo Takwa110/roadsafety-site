@@ -1,0 +1,162 @@
+{% extends "risque_vehicule/base.html" %}
+{% load static l10n route_tags %}
+{% block titre %}Simulateur{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="scene" id="scene" data-zone="1" data-meteo="1" data-lumiere="1" data-nuit="0" data-chaussee="1" aria-hidden="false">
+  <div class="astre" aria-hidden="true"></div>
+  <div class="decor ville" aria-hidden="true"></div>
+  <div class="decor campagne" aria-hidden="true"></div>
+  <div class="sol" aria-hidden="true"></div>
+  <div class="route" aria-hidden="true"></div>
+  <div class="ligne-centre" aria-hidden="true"></div>
+  <div class="lampadaires" aria-hidden="true"></div>
+  <div class="vehicule" id="scene-vehicule" aria-hidden="true">🚗</div>
+  <div class="meteo pluie" aria-hidden="true"></div>
+  <div class="meteo neige" aria-hidden="true"></div>
+  <div class="meteo brouillard" aria-hidden="true"></div>
+  <div class="titre-scene">
+    <h1>Composez la situation, le modèle mesure le risque.</h1>
+    <p>Chaque réglage relance XGBoost en direct.</p>
+    <div class="scenarios" role="group" aria-label="Scénarios prêts">
+    <button type="button" data-scenario="motard">Motard, nuit, campagne</button>
+    <button type="button" data-scenario="ville">Trajet en ville</button>
+    <button type="button" data-scenario="poidslourd">Poids lourd sous la pluie</button>
+    <button type="button" data-scenario="verglas">Jeune conducteur sur verglas</button>
+  </div>
+  </div>
+
+</section>
+
+<div class="contenu simulateur">
+  <form method="post" id="form-simulateur" data-api="{% url 'risque_vehicule:api_prediction' %}" novalidate>
+    {% csrf_token %}
+    {% if form.errors %}<div class="erreur">Certaines valeurs sont invalides : {{ form.errors }}</div>{% endif %}
+
+    <div class="groupe">
+      <h2>Le véhicule</h2>
+      <div class="puces" role="radiogroup" aria-label="Type de véhicule">
+        {% for r in form.vehicle_group %}
+        <label class="puce vehicule">{{ r.tag }}<span><span class="ico" aria-hidden="true">{{ r.data.value|icone }}</span>{{ r.choice_label }}</span></label>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="groupe">
+      <h2>La route</h2>
+      <div class="champ">
+        <span class="etiquette">Limitation de vitesse (mph)</span>
+        <div class="puces" role="radiogroup" aria-label="Limitation de vitesse">
+          {% for r in form.speed_limit %}
+          <label class="puce rond-vitesse" title="{{ r.choice_label }}">{{ r.tag }}<span>{{ r.data.value }}</span></label>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Zone</span>
+        <div class="puces">{% for r in form.urban_or_rural_area %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Type de route</span>
+        <div class="puces">{% for r in form.road_type %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+    </div>
+
+    <div class="groupe">
+      <h2>Le moment et la météo</h2>
+      <div class="champ">
+        <label class="etiquette" for="{{ form.hour.id_for_label }}">Heure</label>
+        <div class="curseur">{{ form.hour }}<output id="out-hour" for="{{ form.hour.id_for_label }}">14 h</output></div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Jour</span>
+        <div class="puces">{% for r in form.day_of_week %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Luminosité</span>
+        <div class="puces">{% for r in form.light_conditions %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Météo</span>
+        <div class="puces">{% for r in form.weather_conditions %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Chaussée</span>
+        <div class="puces">{% for r in form.road_surface_conditions %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+    </div>
+
+    <div class="groupe">
+      <h2>Le conducteur</h2>
+      <div class="champ">
+        <label class="etiquette" for="{{ form.age_of_driver.id_for_label }}">Âge</label>
+        <div class="curseur">{{ form.age_of_driver }}<output id="out-age" for="{{ form.age_of_driver.id_for_label }}">38 ans</output></div>
+      </div>
+      <div class="champ">
+        <span class="etiquette">Sexe</span>
+        <div class="puces">{% for r in form.sex_of_driver %}<label class="puce">{{ r.tag }}<span>{{ r.choice_label }}</span></label>{% endfor %}</div>
+      </div>
+    </div>
+
+    <details class="groupe avance">
+      <summary>Options avancées</summary>
+      <div class="grille-av">
+        <div><label for="{{ form.engine_capacity_cc.id_for_label }}">{{ form.engine_capacity_cc.label }}</label>{{ form.engine_capacity_cc }}</div>
+        <div><label for="{{ form.fuel.id_for_label }}">{{ form.fuel.label }}</label>{{ form.fuel }}</div>
+        <div><label for="{{ form.age_of_vehicle.id_for_label }}">{{ form.age_of_vehicle.label }}</label>{{ form.age_of_vehicle }}</div>
+        <div><label for="{{ form.journey_purpose_of_driver.id_for_label }}">{{ form.journey_purpose_of_driver.label }}</label>{{ form.journey_purpose_of_driver }}</div>
+        <div><label for="{{ form.driver_imd_decile.id_for_label }}">{{ form.driver_imd_decile.label }}</label>
+          <div class="curseur">{{ form.driver_imd_decile }}<output id="out-imd" for="{{ form.driver_imd_decile.id_for_label }}">5</output></div></div>
+        <div class="case">{{ form.tow }}<label for="{{ form.tow.id_for_label }}" style="margin:0">{{ form.tow.label }}</label></div>
+      </div>
+    </details>
+
+    <noscript><button type="submit" class="bouton">Estimer le risque</button></noscript>
+  </form>
+
+  <aside class="tableau-bord" aria-live="polite">
+    <div class="cadran">
+      <h2>Risque qu'un accident soit mortel</h2>
+      <svg viewBox="0 0 320 178" role="img" aria-labelledby="cadran-desc">
+        <desc id="cadran-desc">Compteur de 0 à 3 fois la moyenne. La moyenne est marquée à 1.</desc>
+        <path d="M30 160 A130 130 0 0 1 73 63.4" fill="none" stroke="#0aac23" stroke-width="22"/>
+        <path d="M73 63.4 A130 130 0 0 1 160 30" fill="none" stroke="#fbb315" stroke-width="22"/>
+        <path d="M160 30 A130 130 0 0 1 290 160" fill="none" stroke="#dc3c3d" stroke-width="22"/>
+        <line x1="101" y1="57.8" x2="86" y2="31.8" stroke="#fff" stroke-width="3"/>
+        <text x="62" y="158" fill="#c9cdd2" font-size="13">0×</text>
+        <text x="98" y="88" fill="#fff" font-size="14" font-weight="800">1×</text>
+        <text x="205" y="84" fill="#c9cdd2" font-size="13">2×</text>
+        <text x="246" y="158" fill="#c9cdd2" font-size="13">3× et +</text>
+        <g class="aiguille" id="aiguille" style="transform: rotate(-30deg)">
+          <line x1="160" y1="160" x2="160" y2="46" stroke="#ffd200" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <circle cx="160" cy="160" r="11" fill="#ffd200"/>
+      </svg>
+      <div class="valeur" id="valeur-mortel">-</div>
+      <div class="statut moyen" id="statut"><span id="statut-icone" aria-hidden="true">●</span><span id="statut-texte">Calcul en cours</span></div>
+      <p class="aide">« 2× » veut dire : dans cette situation, un accident a deux fois plus de risques d'être mortel que la moyenne des accidents.</p>
+    </div>
+
+    <div class="classes">
+      <h3 style="margin: 0 0 6px; font-size: 1.05rem">Les trois niveaux de gravité</h3>
+      <div id="classes">
+        <div class="classe" data-classe="Faible"><span>Accident léger</span><div class="piste"><div class="rempli" style="width:33%"></div></div><span class="val">-</span></div>
+        <div class="classe" data-classe="Moyen"><span>Accident grave</span><div class="piste"><div class="rempli" style="width:33%"></div></div><span class="val">-</span></div>
+        <div class="classe" data-classe="Élevé"><span>Accident mortel</span><div class="piste"><div class="rempli" style="width:33%"></div></div><span class="val">-</span></div>
+      </div>
+      <p class="note">Le trait noir marque la moyenne (1×). Échelle de 0 à 3×.</p>
+    </div>
+
+    <div class="leviers">
+      <h3>Ce qui ferait baisser le risque</h3>
+      <ul id="leviers"><li>Réglez la situation pour voir les leviers.</li></ul>
+    </div>
+    <p class="note">Modèle XGBoost, AUC 0,66 : c'est une tendance statistique, pas une prédiction individuelle.</p>
+  </aside>
+</div>
+{{ resultat|json_script:"resultat-initial" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'risque_vehicule/simulateur.js' %}"></script>
+{% endblock %}

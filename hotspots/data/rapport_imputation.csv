@@ -1,0 +1,6 @@
+colonne,remplies,methode,exactitude_test,reference
+urban_or_rural_area,371554,modèle (HistGradientBoosting),0.812,0.667
+speed_limit,14,mode global (le modèle ne bat pas la classe majoritaire),0.601,0.697
+road_type,15129,modèle (HistGradientBoosting),0.845,0.822
+junction_detail,2617,modèle (HistGradientBoosting),0.53,0.459
+did_police_officer_attend_scene_of_accident,498527,modèle (HistGradientBoosting),0.74,0.739

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block titre %}Accueil{% endblock %}
+
+{% block contenu %}
+<section class="heros">
+  <div class="contenu accueil-heros">
+    <div>
+      <h1>Comprendre les accidents de la route britanniques pour mieux les prévenir.</h1>
+      <p>Données officielles du Department for Transport, de 1979 à 2025. Chaque membre de l'équipe a pris un axe :
+        choisissez votre direction.</p>
+    </div>
+    <nav class="panneau-direction" aria-label="Axes du projet">
+      {% for a in axes %}
+      <div class="direction">
+        <span class="route-num">{{ a.code }}</span>
+        <div class="direction-texte">
+          <strong>{{ a.titre }}</strong>
+          <span>{{ a.texte }}</span>
+          <span class="direction-liens">
+            {% for nom_url, libelle in a.liens %}<a href="{% url nom_url %}">{{ libelle }}</a>{% endfor %}
+          </span>
+        </div>
+      </div>
+      {% endfor %}
+    </nav>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+{% endblock %}

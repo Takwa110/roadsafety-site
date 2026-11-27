@@ -1,0 +1,39 @@
+{% load static %}<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}Road Safety{% endblock %} | UK Road Safety</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'risque_vehicule/route.css' %}">
+  <script src="{% static 'risque_vehicule/fond-carte.js' %}"></script>
+  {% block entete %}{% endblock %}
+</head>
+<body>
+  <header class="entete">
+    <div class="barre">
+      <a class="marque" href="{% url 'accueil' %}">
+        <span class="plaque">UK</span>
+        <span class="nom">UK Road Safety</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="{% url 'accueil' %}" class="{% if page == 'accueil' %}actif{% endif %}">Accueil</a>
+        <a href="{% url 'gravite:page' %}" class="{% if page == 'gravite' %}actif{% endif %}">Gravité</a>
+        <a href="{% url 'conditions:page' %}" class="{% if page == 'conditions' %}actif{% endif %}">Conditions</a>
+        <a href="{% url 'pietons:page' %}" class="{% if page == 'pietons' %}actif{% endif %}">Piétons</a>
+        <a href="{% url 'risque_vehicule:dashboard' %}" class="{% if page == 'dashboard' %}actif{% endif %}">Facteurs de risque</a>
+        <a href="{% url 'risque_vehicule:prediction' %}" class="{% if page == 'prediction' %}actif{% endif %}">Simulateur</a>
+        <a href="{% url 'conducteurs:page' %}" class="{% if page == 'conducteurs' %}actif{% endif %}">Conducteurs</a>
+        <a href="{% url 'hotspots:page' %}" class="{% if page == 'hotspots' %}actif{% endif %}">Hotspots</a>
+        <a href="{% url 'police:page' %}" class="{% if page == 'police' %}actif{% endif %}">Police</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    {% block contenu %}{% endblock %}
+  </main>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

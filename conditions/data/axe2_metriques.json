@@ -1,0 +1,4 @@
+{"auc_train": 0.594, "auc_test": 0.584, "n_collisions": 513801, "ksi_global_pct": 24.2, "n_test": 102761,
+ "rappel_ksi": 0.456, "precision_ksi": 0.303, "accuracy": 0.615,
+ "niveaux": [["Faible", 34050, 0.1913], ["Moyen", 34529, 0.2260], ["Eleve", 34182, 0.3088]],
+ "source": "Notebook axe2.ipynb d'Islem Korbi (sorties des cellules ACP et DS2.1)"}

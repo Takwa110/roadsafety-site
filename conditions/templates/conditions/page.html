@@ -1,0 +1,272 @@
+{% extends "base.html" %}
+{% load static l10n %}
+{% block titre %}Conditions routières{% endblock %}
+
+{% block entete %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
+<link rel="stylesheet" href="{% static 'police/police.css' %}">
+<link rel="stylesheet" href="{% static 'conditions/conditions.css' %}">
+{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>La nuit, sans éclairage, plus d'un accident sur trois est grave.</h1>
+      <p>Quelles combinaisons de route, de météo, d'éclairage et d'état de la chaussée rendent un accident plus grave ?
+        Les tests du chi², une carte et un modèle XGBoost permettent de cibler les aménagements : signalisation, éclairage, limitation de vitesse.</p>
+    </div>
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Collisions analysées (2021-2025)</span><span class="dist">{{ d.n_total }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Graves ou mortelles (KSI)</span><span class="dist">{{ d.ksi_global }} %</span></div>
+      {% if d.pire_combo %}<div class="ligne" role="listitem"><span class="dest">Nuit sans éclairage, chaussée mouillée</span><span class="dist">{{ d.pire_combo.taux }} %</span></div>{% endif %}
+      <div class="ligne" role="listitem"><span class="dest">Combinaisons significatives (DS 2.2)</span><span class="dist">{{ d.n_sig }} / {{ d.tests|length }}</span></div>
+    </div>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      <li><a href="#conditions"><span class="num">1</span>Météo et lumière</a></li>
+      <li><a href="#troncons"><span class="num">2</span>Les tronçons</a></li>
+      <li><a href="#carte"><span class="num">3</span>La carte</a></li>
+      <li><a href="#modele"><span class="num">4</span>Le modèle</a></li>
+      <li><a href="#simulateur"><span class="num">5</span>Le simulateur</a></li>
+    </ol>
+  </nav>
+
+  <div>
+    <!-- ================= DS 2.2 ================= -->
+    <section class="chapitre" id="conditions">
+      <div class="panneau-bleu"><span class="num">1</span><h2>Météo et lumière</h2></div>
+      <p class="constat">C'est <strong>l'absence d'éclairage</strong> qui aggrave le plus un accident, bien plus que la pluie.</p>
+      <p class="explication">Part des collisions graves ou mortelles (KSI) pour chaque combinaison de météo, d'éclairage et d'état de la chaussée.
+        {% if d.reference %}Référence : {{ d.reference.taux }} % par beau temps, de jour, sur chaussée sèche ({{ d.reference.n }} collisions).{% endif %}
+        Les cases vides comptent moins de 30 collisions.</p>
+
+      <div class="plaque-blanche">
+        <div class="defilable">
+          <table class="chaleur cond">
+            <caption class="sr">Taux d'accidents graves par météo, éclairage et état de la chaussée</caption>
+            <thead><tr><th scope="col">Éclairage</th><th scope="col">Chaussée</th>
+              {% for c in d.heatmap.colonnes %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead>
+            <tbody>
+              {% for l in d.heatmap.lignes %}
+              <tr class="{% if l.premier %}groupe{% endif %}">
+                {% if l.premier %}<th scope="rowgroup" rowspan="4" class="lumiere">{{ l.lumiere }}</th>{% endif %}
+                <th scope="row">{{ l.surface }}</th>
+                {% for c in l.cases %}
+                {% if c %}<td style="--p: {{ c.p }}" class="{% if c.fonce %}fonce{% endif %}" title="{{ c.titre }} : {{ c.taux }} % graves sur {{ c.n }} collisions">{{ c.taux }} %<small>{{ c.n }}</small></td>
+                {% else %}<td class="vide" title="Moins de 30 collisions">·</td>{% endif %}
+                {% endfor %}
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <div class="legende-chaleur"><span>15 %</span><span class="degrade"></span><span>45 % d'accidents graves</span></div>
+        <p class="note">Le petit chiffre sous chaque taux est le nombre de collisions. Quand il est faible (moins de 300),
+          le taux est fragile : par exemple, la case pluie, nuit sans éclairage et verglas (46 %) repose sur 59 collisions seulement.</p>
+      </div>
+
+      <div class="plaque-blanche" style="margin-top: 24px">
+        <h3 style="margin-top:0">Tests du chi² d'indépendance avec la gravité (DS 2.2)</h3>
+        <div class="defilable">
+          <table class="simple tests">
+            <thead><tr><th>Variables croisées</th><th>Modalités</th><th>χ²</th><th>ddl</th><th>p-value</th><th>V de Cramér</th><th>Significatif</th></tr></thead>
+            <tbody>
+              {% for t in d.tests %}
+              <tr class="niv-{{ t.niveau }}"><td>{{ t.nom }}</td><td>{{ t.modalites }}</td><td>{{ t.chi2 }}</td><td>{{ t.ddl }}</td>
+                <td class="pval">{{ t.p }}</td>
+                <td><span class="v-cramer"><span class="piste"><span class="rempli" style="--w: {{ t.w }}%"></span></span>{{ t.v }}</span></td>
+                <td>{% if t.sig %}<span class="ok">✓ oui</span>{% else %}non{% endif %}</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Les 7 combinaisons sont significatives (p &lt; 0,05 ; objectif : au moins 3). Mais avec un demi-million de collisions,
+          presque tout test est significatif : c'est le V de Cramér qui mesure la force du lien. Il reste faible (0,07 au maximum),
+          et l'éclairage porte l'essentiel de l'effet : seul, il donne déjà 0,063.</p>
+      </div>
+    </section>
+
+    <!-- ================= Tronçons ================= -->
+    <section class="chapitre" id="troncons">
+      <div class="panneau-bleu"><span class="num">2</span><h2>Les tronçons</h2></div>
+      <p class="constat">Sur une <strong>route à chaussée unique</strong>, la gravité monte avec la vitesse : de 20 % à 20 mph à 36 % à 60 mph.</p>
+      <p class="explication">Taux d'accidents graves selon le type de route et la limitation de vitesse (au moins 300 collisions par point).
+        Sur les voies à chaussées séparées, les deux sens sont séparés : la vitesse y pèse beaucoup moins, car les chocs frontaux y sont rares.</p>
+      <div class="plaque-blanche">
+        <div style="height: 300px"><canvas id="g-vitesse" aria-label="Taux d'accidents graves selon la limitation de vitesse, par type de route"></canvas></div>
+      </div>
+      <div class="segments-bloc">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Les tronçons-types les plus graves</h3>
+          <div class="barres segments">
+            {% for s in d.segments_haut %}
+            <div class="barre-l" title="{{ s.n_fr }} collisions"><span class="lib"><span class="limite" aria-label="{{ s.vitesse }} mph">{{ s.vitesse }}</span>{{ s.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ s.w }}%"></div></div><span class="val">{{ s.taux_fr }} %</span></div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Les moins graves</h3>
+          <div class="barres segments sur">
+            {% for s in d.segments_bas %}
+            <div class="barre-l" title="{{ s.n_fr }} collisions"><span class="lib"><span class="limite" aria-label="{{ s.vitesse }} mph">{{ s.vitesse }}</span>{{ s.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ s.w }}%"></div></div><span class="val">{{ s.taux_fr }} %</span></div>
+            {% endfor %}
+          </div>
+          <p class="note">Le panneau rond indique la limitation en mph. Ronds-points et bretelles ralentissent tout le monde :
+            les chocs y sont fréquents, mais rarement graves.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Carte ================= -->
+    <section class="chapitre" id="carte">
+      <div class="panneau-bleu"><span class="num">3</span><h2>La carte</h2></div>
+      <p class="constat">Les accidents les plus graves ont lieu loin des villes : <strong>{{ d.londres }}&nbsp;%</strong> à Londres, plus de 40 % autour de Glasgow et dans le nord de l'Écosse.</p>
+      <p class="explication">Part des collisions graves ou mortelles par maille de 0,1° (environ 11 km), sur {{ d.n_mailles }} mailles d'au moins 30 collisions.
+        En ville, les accidents sont nombreux mais lents ; à la campagne, ils sont rares mais violents. Une partie de l'écart entre régions
+        vient aussi de la façon dont chaque force de police enregistre la gravité.</p>
+      <div class="bascule" role="group" aria-label="Ce que montre la carte" style="margin-bottom: 14px">
+        <button type="button" data-vue="taux" aria-pressed="true">Taux d'accidents graves</button>
+        <button type="button" data-vue="nombre" aria-pressed="false">Nombre de collisions</button>
+      </div>
+      <div class="carte-et-liste">
+        <div class="plaque-blanche carte-cadre">
+          <div id="carte-conditions" class="carte" role="img" aria-label="Carte du taux d'accidents graves par maille"></div>
+          <div class="legende-chaleur" id="legende-carte"><span>10 %</span><span class="degrade"></span><span>50 %</span></div>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Mailles les plus graves</h3>
+          <ol class="classement mailles">
+            {% for m in d.mailles_haut %}<li data-lat="{{ m.lat }}" data-lon="{{ m.lon }}" tabindex="0"><span class="rang">{{ forloop.counter }}</span>
+              <span class="lieu">{{ m.lieu }}</span><span class="chiffres">{{ m.taux }} % graves sur {{ m.n }} collisions</span></li>{% endfor %}
+          </ol>
+          <h3>Les moins graves</h3>
+          <ol class="classement mailles sur">
+            {% for m in d.mailles_bas %}<li data-lat="{{ m.lat }}" data-lon="{{ m.lon }}" tabindex="0"><span class="rang">{{ forloop.counter }}</span>
+              <span class="lieu">{{ m.lieu }}</span><span class="chiffres">{{ m.taux }} % graves sur {{ m.n }} collisions</span></li>{% endfor %}
+          </ol>
+          <p class="note">Mailles d'au moins 300 collisions. Cliquez pour zoomer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DS 2.1 ================= -->
+    <section class="chapitre" id="modele">
+      <div class="panneau-bleu"><span class="num">4</span><h2>Le modèle</h2></div>
+      <p class="constat">Le modèle classe bien les tronçons : <strong>{{ d.niveaux.0.taux }}&nbsp;%</strong> d'accidents graves en risque Faible, {{ d.niveaux.2.taux }} % en Élevé.</p>
+      <p class="explication">DS 2.1 : XGBoost (300 arbres) apprend si une collision est grave à partir des seules conditions connues avant l'accident :
+        infrastructure, météo, éclairage, chaussée. Le nombre de véhicules et de victimes est exclu, car on ne le connaît pas à l'avance.
+        La probabilité est découpée en trois parts égales (terciles) : Faible sous {{ d.seuils.moyen }}, Élevé à partir de {{ d.seuils.eleve }}.
+        L'AUC de test vaut {{ d.auc }} (entraînement {{ d.auc_train }}) : les conditions de la route expliquent une partie seulement de la gravité,
+        le reste tient au conducteur, au véhicule et au choc.</p>
+
+      <div class="deux">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Accidents graves observés par niveau prédit</h3>
+          <div class="barres niveaux">
+            {% for n in d.niveaux %}
+            <div class="barre-l" title="{{ n.n }} collisions du jeu de test"><span class="lib"><span class="pastille {{ n.cle }}" aria-hidden="true"></span>{{ n.nom }}</span>
+              <div class="piste"><div class="rempli {{ n.cle }}" style="--w: {{ n.w }}%"></div></div><span class="val">{{ n.taux }} %</span></div>
+            {% endfor %}
+          </div>
+          <p class="note">Jeu de test : {{ d.n_test }} collisions jamais vues à l'entraînement. Le taux grimpe de Faible à Élevé : le classement est utile,
+            même si le modèle ne repère que {{ d.rappel }} % des accidents graves au seuil 0,5.</p>
+        </div>
+        <div class="plaque-blanche">
+          <div class="tete-bloc">
+            <h3 style="margin:0">Ce qui pèse dans la décision</h3>
+            <div class="bascule petite" role="group" aria-label="Détail de l'importance">
+              <button type="button" data-imp="groupe" aria-pressed="true">Par variable</button>
+              <button type="button" data-imp="fine" aria-pressed="false">Par modalité</button>
+            </div>
+          </div>
+          <div class="barres importance" id="imp-groupe">
+            {% for l in d.importance %}<div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ l.w }}%"></div></div><span class="val">{{ l.valeur }} %</span></div>{% endfor %}
+          </div>
+          <div class="barres importance" id="imp-fine" hidden>
+            {% for l in d.importance_fine %}<div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ l.w }}%"></div></div><span class="val">{{ l.valeur }} %</span></div>{% endfor %}
+          </div>
+          <p class="note">Part du gain total de XGBoost. Ville ou campagne et type de route expliquent à eux seuls 60 % des décisions.</p>
+        </div>
+      </div>
+
+      {% if d.acp %}
+      <div class="deux" style="margin-top: 24px">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">ACP : combien d'axes garder ?</h3>
+          <div style="height: 260px"><canvas id="g-eboulis" aria-label="Valeurs propres et variance cumulée"></canvas></div>
+          <p class="note">{{ d.acp.kaiser }} axes ont une valeur propre supérieure à 1 (Kaiser) ; il en faut {{ d.acp.a80 }} pour atteindre 80 % de variance.
+            Les 13 variables construites par Islem se recoupent peu.</p>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Cercle des corrélations (PC1 × PC2, {{ d.acp.plan }} %)</h3>
+          <div class="cercle-cadre"><canvas id="g-cercle" aria-label="Cercle des corrélations des variables sur les deux premiers axes"></canvas></div>
+          <p class="note">PC1 ({{ d.acp.pc1 }} %) oppose les routes rapides de campagne aux intersections urbaines.
+            PC2 ({{ d.acp.pc2 }} %) sépare la météo et la chaussée dégradées (en haut) de la vitesse et de la campagne (en bas).</p>
+        </div>
+      </div>
+      {% endif %}
+    </section>
+
+    <!-- ================= Simulateur ================= -->
+    <section class="chapitre" id="simulateur">
+      <div class="panneau-bleu"><span class="num">5</span><h2>Le simulateur</h2></div>
+      <p class="constat">Décrivez un tronçon et ses conditions : le modèle d'Islem donne son <strong>niveau de risque</strong>.</p>
+      <div class="scenarios-troncon" role="group" aria-label="Exemples de tronçons">
+        {% for nom, s in scenarios %}<button type="button" class="puce-scenario" data-i="{{ forloop.counter0 }}">{{ nom }}</button>{% endfor %}
+      </div>
+      <div class="simu-police">
+        <form id="form-conditions" class="plaque-blanche" data-api="{% url 'conditions:api' %}">
+          {% csrf_token %}
+          <div class="grille-simu">
+            {% for c in champs %}
+            <label class="champ-simu"><span>{{ c.libelle }}</span>
+              <select name="{{ c.nom }}">
+                {% for v, lib in c.options %}<option value="{{ v }}" {% if v == c.defaut %}selected{% endif %}>{{ lib }}</option>{% endfor %}
+              </select>
+            </label>
+            {% endfor %}
+          </div>
+        </form>
+        <div class="resultat-police" aria-live="polite">
+          <div class="cadran">
+            <h2>Niveau de risque du tronçon</h2>
+            <div class="triangle" id="c-triangle" data-niveau="moyen"><span id="c-niveau">…</span></div>
+            <div class="echelle" aria-hidden="true">
+              <span class="z faible">Faible</span><span class="z moyen">Moyen</span><span class="z eleve">Élevé</span>
+              <span class="curseur-niv" id="c-curseur"></span>
+            </div>
+            <p class="phrase" id="c-phrase">Calcul en cours</p>
+            <p class="aide" id="c-brut"></p>
+          </div>
+          <div class="leviers plaque-blanche">
+            <h3>Ce qui ferait baisser le risque</h3>
+            <ul id="c-leviers"><li class="rien">Calcul en cours</li></ul>
+          </div>
+          <p class="note">Le niveau suit les seuils d'Islem sur la probabilité brute du modèle (Faible &lt; {{ d.seuils.moyen }} ≤ Moyen &lt; {{ d.seuils.eleve }} ≤ Élevé).
+            Le pourcentage affiché est recalibré pour tenir compte de la pondération des classes à l'entraînement. Calcul vérifié sur les 20 exemples d'Islem (écart inférieur à 10⁻⁶).</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+{{ graph|json_script:"donnees-conditions" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'conditions/conditions.js' %}"></script>
+{% endblock %}

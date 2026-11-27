@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+{% load static l10n %}
+{% block titre %}Conducteurs à risque{% endblock %}
+
+{% block entete %}
+<link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
+<link rel="stylesheet" href="{% static 'conducteurs/conducteurs.css' %}">
+{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>Qui dérape, qui quitte la route ?</h1>
+      <p>Sur 15,9 millions de véhicules accidentés depuis 1979 : les manœuvres qui finissent en dérapage ou en sortie
+        de route, et les profils de conducteurs à cibler en priorité par les campagnes de prévention.</p>
+    </div>
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Véhicules analysés</span><span class="dist">15,9 M</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Ont dérapé ou se sont retournés</span><span class="dist">{{ d.xgb.base }} %</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Profils de conducteurs</span><span class="dist">{{ d.profils|length }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Modèle de dérapage (AUC)</span><span class="dist">{{ d.xgb.auc }}</span></div>
+    </div>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      <li><a href="#profils"><span class="num">1</span>Les profils</a></li>
+      <li><a href="#manoeuvres"><span class="num">2</span>Les manœuvres</a></li>
+      <li><a href="#conducteurs"><span class="num">3</span>Les conducteurs</a></li>
+      <li><a href="#modele"><span class="num">4</span>Le modèle</a></li>
+      <li><a href="#prevention"><span class="num">5</span>La prévention</a></li>
+    </ol>
+  </nav>
+
+  <div>
+    <!-- ============ DS 4.2 : profils ============ -->
+    <section class="chapitre" id="profils">
+      <div class="panneau-bleu"><span class="num">1</span><h2>Les profils</h2></div>
+      {% if d.profil_cible %}
+      <p class="constat">Les <strong>{{ d.profil_cible.nom|lower }}</strong> dérapent dans {{ d.profil_cible.d_fr }} % des accidents et quittent la route dans {{ d.profil_cible.s_fr }} %.</p>
+      {% else %}
+      <p class="constat">Quatre profils de conducteurs se dégagent : <strong>l'âge du conducteur et celui du véhicule</strong> les séparent.</p>
+      {% endif %}
+      <p class="explication">Apprentissage non supervisé. 14 variables du véhicule et du conducteur sont encodées (113 colonnes),
+        réduites par ACP (SVD tronquée, 4 composantes), puis regroupées par K-means. Le DBSCAN a aussi été testé, mais il
+        laisse 6 % des conducteurs sans profil : le K-means est retenu pour pouvoir classer tout le monde.</p>
+
+      <div class="profils-conducteurs">
+        {% for p in d.profils %}
+        <article class="fiche">
+          <header><span class="fiche-num">{{ p.id }}</span><h3>{{ p.nom }}</h3><span class="fiche-part">{{ p.part }} %</span></header>
+          <dl>
+            <div><dt>Âge moyen</dt><dd>{{ p.age }} ans</dd></div>
+            <div><dt>Âge du véhicule</dt><dd>{{ p.age_vehicule }} ans</dd></div>
+            <div><dt>Cylindrée</dt><dd>{{ p.cc }} cm³</dd></div>
+            <div><dt>Hommes</dt><dd>{{ p.hommes }} %</dd></div>
+            <div><dt>Véhicule le plus fréquent</dt><dd>{{ p.vehicule }}</dd></div>
+            <div><dt>Carburant</dt><dd>{{ p.carburant }} ({{ p.carburant_pct }} %)</dd></div>
+          </dl>
+          {% if p.derapage is not None %}
+          <div class="fiche-taux">
+            <div><span class="grand rouge">{{ p.d_fr }} %</span><span>dérapent</span></div>
+            <div><span class="grand bleu">{{ p.s_fr }} %</span><span>quittent la route</span></div>
+          </div>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+      {% if not d.profil_cible %}
+      <p class="note attente">Les taux de dérapage et de sortie de route par profil s'afficheront ici dès que le fichier
+        <code>profils_conducteurs.csv</code> (cellule d'export de l'axe 4) sera copié dans <code>conducteurs/data/</code>.</p>
+      {% endif %}
+
+      <div class="deux" style="margin-top: 24px">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Choix du nombre de profils</h3>
+          <div style="height: 240px"><canvas id="g-k" aria-label="Silhouette selon k"></canvas></div>
+          <p class="note">k = 4 : meilleure silhouette (0,382) et plus faible Davies-Bouldin (0,857).</p>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">K-means ou DBSCAN ?</h3>
+          <table class="simple">
+            <thead><tr><th>Méthode</th><th>Groupes</th><th>Sans profil</th><th>Silhouette</th><th>Tout le monde classé</th></tr></thead>
+            <tbody>
+              {% for c in d.clustering %}
+              <tr class="{% if forloop.first %}retenu{% endif %}"><td>{{ c.methode }}</td><td>{{ c.n_clusters }}</td><td>{{ c.bruit_pct }} %</td><td>{{ c.silhouette }}</td><td>{{ c.couvre_tout }}</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          <h3>Variance des composantes de l'ACP</h3>
+          <div style="height: 160px"><canvas id="g-acp" aria-label="Variance expliquée par composante"></canvas></div>
+          <p class="note">4 composantes gardées (coude de l'éboulis) : 40 % de l'information de 113 colonnes.
+            La première composante d'une SVD tronquée, faite sans centrer les données, capte surtout la moyenne des colonnes :
+            c'est pourquoi elle porte si peu de variance (1,4 %).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DS 4.1 : manoeuvres ============ -->
+    <section class="chapitre" id="manoeuvres">
+      <div class="panneau-bleu"><span class="num">2</span><h2>Les manœuvres</h2></div>
+      {% if d.manoeuvres %}
+      <p class="constat">La manœuvre la plus risquée : <strong>{{ d.manoeuvres.0.libelle|lower }}</strong>, avec {{ d.manoeuvres.0.d_fr }} % de dérapages.</p>
+      {% else %}
+      <p class="constat">La manœuvre pèse à elle seule <strong>34 %</strong> de la décision du modèle de dérapage.</p>
+      {% endif %}
+      <p class="explication">Part des véhicules qui ont dérapé (ou se sont retournés) et part de ceux qui ont quitté la chaussée, selon ce que faisait le conducteur au moment de l'accident.</p>
+      {% if d.manoeuvres %}
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Événement affiché" data-cible="barres-manoeuvres">
+          <button type="button" data-mode="mortel" aria-pressed="true">Dérapage</button>
+          <button type="button" data-mode="grave" aria-pressed="false">Sortie de route</button>
+        </div>
+        <div class="barres" id="barres-manoeuvres" data-mode="mortel">
+          {% for l in d.manoeuvres %}
+          <div class="barre-l large" title="{{ l.n_fr }} véhicules"><span class="lib">{{ l.libelle }}</span>
+            <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_d }}%; --w-grave: {{ l.w_s }}%"></div></div>
+            <span class="val"><span class="v-mortel">{{ l.d_fr }} %</span><span class="v-grave">{{ l.s_fr }} %</span></span></div>
+          {% endfor %}
+        </div>
+      </div>
+      {% else %}
+      <p class="note attente">Le classement des manœuvres s'affichera dès que <code>manoeuvres.csv</code> sera copié dans <code>conducteurs/data/</code>.</p>
+      {% endif %}
+    </section>
+
+    <!-- ============ Conducteurs ============ -->
+    <section class="chapitre" id="conducteurs">
+      <div class="panneau-bleu"><span class="num">3</span><h2>Les conducteurs</h2></div>
+      {% if d.age_cible %}
+      <p class="constat">Les plus exposés : les <strong>{{ d.age_cible.sexe }} de {{ d.age_cible.tranche }} ans</strong>, avec {{ d.age_cible.d }} % de dérapages et {{ d.age_cible.s }} % de sorties de route.</p>
+      {% else %}
+      <p class="constat">Après la manœuvre, <strong>le sexe et l'âge du conducteur</strong> sont les variables qui pèsent le plus.</p>
+      {% endif %}
+      {% if d.age_sexe %}
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <div class="bascule" role="group" aria-label="Événement affiché" id="bascule-age">
+          <button type="button" data-mode="derapage" aria-pressed="true">Dérapage</button>
+          <button type="button" data-mode="sortie" aria-pressed="false">Sortie de route</button>
+        </div>
+        <div style="height: 300px"><canvas id="g-age" aria-label="Taux selon l'âge et le sexe"></canvas></div>
+      </div>
+      {% endif %}
+      <div class="deux">
+        {% if d.vehicules %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Selon le véhicule</h3>
+          <div class="bascule" role="group" aria-label="Événement affiché" data-cible="barres-veh">
+            <button type="button" data-mode="mortel" aria-pressed="true">Dérapage</button>
+            <button type="button" data-mode="grave" aria-pressed="false">Sortie de route</button>
+          </div>
+          <div class="barres" id="barres-veh" data-mode="mortel">
+            {% for l in d.vehicules %}
+            <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_d }}%; --w-grave: {{ l.w_s }}%"></div></div>
+              <span class="val"><span class="v-mortel">{{ l.d_fr }} %</span><span class="v-grave">{{ l.s_fr }} %</span></span></div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+        {% if d.annees %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Depuis 1979</h3>
+          <div style="height: 260px"><canvas id="g-annees" aria-label="Évolution des taux par année"></canvas></div>
+        </div>
+        {% endif %}
+      </div>
+      {% if not d.age_sexe %}
+      <p class="note attente">Les graphiques par âge, sexe, véhicule et année s'afficheront dès que les fichiers de la cellule d'export seront copiés dans <code>conducteurs/data/</code>.</p>
+      {% endif %}
+    </section>
+
+    <!-- ============ Modèle ============ -->
+    <section class="chapitre" id="modele">
+      <div class="panneau-bleu"><span class="num">4</span><h2>Le modèle</h2></div>
+      <p class="constat">Parmi les 10 % de véhicules jugés les plus à risque par XGBoost, <strong>{{ d.xgb.haut }} %</strong> dérapent vraiment, contre {{ d.xgb.bas }} % pour les 10 % les moins à risque.</p>
+      <p class="explication">Classification binaire supervisée : le véhicule a-t-il dérapé ou s'est-il retourné ? XGBoost sur 500 000 véhicules
+        (80 % entraînement, 20 % test), classes pondérées car seuls {{ d.xgb.base }} % dérapent. AUC {{ d.xgb.auc }} ;
+        il retrouve {{ d.xgb.rappel }} % des dérapages. Ajouter le profil K-means n'améliore pas le modèle (+0,0001 d'AUC).</p>
+      <div class="deux">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Taux réel de dérapage par décile de risque</h3>
+          <div style="height: 260px"><canvas id="g-deciles" aria-label="Taux de dérapage par décile de score"></canvas></div>
+          <p class="note">Les véhicules du test sont triés par score, du moins risqué (1) au plus risqué (10).</p>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Courbe ROC</h3>
+          <div style="height: 260px"><canvas id="g-roc" aria-label="Courbe ROC"></canvas></div>
+        </div>
+      </div>
+      <div class="deux" style="margin-top: 24px">
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Matrice de confusion (seuil 0,5)</h3>
+          <table class="matrice">
+            <thead><tr><th></th><th>Prédit : pas de dérapage</th><th>Prédit : dérapage</th></tr></thead>
+            <tbody>
+              <tr><th class="ligne" scope="row">Pas de dérapage</th>
+                <td style="--p: {{ d.xgb.conf_pct.0.0 }}" class="{% if d.xgb.conf_pct.0.0 >= 45 %}fonce{% endif %}">{{ d.xgb.conf_pct.0.0 }} %<small>{{ d.xgb.conf.0.0 }}</small></td>
+                <td style="--p: {{ d.xgb.conf_pct.0.1 }}" class="{% if d.xgb.conf_pct.0.1 >= 45 %}fonce{% endif %}">{{ d.xgb.conf_pct.0.1 }} %<small>{{ d.xgb.conf.0.1 }}</small></td></tr>
+              <tr><th class="ligne" scope="row">Dérapage</th>
+                <td style="--p: {{ d.xgb.conf_pct.1.0 }}" class="{% if d.xgb.conf_pct.1.0 >= 45 %}fonce{% endif %}">{{ d.xgb.conf_pct.1.0 }} %<small>{{ d.xgb.conf.1.0 }}</small></td>
+                <td style="--p: {{ d.xgb.conf_pct.1.1 }}" class="{% if d.xgb.conf_pct.1.1 >= 45 %}fonce{% endif %}">{{ d.xgb.conf_pct.1.1 }} %<small>{{ d.xgb.conf.1.1 }}</small></td></tr>
+            </tbody>
+          </table>
+          <h3>Choisir le seuil</h3>
+          <table class="simple">
+            <thead><tr><th>Seuil</th><th>Dérapages retrouvés</th><th>Précision</th><th>Véhicules signalés</th></tr></thead>
+            <tbody>
+              {% for s in d.seuils %}
+              <tr class="{% if s.retenu %}retenu{% endif %}"><td>{{ s.seuil }}</td><td>{{ s.rappel }} %</td><td>{{ s.precision }} %</td><td>{{ s.alertes }} %</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Ce qui pèse dans la décision</h3>
+          <div class="barres importance">
+            {% for l in d.importance %}
+            <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ l.w }}%"></div></div>
+              <span class="val">{{ l.valeur }} %</span></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Prévention ============ -->
+    <section class="chapitre" id="prevention">
+      <div class="panneau-bleu"><span class="num">5</span><h2>La prévention</h2></div>
+      <p class="constat">Trois cibles pour les campagnes de prévention.</p>
+      <div class="cibles">
+        <div class="cible">
+          <span class="triangle" aria-hidden="true">!</span>
+          <h3>Un profil</h3>
+          {% if d.profil_cible %}
+          <p>Les <strong>{{ d.profil_cible.nom|lower }}</strong> ({{ d.profil_cible.part }} % des véhicules accidentés) : {{ d.profil_cible.d_fr }} % de dérapages.</p>
+          {% else %}
+          <p>Les <strong>jeunes conducteurs</strong> forment le plus grand profil (58 % des véhicules accidentés, 27 ans en moyenne).</p>
+          {% endif %}
+        </div>
+        <div class="cible">
+          <span class="triangle" aria-hidden="true">!</span>
+          <h3>Une manœuvre</h3>
+          {% if d.manoeuvres %}
+          <p><strong>{{ d.manoeuvres.0.libelle }}</strong> ({{ d.manoeuvres.0.d_fr }} % de dérapages) et <strong>{{ d.manoeuvres.1.libelle|lower }}</strong> ({{ d.manoeuvres.1.d_fr }} %).</p>
+          {% else %}
+          <p>La <strong>manœuvre</strong> est le premier facteur du modèle : c'est elle qu'il faut viser dans les messages.</p>
+          {% endif %}
+        </div>
+        <div class="cible">
+          <span class="triangle" aria-hidden="true">!</span>
+          <h3>Un public</h3>
+          {% if d.age_cible %}
+          <p>Les <strong>{{ d.age_cible.sexe }} de {{ d.age_cible.tranche }} ans</strong> : {{ d.age_cible.d }} % de dérapages, {{ d.age_cible.s }} % de sorties de route.</p>
+          {% else %}
+          <p>Le <strong>sexe</strong> et l'<strong>âge</strong> du conducteur sont les 2ᵉ et 5ᵉ facteurs du modèle.</p>
+          {% endif %}
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+{{ graph|json_script:"donnees-conducteurs" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'conducteurs/conducteurs.js' %}"></script>
+{% endblock %}

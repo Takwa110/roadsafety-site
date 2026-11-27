@@ -1,0 +1,289 @@
+{% extends "risque_vehicule/base.html" %}
+{% load static l10n %}
+{% block titre %}Ce que disent les données{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>Sur 70 véhicules accidentés, un est pris dans un accident mortel.</h1>
+      <p>Dix ans d'accidents au Royaume-Uni (2016-2025), véhicule par véhicule. Où, à quelle vitesse,
+        avec quel engin : voici ce qui fait basculer un accident du léger au mortel.</p>
+    </div>
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Véhicules analysés</span><span class="dist">1,86 M</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Accidents graves</span><span class="dist">18,7 %</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Accidents mortels</span><span class="dist">1,4 %</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Facteur n°1 : zone rurale</span><span class="dist">22 %</span></div>
+    </div>
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+{% if erreur %}
+<div class="contenu"><div class="erreur">
+  Fichiers de données introuvables : {{ erreur }}. Copie le contenu du dossier <code>export_django</code>
+  dans <code>risque_vehicule/data/</code>, puis recharge la page.
+</div></div>
+{% else %}
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      {% for c in chapitres %}
+      <li><a href="#{{ c.id }}"><span class="num">{{ c.num }}</span>{{ c.titre }}</a></li>
+      {% endfor %}
+    </ol>
+  </nav>
+
+  <div>
+    {% if d.zone %}
+    <section class="chapitre" id="lieu">
+      <div class="panneau-bleu"><span class="num">{{ num.lieu }}</span><h2>Le lieu</h2></div>
+      <p class="constat">À la campagne, un accident a <strong>{{ d.zone_ratio }} fois</strong> plus de risques d'être mortel qu'en ville.</p>
+      <p class="explication">Vitesses plus élevées, routes sans séparation, secours plus loin : c'est la variable qui pèse le plus dans le modèle.</p>
+      <div class="zones">
+        {% for z in d.zone %}
+        <div class="zone {% if z.code == '1' %}ville{% else %}campagne{% endif %}">
+          <h3>{% if z.code == '1' %}En ville{% else %}À la campagne{% endif %}</h3>
+          <div>
+            <div class="grand">{{ z.mortel_fr }} %</div>
+            <div class="petit">d'accidents mortels, et {{ z.grave_fr }} % de graves</div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.vitesse %}
+    <section class="chapitre" id="vitesse">
+      <div class="panneau-bleu"><span class="num">{{ num.vitesse }}</span><h2>La vitesse</h2></div>
+      <p class="constat">De 20 à {{ d.vitesse_pic }} mph, la part d'accidents mortels est multipliée par <strong>{{ d.vitesse_ratio }}</strong>.</p>
+      <p class="explication">Chaque colonne correspond à la limitation de vitesse de la route où l'accident a eu lieu.</p>
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Gravité affichée" data-cible="limites-vitesse">
+          <button type="button" data-mode="mortel" aria-pressed="true">Mortels</button>
+          <button type="button" data-mode="grave" aria-pressed="false">Graves</button>
+        </div>
+        <div class="limites" id="limites-vitesse" data-mode="mortel">
+          {% for l in d.vitesse %}
+          <div class="limite" title="{{ l.mph }} mph : {{ l.mortel_fr }} % mortels, {{ l.grave_fr }} % graves">
+            <span class="chiffre"><span class="v-mortel">{{ l.mortel_fr }} %</span><span class="v-grave">{{ l.grave_fr }} %</span></span>
+            <div class="colonne" style="--h: {{ l.w_mortel }}; --hg: {{ l.w_grave }}"></div>
+            <div class="rond" aria-label="{{ l.mph }} miles par heure">{{ l.mph }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.heure or d.lumiere or d.meteo %}
+    <section class="chapitre" id="moment">
+      <div class="panneau-bleu"><span class="num">{{ num.moment }}</span><h2>Le moment</h2></div>
+      {% if d.heure_insight %}
+      <p class="constat">À {{ d.heure_insight.0 }} h, <strong>{{ d.heure_insight.1 }} %</strong> des accidents sont mortels, contre {{ d.heure_insight.3 }} % à {{ d.heure_insight.2 }} h.</p>
+      <p class="explication">La nuit, il y a moins d'accidents, mais ils sont beaucoup plus graves.</p>
+      {% endif %}
+      {% if d.heure %}
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <div style="height: 280px"><canvas id="g-heure" aria-label="Part d'accidents mortels selon l'heure"></canvas></div>
+      </div>
+      {% endif %}
+      <div class="deux">
+        {% if d.lumiere %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Luminosité</h3>
+          <div class="barres" data-mode="mortel">
+            {% for l in d.lumiere %}
+            <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_mortel }}%; --w-grave: {{ l.w_grave }}%"></div></div>
+              <span class="val">{{ l.mortel_fr }} %</span></div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+        {% if d.meteo %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Météo</h3>
+          <div class="barres" data-mode="mortel">
+            {% for l in d.meteo %}
+            <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+              <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_mortel }}%; --w-grave: {{ l.w_grave }}%"></div></div>
+              <span class="val">{{ l.mortel_fr }} %</span></div>
+            {% endfor %}
+          </div>
+          <p class="note">Part d'accidents mortels. Le brouillard est rare mais dangereux.</p>
+        </div>
+        {% endif %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.vehicule %}
+    <section class="chapitre" id="vehicule">
+      <div class="panneau-bleu"><span class="num">{{ num.vehicule }}</span><h2>Le véhicule</h2></div>
+      <p class="constat">Dans un accident, un {{ d.vehicule_insight.0|lower }} a <strong>{{ d.vehicule_insight.2 }} fois</strong> plus de risques d'être impliqué dans un accident mortel qu'une voiture.</p>
+      <p class="explication">Le poids et la protection comptent : les poids lourds causent les accidents les plus meurtriers, les motos les plus graves.</p>
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Gravité affichée" data-cible="barres-vehicule">
+          <button type="button" data-mode="mortel" aria-pressed="true">Mortels</button>
+          <button type="button" data-mode="grave" aria-pressed="false">Graves</button>
+        </div>
+        <div class="barres" id="barres-vehicule" data-mode="mortel">
+          {% for l in d.vehicule %}
+          <div class="barre-l"><span class="lib"><span class="ico" aria-hidden="true">{{ l.icone }}</span>{{ l.libelle }}</span>
+            <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_mortel }}%; --w-grave: {{ l.w_grave }}%"></div></div>
+            <span class="val"><span class="v-mortel">{{ l.mortel_fr }} %</span><span class="v-grave">{{ l.grave_fr }} %</span></span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.age %}
+    <section class="chapitre" id="conducteur">
+      <div class="panneau-bleu"><span class="num">{{ num.conducteur }}</span><h2>Le conducteur</h2></div>
+      <p class="constat">Après 65 ans, un accident est <strong>{{ d.age_ratio }} fois</strong> plus souvent mortel qu'entre 35 et 49 ans.</p>
+      <p class="explication">Les conducteurs âgés n'ont pas forcément plus d'accidents, mais leur corps encaisse moins bien les chocs.</p>
+      <div class="plaque-blanche">
+        <div class="bascule" role="group" aria-label="Gravité affichée" data-cible="barres-age">
+          <button type="button" data-mode="mortel" aria-pressed="true">Mortels</button>
+          <button type="button" data-mode="grave" aria-pressed="false">Graves</button>
+        </div>
+        <div class="barres" id="barres-age" data-mode="mortel">
+          {% for l in d.age %}
+          <div class="barre-l"><span class="lib">{{ l.libelle }} ans</span>
+            <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_mortel }}%; --w-grave: {{ l.w_grave }}%"></div></div>
+            <span class="val"><span class="v-mortel">{{ l.mortel_fr }} %</span><span class="v-grave">{{ l.grave_fr }} %</span></span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.profil %}
+    <section class="chapitre" id="profils">
+      <div class="panneau-bleu"><span class="num">{{ num.profils }}</span><h2>Les profils</h2></div>
+      <p class="constat">Six familles de véhicules se dégagent quand on laisse les données se regrouper seules.</p>
+      <p class="explication">Une ACP résume les caractéristiques du véhicule et du conducteur, puis un K-means les classe en six profils. Le niveau de risque n'est pas utilisé pour former les groupes : il sert seulement à les comparer ensuite.</p>
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <div class="bascule" role="group" aria-label="Gravité affichée" data-cible="barres-profil">
+          <button type="button" data-mode="mortel" aria-pressed="true">Mortels</button>
+          <button type="button" data-mode="grave" aria-pressed="false">Graves</button>
+        </div>
+        <div class="barres" id="barres-profil" data-mode="mortel">
+          {% for l in d.profil %}
+          <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+            <div class="piste"><div class="rempli" style="--w-mortel: {{ l.w_mortel }}%; --w-grave: {{ l.w_grave }}%"></div></div>
+            <span class="val"><span class="v-mortel">{{ l.mortel_fr }} %</span><span class="v-grave">{{ l.grave_fr }} %</span></span></div>
+          {% endfor %}
+        </div>
+      </div>
+      {% if d.acp_variance or d.acp_cercle %}
+      <div class="deux">
+        {% if d.acp_variance %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Éboulis des valeurs propres</h3>
+          <div style="height: 300px"><canvas id="g-acp" aria-label="Variance expliquée par axe"></canvas></div>
+          <p class="note">Les 12 premiers axes résument {{ d.acp_variance.cumul|last|floatformat:0 }} % de l'information.</p>
+        </div>
+        {% endif %}
+        {% if d.acp_cercle %}
+        <div class="plaque-blanche cercle">
+          <h3 style="margin-top:0">Cercle de corrélation (axes 1 et 2)</h3>
+          <svg viewBox="0 0 400 400" role="img" aria-label="Cercle des corrélations des variables sur les axes 1 et 2">
+            <circle cx="200" cy="200" r="170" fill="none" stroke="#c2c2c2" stroke-width="1.5"/>
+            <line x1="20" y1="200" x2="380" y2="200" stroke="#e1e3df"/>
+            <line x1="200" y1="20" x2="200" y2="380" stroke="#e1e3df"/>
+            <defs><marker id="pointe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d4f9e"/></marker></defs>
+            {% for f in d.acp_cercle %}
+            <line x1="200" y1="200" x2="{{ f.x2 }}" y2="{{ f.y2 }}" stroke="#0d4f9e" stroke-width="2" marker-end="url(#pointe)"/>
+            <text x="{{ f.tx }}" y="{{ f.ty }}" text-anchor="{{ f.ancre }}" dominant-baseline="middle">{{ f.libelle }}</text>
+            {% endfor %}
+            <text x="384" y="214" text-anchor="end" fill="#5b6168">Axe 1</text>
+            <text x="208" y="30" fill="#5b6168">Axe 2</text>
+          </svg>
+          <p class="note">Seules les variables bien représentées (longueur &gt; 0,3) sont affichées.</p>
+        </div>
+        {% endif %}
+      </div>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <section class="chapitre" id="modele">
+      <div class="panneau-bleu"><span class="num">{{ num.modele }}</span><h2>Le modèle</h2></div>
+      <p class="constat">XGBoost retrouve <strong>56 %</strong> des accidents mortels, avec une précision trois fois meilleure que le hasard.</p>
+      <p class="explication">Trois modèles comparés sur 120 000 véhicules jamais vus pendant l'entraînement. Un même accident n'est jamais à la fois dans l'entraînement et dans le test.</p>
+
+      {% if d.importance %}
+      <div class="plaque-blanche" style="margin-bottom: 24px">
+        <h3 style="margin-top:0">Ce qui pèse dans la décision du modèle</h3>
+        <div class="barres importance">
+          {% for l in d.importance %}
+          <div class="barre-l"><span class="lib">{{ l.libelle }}</span>
+            <div class="piste"><div class="rempli" style="--w: {{ l.w }}%"></div></div>
+            <span class="val">{{ l.valeur }} %</span></div>
+          {% endfor %}
+        </div>
+        <p class="note">Part du gain total de XGBoost. Les variables à nombreuses catégories sont légèrement avantagées.</p>
+      </div>
+      {% endif %}
+
+      <div class="deux">
+        {% if d.comparaison %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Comparaison des modèles</h3>
+          <div style="height: 260px"><canvas id="g-comparaison" aria-label="Comparaison des trois modèles"></canvas></div>
+          <table class="simple">
+            <thead><tr>{% for h in d.comparaison_table.entete %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+            <tbody>
+              {% for ligne in d.comparaison_table.lignes %}
+              <tr class="{% if ligne.0 == 'XGBoost' %}retenu{% endif %}">{% for v in ligne %}<td>{{ v }}</td>{% endfor %}</tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% endif %}
+        {% if d.confusion %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Ce que XGBoost prédit, ligne par ligne</h3>
+          <table class="matrice">
+            <thead><tr><th></th>{% for p in d.confusion.predits %}<th>Prédit {{ p|lower }}</th>{% endfor %}</tr></thead>
+            <tbody>
+              {% for l in d.confusion.lignes %}
+              <tr><th class="ligne" scope="row">{{ l.reel }}</th>
+                {% for c in l.cellules %}
+                <td style="--p: {{ c.pct }}" class="{% if c.pct >= 45 %}fonce{% endif %}">{{ c.pct }} %<small>{{ c.n }}</small></td>
+                {% endfor %}
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          <p class="note">Chaque ligne fait 100 % : sur les accidents réellement mortels, 56 % sont bien détectés.</p>
+        </div>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="appel">
+      <div>
+        <h2>À vous de prendre la route</h2>
+        <p>Choisissez un véhicule, une vitesse, une météo : le modèle estime le risque en direct.</p>
+      </div>
+      <a class="bouton" href="{% url 'risque_vehicule:prediction' %}">Ouvrir le simulateur</a>
+    </section>
+  </div>
+</div>
+{{ graphiques|json_script:"donnees" }}
+{% endif %}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'risque_vehicule/dashboard.js' %}"></script>
+{% endblock %}

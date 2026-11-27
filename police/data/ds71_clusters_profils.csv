@@ -1,0 +1,9 @@
+cluster,n,part_pct,lat_moy,lon_moy,weekend_pct,weather_dominant,weather_dominant_pct,light_dominant,light_dominant_pct,road_surface_dominant,road_surface_dominant_pct,area_dominant,area_dominant_pct,time_slot_dominant,time_slot_dominant_pct,libelle
+0,124736,24.3,52.3619,-1.1887,21.9,Beau temps,94.2,Jour,71.4,Sec,86.3,Urbain,69.7,Soir (16h-19h),100.0,Soir (16h-19h) / Jour / Beau temps
+1,174413,33.9,52.3981,-1.2329,27.8,Beau temps,93.9,Jour,99.9,Sec,88.0,Urbain,66.8,Journée (10h-15h),93.6,Journée (10h-15h) / Jour / Beau temps
+2,73325,14.3,52.3085,-1.1428,12.4,Beau temps,90.8,Jour,94.4,Sec,77.0,Urbain,65.3,Matin (6h-9h),99.7,Matin (6h-9h) / Jour / Beau temps
+3,65105,12.7,52.3118,-1.1445,36.9,Beau temps,89.7,Nuit éclairée,79.1,Sec,74.4,Urbain,68.7,Soirée (20h-23h),65.3,Soirée (20h-23h) / Nuit éclairée / Beau temps
+4,8447,1.6,52.1158,-1.0053,27.3,Beau temps,58.3,Nuit éclairage inconnu,100.0,Sec,58.2,Urbain,72.1,Soir (16h-19h),38.8,Soir (16h-19h) / Nuit éclairage inconnu / Beau temps
+5,58954,11.5,52.432,-1.3437,24.8,Pluie,91.2,Jour,56.7,Mouillé,96.5,Urbain,64.5,Soir (16h-19h),33.1,Soir (16h-19h) / Jour / Pluie
+6,5062,1.0,52.5194,-1.6802,29.4,Pluie + vent fort,100.0,Jour,44.2,Mouillé,93.9,Urbain,53.4,Soir (16h-19h),32.5,Soir (16h-19h) / Jour / Pluie + vent fort
+7,3706,0.7,52.4363,-1.1728,27.5,Beau temps,67.1,Nuit éclairage éteint,100.0,Sec,54.5,Urbain,66.0,Soir (16h-19h),35.5,Soir (16h-19h) / Nuit éclairage éteint / Beau temps

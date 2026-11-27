@@ -1,0 +1,31 @@
+gravite,periode,modele,MAE,RMSE,MAPE_%,choisi
+Mortel,validation,Naif saisonnier,11.62,14.67,9.59,False
+Mortel,validation,Moyenne saisonniere,9.74,12.46,8.17,True
+Mortel,validation,Ridge,11.71,14.24,9.11,False
+Mortel,validation,Random Forest,10.7,12.35,9.02,False
+Mortel,validation,Gradient Boosting,14.02,16.76,11.42,False
+Mortel,test,Naif saisonnier,12.47,14.46,10.59,False
+Mortel,test,Moyenne saisonniere,12.1,13.83,10.17,True
+Mortel,test,Ridge,8.6,10.02,7.34,False
+Mortel,test,Random Forest,12.81,17.14,11.78,False
+Mortel,test,Gradient Boosting,13.55,16.99,12.35,False
+Grave,validation,Naif saisonnier,59.25,73.54,2.98,False
+Grave,validation,Moyenne saisonniere,111.88,132.49,5.85,False
+Grave,validation,Ridge,56.64,77.87,2.82,True
+Grave,validation,Random Forest,64.28,77.87,3.17,False
+Grave,validation,Gradient Boosting,64.0,80.89,3.15,False
+Grave,test,Naif saisonnier,140.17,177.48,6.61,False
+Grave,test,Moyenne saisonniere,191.67,223.6,9.27,False
+Grave,test,Ridge,129.74,160.99,6.08,True
+Grave,test,Random Forest,144.22,175.92,6.75,False
+Grave,test,Gradient Boosting,150.29,179.74,7.04,False
+Leger,validation,Naif saisonnier,304.04,353.88,4.87,False
+Leger,validation,Moyenne saisonniere,408.84,436.46,6.48,False
+Leger,validation,Ridge,303.11,352.46,4.89,False
+Leger,validation,Random Forest,282.6,330.92,4.61,True
+Leger,validation,Gradient Boosting,301.24,351.84,4.9,False
+Leger,test,Naif saisonnier,223.04,261.98,3.57,False
+Leger,test,Moyenne saisonniere,344.59,434.64,5.43,False
+Leger,test,Ridge,221.04,264.35,3.47,False
+Leger,test,Random Forest,178.21,212.96,2.83,True
+Leger,test,Gradient Boosting,201.12,238.87,3.18,False

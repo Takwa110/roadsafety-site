@@ -1,0 +1,34 @@
+/* Axe 3 : piétons (complète route.css, hotspots.css, police.css et conditions.css) */
+:root { --p1: #dc3c3d; --p2: #f47230; --p3: #0d4f9e; --p4: #00703c; --p5: #8a5cc2; --p6: #c98a00; --p7: #2aa5b8; --p8: #5b6168; }
+
+.bascule.onglets { flex-wrap: wrap; border-radius: 14px; }
+.bascule.onglets button { font-size: .9rem; }
+
+.classement.mailles.bleu .rang { background: var(--bleu-autoroute); }
+.point-tue { width: 10px; height: 10px; border-radius: 50%; background: #1c1f22; border: 2px solid #fff;
+             box-shadow: 0 0 0 1px #1c1f22; margin-left: 14px; }
+
+/* cartes de profils : couleur propre à chaque profil */
+.cartes-profils.pietons { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.cartes-profils.pietons .profil { border-top: 6px solid var(--couleur); gap: 5px; }
+.cartes-profils.pietons .profil-num { background: var(--couleur); }
+.cartes-profils.pietons .profil[aria-pressed="true"] { border-color: var(--couleur); box-shadow: inset 0 0 0 1px var(--couleur); }
+.cartes-profils.pietons .profil-part { font-size: 1rem; }
+.jauge-ksi { display: block; height: 6px; background: var(--beton); border-radius: 3px; margin: 2px 0 4px; }
+.jauge-ksi span { display: block; height: 100%; width: var(--w); background: var(--mortel); border-radius: 3px; }
+.trait { color: var(--encre-2); font-size: .82rem; line-height: 1.35; }
+.trait::before { content: "› "; color: var(--encre); font-weight: 900; }
+.cercle-cadre.large { max-width: 440px; }
+
+/* simulateur */
+#form-pietons fieldset { border: 0; padding: 0; margin: 0 0 18px; }
+#form-pietons fieldset:last-child { margin-bottom: 0; }
+#form-pietons legend { font-weight: 900; font-size: 1rem; margin-bottom: 10px; padding: 0;
+                       border-bottom: 3px solid var(--jaune-route); }
+.profil-resultat { margin-top: 14px; border-top: 6px solid var(--couleur, var(--trait)); }
+.profil-resultat .sur-titre { margin: 0; color: var(--encre-2); font-size: .85rem; font-weight: 700; }
+.profil-resultat h3 { margin: 6px 0 8px; display: flex; gap: 10px; align-items: center; font-size: 1.15rem; }
+.profil-resultat .profil-num { background: var(--couleur, var(--bitume)); color: #fff; font-weight: 900; border-radius: 5px; padding: 2px 9px 0; }
+.profil-resultat .ksi-ligne { margin: 0 0 8px; }
+.profil-resultat .ksi-ligne strong { font-size: 1.3rem; }
+.profil-resultat ul { margin: 0; padding-left: 18px; color: var(--encre-2); font-size: .88rem; }

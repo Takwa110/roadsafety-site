@@ -1,0 +1,11 @@
+{
+  "seuil": 0.5,
+  "auc_test": 0.7659,
+  "f1_test": 0.7373,
+  "balanced_acc_test": 0.6943,
+  "accuracy_test": 0.6782,
+  "n_train": 410998,
+  "n_test": 102750,
+  "n_arbres": 670,
+  "xgboost": "3.4.1"
+}

@@ -1,0 +1,10 @@
+modele,reel,Mortel,Grave,Léger
+Régression logistique,Mortel,941,313,256
+Régression logistique,Grave,7383,7277,8700
+Régression logistique,Léger,16362,18925,42593
+Random Forest,Mortel,887,395,228
+Random Forest,Grave,6524,7686,9150
+Random Forest,Léger,13994,17984,45902
+XGBoost,Mortel,111,457,942
+XGBoost,Grave,340,4529,18491
+XGBoost,Léger,409,6083,71388

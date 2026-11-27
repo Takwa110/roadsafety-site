@@ -1,0 +1,16 @@
+variable,importance
+vehicle_manoeuvre,0.341337
+sex_of_driver,0.122143
+vehicle_type,0.079794
+first_point_of_impact,0.074127
+age_of_driver,0.064086
+junction_location,0.049320
+propulsion_code,0.037110
+towing_and_articulation,0.036709
+PC1,0.032162
+journey_purpose_of_driver,0.024104
+engine_capacity_cc,0.020444
+vehicle_direction_from,0.018255
+PC2,0.017999
+PC4,0.016987
+vehicle_location_restricted_lane,0.016681

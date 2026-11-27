@@ -1,0 +1,6 @@
+code,modalite,n_victimes,n_pietons,part_pietons_pct,part_du_total_pct
+1,Jour,380198,67305,17.7,71.3
+4,Nuit – éclairage allumé,105943,22497,21.24,23.83
+5,Nuit – éclairage éteint,3833,795,20.74,0.84
+6,Nuit – sans éclairage,28831,1927,6.68,2.04
+7,Nuit – éclairage inconnu,8476,1874,22.11,1.99

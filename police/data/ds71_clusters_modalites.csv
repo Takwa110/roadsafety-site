@@ -1,0 +1,233 @@
+cluster,variable,modalite,pct
+0,weather,Autre,2.13
+0,weather,Beau temps,94.17
+0,weather,Beau temps + vent fort,0.52
+0,weather,Brouillard,0.05
+0,weather,Inconnu,3.04
+0,weather,Neige,0.08
+0,weather,Neige + vent fort,0.01
+0,weather,Pluie,0.0
+0,weather,Pluie + vent fort,0.0
+1,weather,Autre,2.16
+1,weather,Beau temps,93.85
+1,weather,Beau temps + vent fort,0.7
+1,weather,Brouillard,0.03
+1,weather,Inconnu,3.07
+1,weather,Neige,0.17
+1,weather,Neige + vent fort,0.03
+1,weather,Pluie,0.0
+1,weather,Pluie + vent fort,0.0
+2,weather,Autre,3.96
+2,weather,Beau temps,90.85
+2,weather,Beau temps + vent fort,0.83
+2,weather,Brouillard,0.69
+2,weather,Inconnu,2.71
+2,weather,Neige,0.78
+2,weather,Neige + vent fort,0.08
+2,weather,Pluie,0.11
+2,weather,Pluie + vent fort,0.0
+3,weather,Autre,4.6
+3,weather,Beau temps,89.72
+3,weather,Beau temps + vent fort,1.3
+3,weather,Brouillard,1.04
+3,weather,Inconnu,2.3
+3,weather,Neige,0.71
+3,weather,Neige + vent fort,0.12
+3,weather,Pluie,0.22
+3,weather,Pluie + vent fort,0.0
+4,weather,Autre,4.57
+4,weather,Beau temps,58.26
+4,weather,Beau temps + vent fort,0.69
+4,weather,Brouillard,0.75
+4,weather,Inconnu,21.95
+4,weather,Neige,0.44
+4,weather,Neige + vent fort,0.04
+4,weather,Pluie,13.32
+4,weather,Pluie + vent fort,0.0
+5,weather,Autre,5.28
+5,weather,Beau temps,0.0
+5,weather,Beau temps + vent fort,1.79
+5,weather,Brouillard,1.22
+5,weather,Inconnu,0.0
+5,weather,Neige,0.5
+5,weather,Neige + vent fort,0.05
+5,weather,Pluie,91.15
+5,weather,Pluie + vent fort,0.0
+6,weather,Autre,0.0
+6,weather,Beau temps,0.0
+6,weather,Beau temps + vent fort,0.0
+6,weather,Brouillard,0.0
+6,weather,Inconnu,0.0
+6,weather,Neige,0.0
+6,weather,Neige + vent fort,0.0
+6,weather,Pluie,0.0
+6,weather,Pluie + vent fort,100.0
+7,weather,Autre,3.8
+7,weather,Beau temps,67.13
+7,weather,Beau temps + vent fort,1.19
+7,weather,Brouillard,1.24
+7,weather,Inconnu,2.7
+7,weather,Neige,0.67
+7,weather,Neige + vent fort,0.16
+7,weather,Pluie,20.13
+7,weather,Pluie + vent fort,2.97
+0,light,Inconnu,0.01
+0,light,Jour,71.35
+0,light,Nuit sans éclairage,4.83
+0,light,Nuit éclairage inconnu,0.0
+0,light,Nuit éclairage éteint,0.0
+0,light,Nuit éclairée,23.81
+1,light,Inconnu,0.01
+1,light,Jour,99.88
+1,light,Nuit sans éclairage,0.11
+1,light,Nuit éclairage inconnu,0.0
+1,light,Nuit éclairage éteint,0.0
+1,light,Nuit éclairée,0.0
+2,light,Inconnu,0.01
+2,light,Jour,94.44
+2,light,Nuit sans éclairage,1.54
+2,light,Nuit éclairage inconnu,0.0
+2,light,Nuit éclairage éteint,0.0
+2,light,Nuit éclairée,4.01
+3,light,Inconnu,0.0
+3,light,Jour,0.09
+3,light,Nuit sans éclairage,20.85
+3,light,Nuit éclairage inconnu,0.0
+3,light,Nuit éclairage éteint,0.0
+3,light,Nuit éclairée,79.06
+4,light,Inconnu,0.0
+4,light,Jour,0.0
+4,light,Nuit sans éclairage,0.0
+4,light,Nuit éclairage inconnu,100.0
+4,light,Nuit éclairage éteint,0.0
+4,light,Nuit éclairée,0.0
+5,light,Inconnu,0.01
+5,light,Jour,56.66
+5,light,Nuit sans éclairage,9.52
+5,light,Nuit éclairage inconnu,0.0
+5,light,Nuit éclairage éteint,0.0
+5,light,Nuit éclairée,33.81
+6,light,Inconnu,0.0
+6,light,Jour,44.17
+6,light,Nuit sans éclairage,17.66
+6,light,Nuit éclairage inconnu,2.92
+6,light,Nuit éclairage éteint,0.0
+6,light,Nuit éclairée,35.24
+7,light,Inconnu,0.0
+7,light,Jour,0.0
+7,light,Nuit sans éclairage,0.0
+7,light,Nuit éclairage inconnu,0.0
+7,light,Nuit éclairage éteint,100.0
+7,light,Nuit éclairée,0.0
+0,road_surface,Gel / verglas,0.06
+0,road_surface,Inconnu,2.19
+0,road_surface,Inondé,0.02
+0,road_surface,Mouillé,11.33
+0,road_surface,Neige,0.1
+0,road_surface,Sec,86.3
+1,road_surface,Gel / verglas,0.6
+1,road_surface,Inconnu,2.13
+1,road_surface,Inondé,0.02
+1,road_surface,Mouillé,9.07
+1,road_surface,Neige,0.21
+1,road_surface,Sec,87.97
+2,road_surface,Gel / verglas,3.82
+2,road_surface,Inconnu,1.9
+2,road_surface,Inondé,0.08
+2,road_surface,Mouillé,16.69
+2,road_surface,Neige,0.52
+2,road_surface,Sec,76.99
+3,road_surface,Gel / verglas,3.75
+3,road_surface,Inconnu,1.28
+3,road_surface,Inondé,0.13
+3,road_surface,Mouillé,20.02
+3,road_surface,Neige,0.44
+3,road_surface,Sec,74.39
+4,road_surface,Gel / verglas,1.81
+4,road_surface,Inconnu,13.97
+4,road_surface,Inondé,0.11
+4,road_surface,Mouillé,25.62
+4,road_surface,Neige,0.28
+4,road_surface,Sec,58.21
+5,road_surface,Gel / verglas,0.09
+5,road_surface,Inconnu,0.56
+5,road_surface,Inondé,0.59
+5,road_surface,Mouillé,96.49
+5,road_surface,Neige,0.08
+5,road_surface,Sec,2.19
+6,road_surface,Gel / verglas,0.47
+6,road_surface,Inconnu,0.41
+6,road_surface,Inondé,4.21
+6,road_surface,Mouillé,93.9
+6,road_surface,Neige,0.12
+6,road_surface,Sec,0.89
+7,road_surface,Gel / verglas,1.92
+7,road_surface,Inconnu,1.48
+7,road_surface,Inondé,0.3
+7,road_surface,Mouillé,41.37
+7,road_surface,Neige,0.46
+7,road_surface,Sec,54.48
+0,area,Inconnu,0.0
+0,area,Rural,30.28
+0,area,Urbain,69.72
+1,area,Inconnu,0.0
+1,area,Rural,33.21
+1,area,Urbain,66.79
+2,area,Inconnu,0.0
+2,area,Rural,34.72
+2,area,Urbain,65.28
+3,area,Inconnu,0.0
+3,area,Rural,31.33
+3,area,Urbain,68.67
+4,area,Inconnu,0.0
+4,area,Rural,27.94
+4,area,Urbain,72.06
+5,area,Inconnu,0.0
+5,area,Rural,35.47
+5,area,Urbain,64.53
+6,area,Inconnu,0.0
+6,area,Rural,46.58
+6,area,Urbain,53.42
+7,area,Inconnu,0.0
+7,area,Rural,34.0
+7,area,Urbain,66.0
+0,time_slot,Journée (10h-15h),0.0
+0,time_slot,Matin (6h-9h),0.0
+0,time_slot,Nuit (0h-5h),0.0
+0,time_slot,Soir (16h-19h),100.0
+0,time_slot,Soirée (20h-23h),0.0
+1,time_slot,Journée (10h-15h),93.61
+1,time_slot,Matin (6h-9h),0.0
+1,time_slot,Nuit (0h-5h),1.71
+1,time_slot,Soir (16h-19h),0.0
+1,time_slot,Soirée (20h-23h),4.68
+2,time_slot,Journée (10h-15h),0.13
+2,time_slot,Matin (6h-9h),99.7
+2,time_slot,Nuit (0h-5h),0.15
+2,time_slot,Soir (16h-19h),0.02
+2,time_slot,Soirée (20h-23h),0.0
+3,time_slot,Journée (10h-15h),1.94
+3,time_slot,Matin (6h-9h),0.95
+3,time_slot,Nuit (0h-5h),30.32
+3,time_slot,Soir (16h-19h),1.51
+3,time_slot,Soirée (20h-23h),65.28
+4,time_slot,Journée (10h-15h),3.61
+4,time_slot,Matin (6h-9h),10.41
+4,time_slot,Nuit (0h-5h),15.84
+4,time_slot,Soir (16h-19h),38.76
+4,time_slot,Soirée (20h-23h),31.38
+5,time_slot,Journée (10h-15h),29.83
+5,time_slot,Matin (6h-9h),16.58
+5,time_slot,Nuit (0h-5h),6.7
+5,time_slot,Soir (16h-19h),33.06
+5,time_slot,Soirée (20h-23h),13.83
+6,time_slot,Journée (10h-15h),26.18
+6,time_slot,Matin (6h-9h),14.74
+6,time_slot,Nuit (0h-5h),8.63
+6,time_slot,Soir (16h-19h),32.54
+6,time_slot,Soirée (20h-23h),17.92
+7,time_slot,Journée (10h-15h),10.2
+7,time_slot,Matin (6h-9h),11.31
+7,time_slot,Nuit (0h-5h),16.78
+7,time_slot,Soir (16h-19h),35.51
+7,time_slot,Soirée (20h-23h),26.2

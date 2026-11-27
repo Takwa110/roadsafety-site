@@ -1,0 +1,48 @@
+variable,importance_gain
+speed_limit,0.0944
+light_Nuit éclairage inconnu,0.0787
+casualties_per_vehicle,0.0551
+junction_detail_cat_0,0.0511
+light_Nuit sans éclairage,0.0475
+road_surface_Sec,0.0474
+log_vehicles,0.0468
+log_casualties,0.04
+area_Rural,0.0385
+area_Urbain,0.03
+weather_Autre,0.0292
+road_type_cat_3,0.0287
+road_type_cat_6,0.0246
+police_force_freq,0.0244
+light_Nuit éclairée,0.022
+junction_detail_cat_19,0.0197
+junction_detail_cat_17,0.0181
+road_surface_Mouillé,0.0177
+first_road_class_cat_1,0.0172
+light_Jour,0.0155
+first_road_class_cat_6,0.015
+latitude,0.0141
+road_type_cat_1,0.0139
+junction_detail_cat_16,0.0137
+hour_cos,0.0127
+road_type_cat_7,0.0116
+longitude,0.0113
+weather_infrequent_sklearn,0.0112
+weather_Beau temps,0.0106
+weather_Pluie,0.01
+is_weekend,0.0099
+first_road_class_cat_3,0.0097
+season_Hiver,0.0096
+junction_detail_cat_13,0.0095
+season_Été,0.0095
+road_type_cat_2,0.0089
+first_road_class_cat_5,0.008
+hour_sin,0.0079
+road_surface_Gel / verglas,0.0074
+season_Automne,0.0072
+road_surface_infrequent_sklearn,0.0064
+weather_Pluie + vent fort,0.0064
+junction_detail_cat_18,0.0063
+light_infrequent_sklearn,0.0063
+season_Printemps,0.0061
+first_road_class_cat_4,0.0059
+first_road_class_cat_infrequent_sklearn,0.0044

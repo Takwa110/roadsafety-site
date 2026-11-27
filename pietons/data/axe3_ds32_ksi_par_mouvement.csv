@@ -1,0 +1,6 @@
+code,modalite,n_pietons,n_ksi,taux_ksi_pct,part_du_total_pct
+immobile_chaussee,Immobile sur la chaussée,5748,1546,26.9,5.31
+inconnu,Non renseigné,27279,7161,26.25,24.62
+longe_chaussee,Marche le long de la chaussée,5540,1729,31.21,5.94
+traverse,Traverse,48470,16136,33.29,55.47
+traverse_masque,"Traverse, masqué par un véhicule",7361,2520,34.23,8.66

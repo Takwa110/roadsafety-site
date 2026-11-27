@@ -1,0 +1,34 @@
+/* Axe 7 : présence policière (complète route.css et hotspots.css) */
+.cartes-profils { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.profil { text-align: left; font: inherit; background: var(--panneau); border: 2px solid var(--trait); border-radius: 10px;
+          padding: 12px 14px; cursor: pointer; display: grid; gap: 3px; color: var(--encre); font-size: .9rem; }
+.profil:hover { border-color: var(--encre-2); }
+.profil[aria-pressed="true"] { border-color: var(--mortel); box-shadow: inset 0 0 0 1px var(--mortel); }
+.profil strong { font-size: 1rem; }
+.profil-tete { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.profil-num { background: var(--bitume); color: #fff; font-weight: 900; border-radius: 5px; padding: 2px 8px 0; }
+.profil[aria-pressed="true"] .profil-num { background: var(--mortel); }
+.profil-part { font-weight: 900; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.profil-pied { color: var(--encre-2); font-size: .85rem; margin-top: 4px; }
+
+.legende-chaleur .degrade.bleu { background: linear-gradient(90deg, #e7f0fb, #0d4f9e); }
+.classement.forces li { display: flex; justify-content: space-between; grid-template-columns: none; cursor: default; }
+.val-force { font-weight: 900; font-variant-numeric: tabular-nums; }
+
+.simu-police { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: start; }
+.grille-simu { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+.champ-simu { display: grid; gap: 5px; font-size: .88rem; font-weight: 700; color: var(--encre-2); }
+.champ-simu select { font: inherit; font-weight: 400; color: var(--encre); padding: 8px 10px; border-radius: 6px;
+                     border: 1px solid var(--trait); background: #fff; }
+.champ-simu .curseur { grid-template-columns: 1fr 40px; }
+.champ-simu output { font-size: 1.05rem; color: var(--encre); }
+.resultat-police { position: sticky; top: 84px; }
+.jauge-police { position: relative; height: 14px; border-radius: 7px; background: #474b51; margin: 18px 0 6px; }
+.jauge-police .rempli { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 7px; background: var(--jaune-route);
+                        width: 0; transition: width .6s ease; }
+.jauge-police .repere { position: absolute; top: -5px; bottom: -5px; width: 3px; background: #fff; }
+
+@media (max-width: 980px) {
+  .simu-police, .grille-simu { grid-template-columns: 1fr; }
+  .resultat-police { position: static; }
+}

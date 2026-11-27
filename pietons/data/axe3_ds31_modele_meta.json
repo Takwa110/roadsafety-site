@@ -1,0 +1,269 @@
+{
+ "axe": "Axe 3 — Usagers vulnérables & comportement piéton",
+ "objectif": "DS3.1 — la victime est-elle un piéton ou un conducteur ?",
+ "modele": "XGBoost (réglé)",
+ "cible": "is_pedestrian (1 = piéton, 0 = conducteur)",
+ "colonnes": [
+  "age_of_casualty",
+  "casualty_imd_decile",
+  "speed_limit",
+  "log_vehicles",
+  "is_male",
+  "is_weekend",
+  "is_dark",
+  "is_dark_unlit",
+  "adverse_weather",
+  "wet_road",
+  "is_urban",
+  "time_slot_journee",
+  "time_slot_nuit",
+  "time_slot_pointe_matin",
+  "time_slot_pointe_soir",
+  "time_slot_soiree",
+  "road_type_grp_bretelle",
+  "road_type_grp_double_voie",
+  "road_type_grp_rond_point",
+  "road_type_grp_sens_unique",
+  "road_type_grp_voie_simple",
+  "junction_grp_hors_intersection"
+ ],
+ "n_arbres_utilises": 338,
+ "n_arbres_dans_fichier": 388,
+ "seuil": 0.779,
+ "taux_pietons_train": 0.17902727203762706,
+ "scores_test": {
+  "F1 test (seuil)": 0.841,
+  "précision": 0.809,
+  "rappel": 0.875,
+  "accuracy": 0.941,
+  "ROC-AUC": 0.966,
+  "PR-AUC": 0.896
+ },
+ "objectif_F1": 0.75,
+ "meilleur_modele_du_tableau": "XGBoost (réglé)",
+ "hyperparametres": {
+  "subsample": 0.6,
+  "reg_lambda": 1,
+  "reg_alpha": 0,
+  "min_child_weight": 5,
+  "max_depth": 6,
+  "learning_rate": 0.05,
+  "gamma": 5,
+  "colsample_bytree": 0.8
+ },
+ "pretraitement": {
+  "jeu": "ds31",
+  "numeriques": [
+   "age_of_casualty",
+   "casualty_imd_decile",
+   "speed_limit",
+   "log_vehicles"
+  ],
+  "binaires": [
+   "is_male",
+   "is_weekend",
+   "is_dark",
+   "is_dark_unlit",
+   "adverse_weather",
+   "wet_road",
+   "is_urban"
+  ],
+  "one_hot": {
+   "time_slot": {
+    "frequentes": [
+     "journee",
+     "nuit",
+     "pointe_matin",
+     "pointe_soir",
+     "soiree"
+    ],
+    "rares": []
+   },
+   "road_type_grp": {
+    "frequentes": [
+     "bretelle",
+     "double_voie",
+     "rond_point",
+     "sens_unique",
+     "voie_simple"
+    ],
+    "rares": []
+   },
+   "junction_grp": {
+    "frequentes": [
+     "hors_intersection",
+     "intersection"
+    ],
+    "rares": []
+   }
+  },
+  "colonnes": [
+   "age_of_casualty",
+   "casualty_imd_decile",
+   "speed_limit",
+   "log_vehicles",
+   "is_male",
+   "is_weekend",
+   "is_dark",
+   "is_dark_unlit",
+   "adverse_weather",
+   "wet_road",
+   "is_urban",
+   "time_slot_journee",
+   "time_slot_nuit",
+   "time_slot_pointe_matin",
+   "time_slot_pointe_soir",
+   "time_slot_soiree",
+   "road_type_grp_bretelle",
+   "road_type_grp_double_voie",
+   "road_type_grp_rond_point",
+   "road_type_grp_sens_unique",
+   "road_type_grp_voie_simple",
+   "junction_grp_hors_intersection"
+  ],
+  "moyennes": [
+   39.08688220679715,
+   4.995419890760127,
+   36.46615650128964,
+   1.0270504100199667,
+   0.6665054619936277,
+   0.24493864739796692,
+   0.27907610757093004,
+   0.062144401456531634,
+   0.12730664921863147,
+   0.2546844181459566,
+   0.6553610036413291,
+   0.3571560650887574,
+   0.07239749279320286,
+   0.15265371339705658,
+   0.297275641025641,
+   0.12051708769534214,
+   0.016767656653011682,
+   0.15001280154756486,
+   0.05745287133970566,
+   0.02178870808678501,
+   0.7539779623729328,
+   0.5318165870125929
+  ],
+  "ecarts_types": [
+   18.221292137381145,
+   2.64888605414882,
+   14.62664047151695,
+   0.2381795656352774,
+   0.4714614842447775,
+   0.4300508184026876,
+   0.44854501864806023,
+   0.24141763569412458,
+   0.3333161656496063,
+   0.4356836757323048,
+   0.47525041667268314,
+   0.47916136140038745,
+   0.25914493209488193,
+   0.3596533847792147,
+   0.4570588958530785,
+   0.32556523043589186,
+   0.12839977548024917,
+   0.35708396900367256,
+   0.23270590648827305,
+   0.1459930145133454,
+   0.43069153071414484,
+   0.4989866779693322
+  ],
+  "codes_inconnus": {
+   "sex_of_casualty": [
+    -1,
+    9
+   ],
+   "age_of_casualty": [
+    -1
+   ],
+   "age_band_of_casualty": [
+    -1
+   ],
+   "pedestrian_location": [
+    -1,
+    10
+   ],
+   "pedestrian_movement": [
+    -1,
+    9
+   ],
+   "casualty_type": [
+    -1
+   ],
+   "casualty_class": [
+    -1
+   ],
+   "casualty_severity": [
+    -1
+   ],
+   "casualty_imd_decile": [
+    -1
+   ],
+   "casualty_distance_banding": [
+    -1
+   ],
+   "casualty_injury_based": [
+    -1
+   ],
+   "number_of_vehicles": [
+    -1
+   ],
+   "day_of_week": [
+    -1
+   ],
+   "road_type": [
+    -1,
+    9
+   ],
+   "speed_limit": [
+    -1,
+    99
+   ],
+   "junction_detail": [
+    -1,
+    99
+   ],
+   "pedestrian_crossing": [
+    -1,
+    99
+   ],
+   "light_conditions": [
+    -1
+   ],
+   "weather_conditions": [
+    -1,
+    9
+   ],
+   "road_surface_conditions": [
+    -1,
+    9
+   ],
+   "urban_or_rural_area": [
+    -1,
+    3
+   ]
+  },
+  "valeurs_imputation": {
+   "age_of_casualty": 35.0,
+   "casualty_imd_decile": 5.0,
+   "speed_limit": 30.0,
+   "number_of_vehicles": 2.0,
+   "casualty_adjusted_severity_serious": 0.0,
+   "sex_of_casualty": 1.0,
+   "casualty_type": 9.0,
+   "casualty_injury_based": 1.0,
+   "day_of_week": 6.0,
+   "road_type": 6.0,
+   "junction_detail": 0.0,
+   "pedestrian_crossing": 0.0,
+   "light_conditions": 1.0,
+   "weather_conditions": 1.0,
+   "road_surface_conditions": 1.0,
+   "urban_or_rural_area": 1.0,
+   "pedestrian_location": 5.0,
+   "pedestrian_movement": 99.0,
+   "hour": 17.0
+  }
+ }
+}

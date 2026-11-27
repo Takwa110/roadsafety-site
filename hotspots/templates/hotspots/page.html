@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+{% load static l10n %}
+{% block titre %}Hotspots et patrouilles{% endblock %}
+
+{% block entete %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
+{% endblock %}
+
+{% block contenu %}{% localize off %}
+<section class="heros">
+  <div class="contenu">
+    <div>
+      <h1>Les accidents graves ne tombent pas au hasard sur la carte.</h1>
+      <p>Où se concentrent les tués et blessés graves, à quelle heure, et comment couvrir le plus d'accidents
+        avec le moins de patrouilles possible.</p>
+    </div>
+    {% if d.hot_resume %}
+    <div class="panneau-vert" role="list" aria-label="Chiffres clés">
+      <div class="ligne" role="listitem"><span class="dest">Hotspots identifiés</span><span class="dist">{{ d.hot_resume.n }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Accidents graves par an (estimés)</span><span class="dist">{{ d.hot_resume.ksi_an }}</span></div>
+      <div class="ligne" role="listitem"><span class="dest">Part des 5 premiers hotspots</span><span class="dist">{{ d.hot_resume.top5_pct }} %</span></div>
+      {% if d.couverture_max %}<div class="ligne" role="listitem"><span class="dest">Couverts par {{ d.patrouilles|length }} patrouilles</span><span class="dist">{{ d.couverture_max }} %</span></div>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+  <div class="voie" aria-hidden="true"></div>
+  <div class="voie bord" aria-hidden="true"></div>
+</section>
+
+<div class="contenu itineraire">
+  <nav class="sorties" aria-label="Chapitres">
+    <p class="titre-sorties">Itinéraire</p>
+    <ol>
+      <li><a href="#carte"><span class="num">1</span>Les hotspots</a></li>
+      <li><a href="#moment"><span class="num">2</span>Le moment</a></li>
+      <li><a href="#patrouilles"><span class="num">3</span>Les patrouilles</a></li>
+      <li><a href="#profils"><span class="num">4</span>Les profils</a></li>
+      <li><a href="#modele"><span class="num">5</span>Le modèle KSI</a></li>
+      <li><a href="#donnees"><span class="num">6</span>Les données</a></li>
+    </ol>
+  </nav>
+
+  <div>
+    {% if not d.hotspots %}
+    <div class="erreur">
+      Les fichiers <code>hotspots.csv</code>, <code>heatmap_heure_jour.csv</code> et <code>patrouilles.csv</code>
+      sont absents de <code>hotspots/data/</code>. Lancez la cellule d'export de l'axe 6, puis copiez-les dans ce dossier.
+    </div>
+    {% endif %}
+
+    {% if d.hotspots %}
+    <section class="chapitre" id="carte">
+      <div class="panneau-bleu"><span class="num">1</span><h2>Les hotspots</h2></div>
+      <p class="constat">Les 5 premiers hotspots concentrent <strong>{{ d.hot_resume.top5_pct }} %</strong> des accidents graves du pays.</p>
+      <p class="explication">K-means sur les coordonnées des accidents graves (tués et blessés graves) depuis 2015,
+        un accident mortel comptant cinq fois et un accident grave trois fois. Les zones sont classées par densité :
+        accidents graves par an et par km².</p>
+      <div class="carte-et-liste">
+        <div class="plaque-blanche carte-cadre"><div id="carte-hotspots" class="carte" role="img" aria-label="Carte des hotspots d'accidents graves"></div></div>
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Les 10 zones les plus denses</h3>
+          <ol class="classement">
+            {% for h in d.top %}
+            <li data-hotspot="{{ h.id }}">
+              <span class="rang">{{ h.rang }}</span>
+              <span class="lieu">{{ h.lieu }}</span>
+              <span class="chiffres"><strong>{{ h.densite_fr }} graves/an par km²</strong> · {{ h.ksi_an }} graves/an, dont {{ h.mortels_an }} mortels</span>
+            </li>
+            {% endfor %}
+          </ol>
+          <p class="note">Classement par densité (accidents graves par an et par km²) : une petite zone très chargée passe
+            devant une grande zone qui compte plus d'accidents au total.</p>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.heatmap %}
+    <section class="chapitre" id="moment">
+      <div class="panneau-bleu"><span class="num">2</span><h2>Le moment</h2></div>
+      <p class="constat">Le pic d'accidents graves tombe le <strong>{{ d.heatmap_pic.jour|lower }} à {{ d.heatmap_pic.heure }} h</strong>.</p>
+      <p class="explication">Nombre estimé d'accidents graves par an, pour chaque heure de chaque jour. Plus la case est foncée, plus il y en a.</p>
+      <div class="plaque-blanche defilable">
+        <table class="chaleur">
+          <thead><tr><th></th>{% for h in d.heatmap.0.cellules %}<th>{{ h.h }}</th>{% endfor %}</tr></thead>
+          <tbody>
+            {% for l in d.heatmap %}
+            <tr><th scope="row">{{ l.court }}</th>
+              {% for c in l.cellules %}<td style="--p: {{ c.p }}" title="{{ l.jour }} {{ c.h }} h : {{ c.v }} accidents graves par an"></td>{% endfor %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <div class="legende-chaleur"><span>Moins</span><span class="degrade"></span><span>Plus</span></div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.patrouilles %}
+    <section class="chapitre" id="patrouilles">
+      <div class="panneau-bleu"><span class="num">3</span><h2>Les patrouilles</h2></div>
+      <p class="constat">{% if d.paliers.50 %}Avec <strong>{{ d.paliers.50 }} patrouilles</strong> bien placées, la moitié des accidents graves du pays est à moins de 5 km d'une équipe.{% elif d.paliers.25 %}Avec <strong>{{ d.paliers.25 }} patrouilles</strong> bien placées, un quart des accidents graves est à moins de 5 km d'une équipe.{% else %}Chaque patrouille est placée là où elle couvre le plus d'accidents graves encore non couverts.{% endif %}</p>
+      <p class="explication">Une patrouille est une équipe basée sur un point d'intervention : elle couvre les accidents graves à moins de 5 km.
+        Les 300 points candidats viennent d'un K-means fin sur les accidents graves. L'algorithme glouton de couverture maximale
+        ajoute à chaque étape le point qui couvre le plus d'accidents encore non couverts, jusqu'à 150 patrouilles :
+        chaque équipe est placée là où elle rapporte le plus. Pour chaque patrouille, on indique le créneau où elle sera la plus utile.</p>
+
+      <div class="plaque-blanche">
+        <div class="reglage">
+          <label for="nb-patrouilles">Nombre de patrouilles</label>
+          <input type="range" id="nb-patrouilles" min="1" max="{{ d.patrouilles|length }}" value="{% if d.paliers.25 %}{{ d.paliers.25 }}{% else %}10{% endif %}">
+          <output id="nb-sortie" for="nb-patrouilles">10</output>
+        </div>
+        <div class="stats-patrouilles">
+          <div><span class="grand" id="stat-couverture">-</span><span>des accidents graves couverts</span></div>
+          <div><span class="grand" id="stat-ksi">-</span><span>accidents graves par an à moins de 5 km d'une patrouille, sur {{ d.hot_resume.ksi_an }} au total. Le nombre d'accidents ne change pas : c'est la part couverte qui augmente.</span></div>
+        </div>
+        <div class="deux">
+          <div id="carte-patrouilles" class="carte" role="img" aria-label="Carte des patrouilles"></div>
+          <div>
+            <div style="height: 260px"><canvas id="g-couverture" aria-label="Couverture selon le nombre de patrouilles"></canvas></div>
+            <p class="note">Chaque patrouille ajoutée rapporte moins que la précédente : c'est le rendement décroissant de la couverture.
+              {% if not d.paliers.50 %}Même avec {{ d.patrouilles|length }} patrouilles, on ne couvre que {{ d.couverture_max }} % des accidents graves :
+              le reste est dispersé sur les routes de campagne, où une équipe fixe n'est pas la bonne réponse (radars, aménagements, limitations).{% endif %}</p>
+          </div>
+        </div>
+        <div class="defilable" style="margin-top: 18px">
+          <table class="simple" id="table-plan">
+            <thead><tr><th>Patrouille</th><th>Où</th><th>Créneau le plus chargé</th><th>Graves couverts/an</th><th>Couverture cumulée</th></tr></thead>
+            <tbody>
+              {% for p in d.patrouilles %}
+              <tr data-rang="{{ p.rang }}"><td>{{ p.rang }}</td><td>{{ p.lieu }}</td><td>{{ p.creneau }}, {{ p.jours|lower }}</td>
+                <td>{{ p.ksi_an|floatformat:0 }}</td><td>{{ p.cumul|floatformat:1 }} %</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.profils %}
+    <section class="chapitre" id="profils">
+      <div class="panneau-bleu"><span class="num">4</span><h2>Les profils</h2></div>
+      <p class="constat">Sur les {{ d.profil_pire.nom|lower }}, <strong>{{ d.profil_pire.ksi_fr }} %</strong> des accidents sont graves, contre {{ d.profil_moins.ksi_fr }} % sur les {{ d.profil_moins.nom|lower }}.</p>
+      <p class="explication">ACP sur les caractéristiques des collisions (17 composantes, 90 % de la variance), puis K-means en 10 profils.
+        Le nom de chaque profil vient de son type de route et d'intersection dominants.</p>
+      <div class="plaque-blanche">
+        <div class="barres importance">
+          {% for p in d.profils %}
+          <div class="barre-l profil-l" title="{{ p.part }} % des collisions ; limitation moyenne {{ p.vitesse }} mph ; {{ p.urbain }} % en ville ; {{ p.mortel_fr }} % mortelles">
+            <span class="lib">{{ p.nom }}</span>
+            <div class="piste"><div class="rempli" style="--w: {{ p.w }}%; background: var(--mortel)"></div></div>
+            <span class="val">{{ p.ksi_fr }} %</span>
+          </div>
+          {% endfor %}
+        </div>
+        <p class="note">Part d'accidents graves (tués + blessés graves) dans chaque profil. Survolez une barre pour voir sa taille, sa vitesse moyenne et sa part urbaine.</p>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.xgboost %}
+    <section class="chapitre" id="modele">
+      <div class="panneau-bleu"><span class="num">5</span><h2>Le modèle KSI</h2></div>
+      <p class="constat">XGBoost repère <strong>64 %</strong> des accidents graves de 2024-2025, sur des années qu'il n'a jamais vues.</p>
+      <p class="explication">Entraînement jusqu'en 2021, réglage du seuil sur 2022-2023, test sur 2024-2025. Ajouter le profil K-means
+        ne change presque rien : la position, l'heure et le type de route portent déjà l'information.</p>
+      <div class="plaque-blanche defilable">
+        <table class="simple">
+          <thead><tr><th>Modèle</th><th>ROC-AUC</th><th>PR-AUC</th><th>Précision</th><th>Rappel</th><th>F1</th></tr></thead>
+          <tbody>
+            {% for m in d.xgboost %}
+            <tr><td>{{ m.modele }}</td><td>{{ m.auc }}</td><td>{{ m.prauc }}</td><td>{{ m.precision }}</td><td>{{ m.rappel }}</td><td>{{ m.f1 }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <p class="note">Référence : un modèle au hasard aurait une PR-AUC de 0,257 (part d'accidents graves en test).</p>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if d.manquantes or d.imputation %}
+    <section class="chapitre" id="donnees">
+      <div class="panneau-bleu"><span class="num">6</span><h2>Les données</h2></div>
+      <p class="constat">2,4 millions de valeurs manquantes comblées, <strong>sans supprimer une seule collision</strong>.</p>
+      <p class="explication">Coordonnées reconstruites par conversion exacte entre la grille britannique (OSGB) et le GPS (WGS84),
+        variables catégorielles complétées par un modèle quand il bat la classe majoritaire, sinon par le mode.</p>
+      <div class="deux">
+        {% if d.manquantes %}
+        <div class="plaque-blanche">
+          <h3 style="margin-top:0">Valeurs manquantes avant nettoyage</h3>
+          <div class="barres importance">
+            {% for m in d.manquantes %}
+            <div class="barre-l"><span class="lib code">{{ m.col }}</span>
+              <div class="piste"><div class="rempli" style="--w: {{ m.w }}%"></div></div>
+              <span class="val">{{ m.avant }}</span></div>
+            {% endfor %}
+          </div>
+          <p class="note">Après nettoyage : 0 partout.</p>
+        </div>
+        {% endif %}
+        {% if d.imputation %}
+        <div class="plaque-blanche defilable">
+          <h3 style="margin-top:0">Comment chaque colonne a été complétée</h3>
+          <table class="simple">
+            <thead><tr><th>Colonne</th><th>Remplies</th><th>Méthode</th><th>Exactitude</th></tr></thead>
+            <tbody>
+              {% for i in d.imputation %}
+              <tr><td class="code">{{ i.col }}</td><td>{{ i.n }}</td><td>{{ i.methode }}</td>
+                <td>{{ i.acc }} % <small>(réf. {{ i.ref }} %)</small> {% if i.gagne %}<span class="ok" title="Le modèle bat la classe majoritaire">✓</span>{% endif %}</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% endif %}
+      </div>
+    </section>
+    {% endif %}
+  </div>
+</div>
+{{ carte|json_script:"donnees-carte" }}
+{% endlocalize %}{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{% static 'hotspots/hotspots.js' %}"></script>
+{% endblock %}

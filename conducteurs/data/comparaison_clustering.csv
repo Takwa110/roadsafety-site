@@ -1,0 +1,3 @@
+methode,n_clusters,bruit_pct,silhouette,davies_bouldin,calinski_harabasz,couvre_tout
+K-means (k=4),4,0.0,0.382,0.857,50133,oui
+DBSCAN (eps=0.304),9,6.3,0.118,0.562,42,non

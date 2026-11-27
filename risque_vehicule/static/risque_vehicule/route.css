@@ -1,0 +1,341 @@
+/* UK Road Safety : identité inspirée de la signalisation routière britannique */
+:root {
+  --bitume: #2e3135;
+  --bitume-2: #3b3f44;
+  --beton: #eceeea;
+  --panneau: #ffffff;
+  --encre: #1c1f22;
+  --encre-2: #5b6168;
+  --trait: #d6d9d4;
+  --bleu-autoroute: #0d4f9e;
+  --vert-route: #00703c;
+  --jaune-route: #ffd200;
+  --rouge-cercle: #d4202a;
+  --grave: #257de0;
+  --mortel: #dc3c3d;
+  --bon: #0aac23;
+  --alerte: #fbb315;
+  --critique: #dc3c3d;
+  --rayon-panneau: 10px;
+  --police: "Overpass", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--police); background: var(--beton); color: var(--encre);
+       line-height: 1.55; font-size: 17px; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--jaune-route); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ------------------------------------------------ en-tête */
+.entete { background: var(--bitume); color: #fff; position: sticky; top: 0; z-index: 20;
+          border-bottom: 4px solid var(--jaune-route); }
+.entete .barre { max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex;
+                 align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.marque { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.marque .plaque { background: var(--vert-route); color: var(--jaune-route); font-weight: 900;
+                  padding: 3px 10px 1px; border-radius: 5px; border: 2px solid #fff; font-size: 1.05rem; }
+.marque .nom { font-weight: 700; letter-spacing: .01em; }
+.entete nav { display: flex; gap: 6px; }
+.entete nav a { text-decoration: none; padding: 7px 14px 5px; border-radius: 6px; font-weight: 700;
+                color: #c9cdd2; }
+.entete nav a:hover { color: #fff; background: var(--bitume-2); }
+.entete nav a.actif { background: var(--bleu-autoroute); color: #fff; box-shadow: inset 0 0 0 2px #fff; }
+
+main { display: block; }
+.contenu { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+/* ------------------------------------------------ héros (tableau de bord) */
+.heros { background: var(--bitume); color: #fff; position: relative; overflow: hidden; }
+.heros .contenu { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center;
+                  padding-top: 64px; padding-bottom: 110px; }
+.heros h1 { font-size: clamp(2.2rem, 4.6vw, 3.9rem); line-height: 1.04; margin: 0 0 20px;
+            font-weight: 900; letter-spacing: -.02em; max-width: 14ch; }
+.heros p { color: #c9cdd2; font-size: 1.15rem; max-width: 46ch; margin: 0; }
+.voie { position: absolute; left: 0; right: 0; bottom: 34px; height: 8px;
+        background: repeating-linear-gradient(90deg, #f4f4f0 0 70px, transparent 70px 130px);
+        animation: defile 1.6s linear infinite; }
+.voie.bord { bottom: 12px; height: 4px; background: var(--jaune-route); animation: none; }
+.voie.bord::after { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 4px;
+                    background: var(--jaune-route); }
+@keyframes defile { to { background-position: -130px 0; } }
+
+/* Panneau vert de direction (chiffres clés) */
+.panneau-vert { background: var(--vert-route); border: 4px solid #fff; border-radius: 14px;
+                padding: 18px 22px; box-shadow: 0 0 0 4px var(--vert-route); }
+.panneau-vert .ligne { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline;
+                       padding: 10px 0; border-bottom: 2px solid rgba(255,255,255,.25); }
+.panneau-vert .ligne:last-child { border-bottom: 0; }
+.panneau-vert .dest { font-weight: 700; font-size: 1.05rem; }
+.panneau-vert .dist { color: var(--jaune-route); font-weight: 900; font-size: 1.5rem;
+                      font-variant-numeric: tabular-nums; }
+
+/* ------------------------------------------------ itinéraire */
+.itineraire { display: grid; grid-template-columns: 210px 1fr; gap: 40px; padding-top: 48px;
+              padding-bottom: 80px; }
+.sorties { position: sticky; top: 90px; align-self: start; }
+.sorties ol { list-style: none; margin: 0; padding: 0; border-left: 4px solid var(--bitume); }
+.sorties li a { display: flex; gap: 10px; align-items: center; padding: 7px 0 7px 14px;
+                text-decoration: none; color: var(--encre-2); font-weight: 600; font-size: .95rem; }
+.sorties li a:hover { color: var(--encre); }
+.sorties li a .num { background: var(--bitume); color: #fff; min-width: 26px; height: 22px;
+                     border-radius: 4px; display: grid; place-items: center; font-size: .8rem;
+                     font-weight: 800; padding-top: 2px; }
+.sorties .titre-sorties { font-weight: 800; margin: 0 0 10px; font-size: .95rem; }
+
+.chapitre { margin-bottom: 72px; scroll-margin-top: 90px; }
+.panneau-bleu { display: inline-flex; align-items: center; gap: 14px; background: var(--bleu-autoroute);
+                color: #fff; padding: 10px 20px 8px 12px; border-radius: var(--rayon-panneau);
+                box-shadow: inset 0 0 0 3px var(--bleu-autoroute), inset 0 0 0 5px #fff;
+                margin-bottom: 22px; }
+.panneau-bleu .num { background: #fff; color: var(--bleu-autoroute); font-weight: 900; border-radius: 5px;
+                     padding: 2px 9px 0; font-size: 1rem; }
+.panneau-bleu h2 { margin: 0; font-size: 1.35rem; font-weight: 800; }
+.constat { font-size: clamp(1.4rem, 2.4vw, 2rem); line-height: 1.2; font-weight: 800; margin: 0 0 10px;
+           max-width: 30ch; letter-spacing: -.01em; }
+.constat strong { background: var(--jaune-route); padding: 0 6px; border-radius: 3px; }
+.explication { color: var(--encre-2); max-width: 64ch; margin: 0 0 26px; }
+
+.plaque-blanche { background: var(--panneau); border-radius: 12px; padding: 24px;
+                  border: 1px solid var(--trait); }
+.deux { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.note { color: var(--encre-2); font-size: .9rem; margin: 12px 0 0; }
+
+/* Interrupteur grave / mortel */
+.bascule { display: inline-flex; background: var(--beton); border-radius: 999px; padding: 4px;
+           margin-bottom: 18px; border: 1px solid var(--trait); }
+.bascule button { border: 0; background: none; font: inherit; font-weight: 700; padding: 6px 16px 4px;
+                  border-radius: 999px; cursor: pointer; color: var(--encre-2); }
+.bascule button[aria-pressed="true"] { background: var(--encre); color: #fff; }
+
+/* Barres HTML */
+.barres { display: grid; gap: 10px; }
+.barre-l { display: grid; grid-template-columns: minmax(130px, 210px) 1fr 64px; gap: 14px;
+           align-items: center; }
+.barre-l .lib { font-weight: 600; display: flex; gap: 8px; align-items: center; }
+.barre-l .lib .ico { font-size: 1.3rem; width: 1.6rem; text-align: center; }
+.barre-l .piste { background: var(--beton); height: 22px; border-radius: 0 4px 4px 0; position: relative; }
+.barre-l .rempli { height: 100%; border-radius: 0 4px 4px 0; background: var(--mortel);
+                   transition: width .5s ease; width: var(--w-mortel); }
+.barre-l .val { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
+.barres[data-mode="grave"] .rempli { background: var(--grave); width: var(--w-grave); }
+.barres .v-grave { display: none; }
+.barres[data-mode="grave"] .v-grave { display: inline; }
+.barres[data-mode="grave"] .v-mortel { display: none; }
+.barres.importance .rempli { background: var(--bleu-autoroute); width: var(--w); }
+
+/* Panneaux de vitesse */
+.limites { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; align-items: end; }
+.limite { display: grid; justify-items: center; gap: 10px; }
+.limite .colonne { width: 46px; background: var(--mortel); border-radius: 4px 4px 0 0;
+                   height: calc(var(--h) * 1.8px + 4px); transition: height .5s ease; }
+.limites[data-mode="grave"] .colonne { background: var(--grave); height: calc(var(--hg) * 1.8px + 4px); }
+.limite .chiffre { font-weight: 900; font-variant-numeric: tabular-nums; }
+.rond { width: 74px; height: 74px; border-radius: 50%; background: #fff; border: 9px solid var(--rouge-cercle);
+        display: grid; place-items: center; font-weight: 900; font-size: 1.45rem; color: var(--encre);
+        padding-top: 3px; }
+.limites .v-grave { display: none; }
+.limites[data-mode="grave"] .v-grave { display: inline; }
+.limites[data-mode="grave"] .v-mortel { display: none; }
+
+/* Ville / campagne */
+.zones { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-radius: 12px; overflow: hidden; }
+.zone { padding: 28px; color: #fff; min-height: 220px; display: flex; flex-direction: column;
+        justify-content: space-between; }
+.zone.ville { background: linear-gradient(180deg, #4d5560, #343a41); }
+.zone.campagne { background: linear-gradient(180deg, #3f7d4e, #2b5a37); }
+.zone .grand { font-size: 3.2rem; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.zone .petit { color: rgba(255,255,255,.8); }
+.zone h3 { margin: 0; font-size: 1.2rem; }
+
+/* Matrice de confusion */
+.matrice { border-collapse: separate; border-spacing: 4px; width: 100%; }
+.matrice th { font-size: .9rem; color: var(--encre-2); font-weight: 700; padding: 6px; text-align: center; }
+.matrice th.ligne { text-align: right; }
+.matrice td { text-align: center; padding: 14px 6px; border-radius: 6px; font-weight: 800;
+              background: color-mix(in srgb, var(--bleu-autoroute) calc(var(--p) * 1%), #f3f4f1); }
+.matrice td.fonce { color: #fff; }
+.matrice td small { display: block; font-weight: 500; font-size: .78rem; opacity: .85; }
+
+/* Cercle de corrélation */
+.cercle svg { width: 100%; max-width: 440px; height: auto; display: block; margin: 0 auto; }
+.cercle text { font-family: var(--police); font-size: 11px; fill: var(--encre); }
+
+/* Tableau modèles */
+table.simple { border-collapse: collapse; width: 100%; font-size: .95rem; margin-top: 16px; }
+table.simple th, table.simple td { padding: 9px 10px; border-bottom: 1px solid var(--trait); text-align: left; }
+table.simple th { color: var(--encre-2); }
+table.simple tr.retenu td { font-weight: 800; }
+
+/* Appel vers le simulateur */
+.appel { background: var(--bleu-autoroute); color: #fff; border-radius: 16px; padding: 40px;
+         display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
+         box-shadow: inset 0 0 0 5px var(--bleu-autoroute), inset 0 0 0 8px #fff; }
+.appel h2 { margin: 0 0 6px; font-size: 1.8rem; }
+.appel p { margin: 0; color: #d6e2f3; }
+.bouton { display: inline-block; background: var(--jaune-route); color: var(--encre); font-weight: 900;
+          padding: 14px 26px 11px; border-radius: 8px; text-decoration: none; border: 0; font: inherit;
+          font-weight: 900; cursor: pointer; }
+.bouton:hover { filter: brightness(1.05); }
+
+.erreur { background: #fdecea; border-left: 6px solid var(--critique); padding: 16px; border-radius: 6px;
+          margin: 30px 0; }
+
+/* ------------------------------------------------ simulateur */
+.scene { position: relative; height: 300px; overflow: hidden; background: var(--ciel, #8ec5ec);
+         transition: background 1s ease; }
+.scene .astre { position: absolute; top: 34px; right: 14%; width: 54px; height: 54px; border-radius: 50%;
+                background: #ffe680; box-shadow: 0 0 40px #ffe680; transition: all 1s ease; }
+.scene[data-nuit="1"] .astre { background: #f2f2ea; box-shadow: 0 0 24px rgba(255,255,255,.5);
+                               width: 40px; height: 40px; }
+.scene .decor { position: absolute; left: 0; right: 0; bottom: 120px; height: 70px; transition: opacity .6s; }
+.scene .decor.ville { background:
+    linear-gradient(#4b525a, #4b525a) 4% 100%/7% 80% no-repeat,
+    linear-gradient(#59616a, #59616a) 12% 100%/5% 55% no-repeat,
+    linear-gradient(#4b525a, #4b525a) 19% 100%/8% 100% no-repeat,
+    linear-gradient(#59616a, #59616a) 73% 100%/6% 70% no-repeat,
+    linear-gradient(#4b525a, #4b525a) 81% 100%/9% 95% no-repeat,
+    linear-gradient(#59616a, #59616a) 92% 100%/6% 60% no-repeat; }
+.scene .decor.campagne { background:
+    radial-gradient(ellipse at 20% 100%, #4c8a4f 0 30%, transparent 31%),
+    radial-gradient(ellipse at 70% 100%, #3f7a45 0 35%, transparent 36%),
+    radial-gradient(ellipse at 95% 100%, #4c8a4f 0 25%, transparent 26%); }
+.scene[data-zone="1"] .decor.campagne, .scene[data-zone="2"] .decor.ville { opacity: 0; }
+.scene .sol { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: var(--herbe, #5b8f4e);
+              transition: background 1s; }
+.scene[data-zone="1"] .sol { background: #8a9097; }
+.scene .route { position: absolute; left: 50%; bottom: 0; width: 1400px; height: 120px; transform: translateX(-50%);
+                background: var(--bitume); clip-path: polygon(46% 0, 54% 0, 100% 100%, 0 100%); }
+.scene .ligne-centre { position: absolute; left: 50%; bottom: 0; width: 8px; height: 120px; transform: translateX(-50%);
+                       background: repeating-linear-gradient(0deg, #f4f4f0 0 18px, transparent 18px 36px);
+                       clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+                       animation: avance var(--vitesse, 1s) linear infinite; }
+@keyframes avance { to { background-position: 0 36px; } }
+.scene .vehicule { position: absolute; left: 50%; bottom: 14px; transform: translateX(-125%);  /* on roule à gauche */
+                   font-size: 64px; line-height: 1; filter: drop-shadow(0 6px 4px rgba(0,0,0,.35)); }
+.scene .meteo { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .6s; }
+.scene[data-meteo="2"] .pluie, .scene[data-meteo="3"] .neige, .scene[data-meteo="7"] .brouillard { opacity: 1; }
+.scene .pluie { background: repeating-linear-gradient(105deg, transparent 0 14px, rgba(220,235,255,.55) 14px 15px);
+                background-size: 100% 200%; animation: chute .5s linear infinite; }
+.scene .neige { background-image: radial-gradient(#fff 1.6px, transparent 2px), radial-gradient(#fff 1.2px, transparent 1.6px);
+                background-size: 38px 38px, 23px 23px; animation: flocons 3s linear infinite; }
+.scene .brouillard { background: linear-gradient(180deg, rgba(225,228,230,.85), rgba(225,228,230,.55)); }
+@keyframes chute { to { background-position: 0 100%; } }
+@keyframes flocons { to { background-position: 0 38px, 0 23px; } }
+.scene .lampadaires { position: absolute; inset: 0; opacity: 0; transition: opacity .6s;
+                      background: radial-gradient(circle at 30% 52%, rgba(255,214,120,.55) 0 3%, transparent 12%),
+                                  radial-gradient(circle at 70% 52%, rgba(255,214,120,.55) 0 3%, transparent 12%); }
+.scene[data-lumiere="4"] .lampadaires { opacity: 1; }
+.scene .scenarios { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+.scenarios button { border: 2px solid #fff; background: rgba(28,31,34,.82); color: #fff; font: inherit;
+                    font-weight: 700; font-size: .9rem; padding: 7px 14px 5px; border-radius: 999px; cursor: pointer; }
+.scenarios button:hover { background: var(--encre); }
+.scene .titre-scene { position: absolute; left: 24px; top: 20px; color: #fff; max-width: 640px; z-index: 2;
+                      text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+.scene .titre-scene h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 900; line-height: 1.1; }
+.scene .titre-scene p { margin: 6px 0 0; }
+
+.simulateur { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; padding-top: 28px;
+              padding-bottom: 80px; align-items: start; }
+.groupe { background: var(--panneau); border: 1px solid var(--trait); border-radius: 12px; padding: 20px 22px;
+          margin-bottom: 16px; }
+.groupe > h2 { margin: 0 0 14px; font-size: 1.1rem; }
+.champ { margin-bottom: 16px; }
+.champ:last-child { margin-bottom: 0; }
+.champ > .etiquette { font-weight: 700; font-size: .92rem; color: var(--encre-2); margin-bottom: 8px; display: block; }
+
+.puces { display: flex; flex-wrap: wrap; gap: 8px; }
+.puce { position: relative; }
+.puce input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.puce > span { display: inline-flex; gap: 6px; align-items: center; padding: 7px 14px 5px; border-radius: 8px;
+             border: 2px solid var(--trait); background: #fff; font-weight: 600; font-size: .95rem; }
+.puce input:checked + span { border-color: var(--encre); background: var(--encre); color: #fff; }
+.puce input:focus-visible + span { outline: 3px solid var(--jaune-route); outline-offset: 2px; }
+.puce.vehicule > span { flex-direction: column; padding: 8px 10px 6px; min-width: 86px; gap: 2px; }
+.puce.vehicule .ico { font-size: 1.8rem; line-height: 1.1; }
+.puce.rond-vitesse > span { width: 60px; height: 60px; border-radius: 50%; border: 7px solid var(--rouge-cercle);
+                          justify-content: center; font-weight: 900; font-size: 1.15rem; padding: 4px 0 0; }
+.puce.rond-vitesse input:checked + span { background: #fff; color: var(--encre); border-color: var(--rouge-cercle);
+                                          box-shadow: 0 0 0 4px var(--encre); }
+
+.curseur { display: grid; grid-template-columns: 1fr 64px; gap: 14px; align-items: center; }
+.curseur output { font-weight: 900; font-size: 1.15rem; text-align: right; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--bleu-autoroute); }
+.avance summary { cursor: pointer; font-weight: 800; }
+.avance .grille-av { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+.avance label { display: block; font-size: .88rem; color: var(--encre-2); font-weight: 600; margin-bottom: 4px; }
+.avance input[type=number], .avance select { width: 100%; padding: 8px 10px; border-radius: 6px;
+                                            border: 1px solid var(--trait); font: inherit; background: #fff; }
+.case { display: flex; gap: 8px; align-items: center; padding-top: 22px; }
+
+.tableau-bord { position: sticky; top: 84px; }
+.cadran { background: var(--bitume); color: #fff; border-radius: 16px; padding: 22px 22px 18px; text-align: center; }
+.cadran h2 { margin: 0 0 2px; font-size: 1.05rem; color: #c9cdd2; font-weight: 700; }
+.cadran svg text { font-family: var(--police); }
+.cadran svg { width: 100%; max-width: 360px; display: block; margin: 0 auto; }
+.cadran .aiguille { transform-origin: 160px 160px; transition: transform .8s cubic-bezier(.3,1.4,.5,1); }
+.cadran .valeur { font-size: 3.2rem; font-weight: 900; line-height: 1; margin-top: -18px;
+                  font-variant-numeric: tabular-nums; }
+.cadran .statut { display: inline-flex; gap: 8px; align-items: center; margin-top: 10px; padding: 5px 12px 3px;
+                  border-radius: 999px; font-weight: 800; font-size: .95rem; }
+.statut.faible { background: var(--bon); }
+.statut.moyen { background: var(--alerte); color: var(--encre); }
+.statut.eleve { background: var(--critique); }
+.cadran .aide { color: #a9aeb4; font-size: .85rem; margin: 12px 0 0; }
+
+.classes { background: var(--panneau); border: 1px solid var(--trait); border-radius: 12px; padding: 18px 20px;
+           margin-top: 14px; }
+.classe { display: grid; grid-template-columns: 130px 1fr 56px; gap: 10px; align-items: center; margin: 8px 0; }
+.classe .piste { height: 12px; background: var(--beton); border-radius: 6px; position: relative; }
+.classe .piste::after { content: ""; position: absolute; left: 33.3%; top: -4px; bottom: -4px; width: 2px;
+                        background: var(--encre); }
+.classe .rempli { height: 100%; border-radius: 6px; background: var(--bleu-autoroute); transition: width .6s ease; }
+.classe .val { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+.leviers { background: var(--panneau); border: 1px solid var(--trait); border-radius: 12px; padding: 18px 20px;
+           margin-top: 14px; }
+.leviers h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.leviers ul { list-style: none; margin: 0; padding: 0; }
+.leviers li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0;
+              border-bottom: 1px solid var(--trait); }
+.leviers li:last-child { border-bottom: 0; }
+.leviers .gain { font-weight: 800; color: #006c10; white-space: nowrap; }
+.chargement { opacity: .55; transition: opacity .2s; }
+
+/* ------------------------------------------------ responsive / mouvement */
+@media (max-width: 980px) {
+  .heros .contenu, .simulateur, .deux { grid-template-columns: 1fr; }
+  .itineraire { grid-template-columns: 1fr; }
+  .sorties { display: none; }
+  .tableau-bord { position: static; }
+  .limites { grid-template-columns: repeat(3, 1fr); row-gap: 28px; }
+}
+@media (max-width: 560px) {
+  .barre-l { grid-template-columns: 110px 1fr 54px; }
+  .zones { grid-template-columns: 1fr; }
+  .avance .grille-av { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* État de la chaussée dans la scène */
+.scene[data-chaussee="2"] .route { background: linear-gradient(180deg, #2a3442, #3e4a58); }
+.scene[data-chaussee="3"] .route, .scene[data-chaussee="4"] .route { background: linear-gradient(180deg, #8d9aa8, #c9d3dc); }
+.scene[data-chaussee="3"] .sol, .scene[data-chaussee="4"] .sol { background: #e8eef2; }
+
+/* ------------------------------------------------ accueil : panneau de direction */
+.accueil-heros { grid-template-columns: 1fr 1.1fr !important; }
+.panneau-direction { background: var(--bleu-autoroute); border-radius: 14px; padding: 8px 22px;
+                     box-shadow: inset 0 0 0 4px var(--bleu-autoroute), inset 0 0 0 7px #fff; }
+.direction { display: grid; grid-template-columns: auto 1fr; gap: 16px; padding: 18px 0;
+             border-bottom: 2px solid rgba(255,255,255,.3); }
+.direction:last-child { border-bottom: 0; }
+.route-num { background: var(--vert-route); color: var(--jaune-route); font-weight: 900; font-size: 1.3rem;
+             padding: 6px 12px 3px; border-radius: 6px; border: 2px solid #fff; align-self: start; }
+.direction-texte { display: grid; gap: 4px; color: #d6e2f3; }
+.direction-texte strong { color: #fff; font-size: 1.2rem; }
+.direction-liens { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.direction-liens a { background: #fff; color: var(--bleu-autoroute); font-weight: 800; text-decoration: none;
+                     padding: 6px 14px 4px; border-radius: 6px; }
+.direction-liens a:hover { background: var(--jaune-route); color: var(--encre); }

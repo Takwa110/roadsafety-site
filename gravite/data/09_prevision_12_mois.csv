@@ -1,0 +1,37 @@
+mois,gravite,modele,prevision,borne_basse,borne_haute
+2026-01-01,Mortel,Moyenne saisonniere,117.0,91.0,143.0
+2026-02-01,Mortel,Moyenne saisonniere,89.0,63.0,115.0
+2026-03-01,Mortel,Moyenne saisonniere,114.0,88.0,139.0
+2026-04-01,Mortel,Moyenne saisonniere,118.0,93.0,144.0
+2026-05-01,Mortel,Moyenne saisonniere,127.0,101.0,153.0
+2026-06-01,Mortel,Moyenne saisonniere,127.0,101.0,153.0
+2026-07-01,Mortel,Moyenne saisonniere,139.0,114.0,165.0
+2026-08-01,Mortel,Moyenne saisonniere,148.0,122.0,174.0
+2026-09-01,Mortel,Moyenne saisonniere,128.0,102.0,154.0
+2026-10-01,Mortel,Moyenne saisonniere,131.0,106.0,157.0
+2026-11-01,Mortel,Moyenne saisonniere,130.0,105.0,156.0
+2026-12-01,Mortel,Moyenne saisonniere,141.0,115.0,167.0
+2026-01-01,Grave,Ridge,1942.0,1695.0,2190.0
+2026-02-01,Grave,Ridge,1739.0,1491.0,1986.0
+2026-03-01,Grave,Ridge,1998.0,1750.0,2246.0
+2026-04-01,Grave,Ridge,2025.0,1777.0,2272.0
+2026-05-01,Grave,Ridge,2186.0,1938.0,2434.0
+2026-06-01,Grave,Ridge,2190.0,1942.0,2438.0
+2026-07-01,Grave,Ridge,2290.0,2042.0,2538.0
+2026-08-01,Grave,Ridge,2293.0,2045.0,2541.0
+2026-09-01,Grave,Ridge,2182.0,1934.0,2430.0
+2026-10-01,Grave,Ridge,2176.0,1928.0,2424.0
+2026-11-01,Grave,Ridge,2047.0,1799.0,2295.0
+2026-12-01,Grave,Ridge,2046.0,1798.0,2294.0
+2026-01-01,Leger,Random Forest,6134.0,5589.0,6679.0
+2026-02-01,Leger,Random Forest,5519.0,4973.0,6064.0
+2026-03-01,Leger,Random Forest,6196.0,5651.0,6741.0
+2026-04-01,Leger,Random Forest,5967.0,5422.0,6513.0
+2026-05-01,Leger,Random Forest,6291.0,5745.0,6836.0
+2026-06-01,Leger,Random Forest,6202.0,5657.0,6748.0
+2026-07-01,Leger,Random Forest,6290.0,5744.0,6835.0
+2026-08-01,Leger,Random Forest,6123.0,5578.0,6668.0
+2026-09-01,Leger,Random Forest,6103.0,5558.0,6649.0
+2026-10-01,Leger,Random Forest,6225.0,5680.0,6771.0
+2026-11-01,Leger,Random Forest,6775.0,6230.0,7321.0
+2026-12-01,Leger,Random Forest,6145.0,5600.0,6691.0

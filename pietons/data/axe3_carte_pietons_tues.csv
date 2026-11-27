@@ -1,0 +1,1924 @@
+latitude,longitude,collision_year,hour,lumiere,age_of_casualty,speed_limit,zone
+53.38264,-2.95468,2021,21,Nuit – éclairage allumé,69.0,30.0,Urbain
+53.78406,-1.73519,2021,18,Nuit – éclairage allumé,10.0,40.0,Urbain
+50.72328,-1.95414,2021,18,Jour,72.0,30.0,Urbain
+51.48326,-0.32683,2022,22,Nuit – éclairage allumé,88.0,40.0,Urbain
+54.9095,-1.38296,2022,17,Nuit – éclairage allumé,66.0,30.0,Urbain
+53.72554,-1.35865,2022,20,Nuit – éclairage allumé,84.0,30.0,Urbain
+51.53679,-0.19206,2023,15,Jour,71.0,20.0,Urbain
+53.6455,-2.65312,2023,12,Jour,61.0,20.0,Urbain
+53.48626,-2.98168,2023,21,Nuit – éclairage allumé,63.0,20.0,Urbain
+53.81228,-1.53793,2023,8,Nuit – éclairage éteint,4.0,30.0,Urbain
+52.45742,-2.13117,2023,10,Jour,62.0,30.0,Urbain
+52.64417,-2.47368,2023,10,Jour,81.0,60.0,Rural
+51.53279,-0.10915,2024,14,Jour,66.0,20.0,Urbain
+52.57371,-1.5414,2024,8,Jour,91.0,30.0,Urbain
+53.02243,-1.48445,2024,11,Jour,74.0,30.0,Urbain
+51.88383,-0.53031,2024,15,Nuit – éclairage allumé,41.0,30.0,Urbain
+53.4093,-2.97849,2025,23,Nuit – éclairage allumé,27.0,40.0,Urbain
+52.47123,0.60486,2025,17,Nuit – sans éclairage,12.0,30.0,Rural
+51.2167,0.39964,2025,17,Nuit – sans éclairage,59.0,70.0,Rural
+51.51232,0.02026,2021,23,Nuit – éclairage allumé,50.0,30.0,Urbain
+52.57522,-0.25705,2021,16,Nuit – éclairage allumé,39.0,30.0,Urbain
+51.51642,-0.14263,2022,12,Jour,82.0,20.0,Urbain
+51.41157,-0.22528,2022,1,Nuit – éclairage allumé,37.0,20.0,Urbain
+53.59056,-2.29533,2022,23,Nuit – éclairage allumé,63.0,30.0,Urbain
+53.43448,-1.35542,2022,13,Jour,87.0,40.0,Urbain
+52.62111,1.26441,2022,7,Jour,55.0,30.0,Urbain
+52.05996,-0.76506,2022,17,Jour,15.0,70.0,Urbain
+51.61053,-1.10589,2023,12,Jour,54.0,50.0,Rural
+55.86474,-4.13369,2023,20,Nuit – éclairage allumé,64.0,30.0,Urbain
+55.87525,-3.16463,2023,6,Nuit – éclairage allumé,88.0,30.0,Urbain
+51.56856,0.08357,2024,23,Nuit – éclairage allumé,46.0,30.0,Urbain
+51.53661,-3.67794,2024,14,Jour,66.0,20.0,Urbain
+56.41349,-5.47229,2024,1,Nuit – éclairage allumé,59.0,30.0,Urbain
+53.55754,-0.02788,2025,20,Jour,16.0,20.0,Urbain
+50.22431,-5.29694,2025,22,Nuit – sans éclairage,35.0,70.0,Rural
+51.9252,-2.37908,2025,18,Nuit – sans éclairage,50.0,50.0,Rural
+51.59799,-0.0915,2021,14,Jour,64.0,30.0,Urbain
+52.48048,-2.99126,2021,5,Nuit – sans éclairage,17.0,60.0,Rural
+53.57224,-2.58894,2022,21,Nuit – éclairage allumé,71.0,30.0,Rural
+53.48091,-2.23525,2022,21,Jour,60.0,30.0,Urbain
+51.22827,-0.62284,2022,3,Nuit – éclairage inconnu,25.0,50.0,Rural
+54.56649,-1.33287,2023,12,Jour,91.0,30.0,Urbain
+51.12526,1.30575,2023,19,Nuit – éclairage allumé,53.0,30.0,Urbain
+50.92988,-2.94629,2023,4,Nuit – sans éclairage,74.0,60.0,Rural
+56.4026,-3.48561,2023,13,Jour,42.0,70.0,Rural
+56.10478,-3.3489,2023,13,Jour,38.0,30.0,Urbain
+51.51142,-0.29614,2024,20,Jour,33.0,20.0,Urbain
+53.49963,-2.21966,2024,21,Nuit – éclairage allumé,45.0,30.0,Urbain
+52.86565,-3.04511,2024,13,Jour,88.0,30.0,Urbain
+52.69767,-1.29235,2025,4,Nuit – sans éclairage,31.0,70.0,Rural
+51.06935,-1.7999,2025,10,Jour,64.0,20.0,Urbain
+51.62134,-0.2777,2021,16,Jour,67.0,50.0,Urbain
+51.55391,-0.31466,2021,17,Jour,13.0,20.0,Urbain
+53.52516,-2.54825,2021,18,Nuit – éclairage allumé,89.0,30.0,Urbain
+53.79231,-1.51244,2021,19,Nuit – éclairage allumé,20.0,30.0,Urbain
+51.59996,-2.88572,2021,6,Nuit – éclairage allumé,61.0,70.0,Rural
+55.81945,-3.98903,2021,20,Nuit – éclairage allumé,73.0,30.0,Urbain
+51.55697,-0.2535,2022,21,Nuit – éclairage allumé,35.0,40.0,Urbain
+51.37551,-0.01636,2022,7,Jour,89.0,30.0,Urbain
+54.66171,-1.50009,2022,2,Nuit – sans éclairage,30.0,70.0,Rural
+53.77051,-1.25056,2022,6,Nuit – sans éclairage,61.0,60.0,Rural
+55.97601,-3.62638,2022,18,Nuit – éclairage allumé,81.0,20.0,Urbain
+52.4955,-1.85297,2023,1,Nuit – éclairage allumé,69.0,30.0,Urbain
+52.96539,-1.18134,2023,22,Nuit – éclairage allumé,67.0,30.0,Urbain
+53.51059,-1.14432,2024,21,Jour,72.0,40.0,Urbain
+52.42201,-1.52033,2024,16,Jour,12.0,30.0,Urbain
+53.47119,-2.63554,2021,17,Jour,39.0,60.0,Rural
+51.89642,-2.06873,2021,11,Jour,77.0,30.0,Urbain
+53.77536,-1.54653,2022,16,Jour,5.0,30.0,Urbain
+52.65283,-1.12012,2022,16,Nuit – éclairage allumé,58.0,30.0,Urbain
+51.18754,1.37968,2022,14,Jour,68.0,50.0,Rural
+51.70444,-3.20448,2022,11,Jour,68.0,30.0,Rural
+51.5249,-0.52785,2023,18,Nuit – sans éclairage,82.0,30.0,Rural
+51.25864,1.10858,2023,1,Nuit – sans éclairage,73.0,60.0,Rural
+50.91084,-0.15457,2023,0,Nuit – sans éclairage,64.0,50.0,Rural
+53.57288,-2.29513,2024,21,Nuit – éclairage allumé,30.0,30.0,Urbain
+52.78284,-0.61112,2024,18,Nuit – sans éclairage,36.0,70.0,Rural
+54.30874,-1.82683,2025,22,Nuit – éclairage allumé,31.0,30.0,Rural
+53.04363,-2.14183,2025,7,Nuit – éclairage allumé,77.0,30.0,Urbain
+51.0124,-3.12863,2025,0,Nuit – éclairage allumé,68.0,30.0,Urbain
+55.84328,-4.02414,2021,11,Jour,39.0,30.0,Urbain
+53.79584,-2.69541,2022,13,Jour,81.0,30.0,Urbain
+50.79096,-1.10228,2022,6,Nuit – éclairage allumé,90.0,20.0,Urbain
+51.47426,-2.56073,2022,2,Nuit – éclairage allumé,35.0,30.0,Urbain
+51.61175,-1.79702,2022,7,Jour,44.0,70.0,Rural
+50.99296,-2.21309,2022,0,Nuit – sans éclairage,45.0,60.0,Rural
+53.55432,-2.12079,2023,7,Jour,84.0,30.0,Urbain
+51.39199,0.56814,2023,21,Nuit – éclairage allumé,60.0,40.0,Urbain
+54.41273,-1.27398,2024,17,Nuit – sans éclairage,85.0,60.0,Rural
+52.0263,-2.00501,2024,5,Jour,28.0,60.0,Rural
+52.48047,-1.47343,2024,18,Jour,42.0,30.0,Urbain
+53.59304,-1.77264,2025,9,Jour,89.0,30.0,Urbain
+51.3465,-0.04328,2021,18,Nuit – éclairage allumé,15.0,30.0,Urbain
+53.56483,-2.20474,2021,21,Nuit – éclairage allumé,35.0,30.0,Urbain
+52.80745,-2.10224,2021,11,Jour,75.0,30.0,Urbain
+56.4264,-5.23159,2021,1,Nuit – sans éclairage,61.0,30.0,Rural
+54.90452,-1.38121,2022,17,Jour,70.0,30.0,Urbain
+53.79693,-1.59735,2022,16,Jour,42.0,30.0,Urbain
+52.45512,-1.79215,2022,20,Nuit – éclairage allumé,60.0,40.0,Urbain
+55.98797,-2.5143,2022,1,Nuit – éclairage allumé,40.0,70.0,Rural
+51.51978,-0.18856,2023,3,Nuit – éclairage allumé,50.0,20.0,Urbain
+53.39629,-3.17303,2023,13,Jour,72.0,30.0,Urbain
+52.38799,-1.50764,2023,5,Nuit – éclairage allumé,37.0,30.0,Urbain
+54.96963,-2.43452,2024,23,Nuit – sans éclairage,50.0,60.0,Rural
+55.79064,-4.27808,2024,17,Jour,86.0,30.0,Urbain
+57.47959,-4.18933,2024,7,Nuit – éclairage inconnu,18.0,70.0,Rural
+51.54632,-0.05524,2025,10,Jour,46.0,20.0,Urbain
+51.28575,-0.15527,2025,6,Jour,59.0,40.0,Rural
+53.38968,-2.74695,2021,23,Nuit – éclairage allumé,23.0,30.0,Rural
+53.85238,-1.93218,2021,13,Jour,86.0,30.0,Urbain
+53.63616,-1.83775,2022,0,Nuit – éclairage allumé,24.0,30.0,Rural
+53.85917,-1.89615,2023,11,Jour,83.0,30.0,Urbain
+52.94858,-1.22779,2023,15,Jour,72.0,20.0,Urbain
+52.2229,-0.285,2023,21,Nuit – éclairage allumé,40.0,30.0,Urbain
+51.21222,0.75094,2023,21,Nuit – sans éclairage,28.0,30.0,Rural
+53.40433,-1.05211,2024,16,Nuit – sans éclairage,76.0,60.0,Rural
+52.84784,1.00556,2024,9,Jour,66.0,60.0,Rural
+55.94444,-4.57304,2024,12,Jour,85.0,30.0,Urbain
+53.31173,-2.4186,2025,8,Jour,38.0,70.0,Rural
+51.01434,-3.08033,2025,10,Jour,77.0,30.0,Urbain
+55.86499,-3.97719,2025,16,Jour,84.0,30.0,Urbain
+53.39831,-0.76282,2021,23,Nuit – éclairage allumé,74.0,30.0,Urbain
+51.61681,-0.26062,2022,5,Jour,57.0,30.0,Urbain
+53.79762,-2.2392,2022,12,Jour,68.0,30.0,Urbain
+52.6066,1.72943,2022,15,Jour,96.0,30.0,Urbain
+55.89538,-4.26234,2023,17,Jour,13.0,30.0,Urbain
+53.46907,-2.13787,2024,15,Jour,38.0,70.0,Urbain
+51.48299,-0.06414,2025,21,Nuit – éclairage allumé,36.0,20.0,Urbain
+53.40181,-1.51608,2025,17,Jour,82.0,30.0,Urbain
+53.76196,-0.3502,2025,8,Jour,36.0,30.0,Urbain
+53.78015,-1.59088,2021,23,Nuit – éclairage allumé,41.0,30.0,Urbain
+52.48847,-1.81262,2021,13,Jour,64.0,30.0,Urbain
+56.01717,-3.60845,2021,8,Jour,57.0,30.0,Urbain
+53.45166,-2.24514,2022,2,Nuit – éclairage allumé,19.0,30.0,Urbain
+53.51943,-2.1446,2022,23,Nuit – éclairage allumé,37.0,30.0,Urbain
+52.09119,-1.98404,2022,13,Jour,82.0,60.0,Rural
+53.25549,-0.92452,2022,6,Nuit – éclairage allumé,36.0,70.0,Rural
+51.33231,1.41879,2022,21,Nuit – éclairage allumé,37.0,30.0,Urbain
+50.16972,-5.1282,2022,9,Jour,33.0,60.0,Rural
+51.45098,-2.51019,2022,13,Jour,90.0,30.0,Urbain
+53.2655,-3.45575,2022,21,Nuit – sans éclairage,23.0,70.0,Rural
+51.52251,-0.15565,2023,22,Nuit – éclairage allumé,53.0,30.0,Urbain
+51.59606,0.02218,2023,17,Nuit – éclairage inconnu,38.0,50.0,Urbain
+51.88976,-0.37851,2023,20,Nuit – éclairage allumé,59.0,30.0,Urbain
+55.86078,-4.24311,2023,22,Nuit – éclairage allumé,40.0,20.0,Urbain
+56.11069,-3.34359,2023,22,Nuit – éclairage allumé,35.0,30.0,Urbain
+51.61223,-0.05055,2024,12,Jour,58.0,50.0,Urbain
+53.85911,-1.89571,2024,18,Jour,81.0,30.0,Urbain
+52.03353,-0.59844,2024,7,Nuit – éclairage allumé,80.0,30.0,Rural
+53.86832,-1.90959,2025,10,Jour,79.0,30.0,Urbain
+51.47505,-0.96715,2025,7,Jour,70.0,30.0,Urbain
+55.82226,-4.3212,2025,15,Jour,65.0,40.0,Urbain
+51.54498,-1.76858,2021,13,Jour,59.0,30.0,Urbain
+56.7057,-2.46298,2021,16,Jour,44.0,30.0,Urbain
+51.9178,-0.37766,2022,1,Nuit – sans éclairage,17.0,70.0,Rural
+51.4354,-0.1282,2023,9,Jour,86.0,20.0,Urbain
+51.50986,-0.35749,2023,5,Nuit – éclairage allumé,46.0,20.0,Urbain
+53.44188,-2.94154,2023,16,Jour,10.0,20.0,Urbain
+51.56305,-0.44407,2024,16,Jour,91.0,30.0,Urbain
+51.51147,-0.13295,2024,0,Nuit – éclairage allumé,25.0,20.0,Urbain
+53.47628,-2.21019,2024,10,Jour,57.0,20.0,Urbain
+51.53944,-0.00023,2025,23,Nuit – éclairage allumé,48.0,20.0,Urbain
+54.11797,-2.50882,2025,10,Jour,74.0,30.0,Rural
+53.82438,-1.73568,2025,22,Nuit – éclairage allumé,15.0,30.0,Urbain
+50.80623,-1.94937,2025,13,Jour,3.0,30.0,Urbain
+53.06196,-2.92957,2025,19,Nuit – sans éclairage,56.0,60.0,Rural
+50.72924,-3.43213,2021,12,Jour,61.0,70.0,Rural
+50.87269,-2.35306,2021,15,Jour,76.0,30.0,Rural
+53.77718,-0.32417,2022,20,Nuit – éclairage allumé,62.0,40.0,Urbain
+52.57308,-1.67043,2022,17,Nuit – éclairage éteint,13.0,50.0,Rural
+51.55109,-0.44892,2023,12,Jour,79.0,30.0,Urbain
+54.52768,-1.5483,2023,19,Nuit – éclairage allumé,43.0,30.0,Urbain
+53.51877,-1.13291,2023,1,Nuit – éclairage allumé,52.0,20.0,Urbain
+50.35167,-4.0752,2023,11,Jour,7.0,30.0,Urbain
+50.21142,-5.48085,2023,20,Nuit – éclairage allumé,77.0,30.0,Rural
+55.73012,-4.65573,2023,22,Nuit – sans éclairage,46.0,60.0,Rural
+51.41383,-0.18402,2024,12,Jour,49.0,20.0,Urbain
+53.08333,-2.45654,2024,10,Jour,61.0,30.0,Urbain
+51.32386,-0.54163,2024,22,Nuit – éclairage allumé,50.0,30.0,Urbain
+50.54987,-4.33291,2024,17,Nuit – sans éclairage,17.0,60.0,Rural
+57.11259,-2.11749,2024,21,Jour,46.0,70.0,Rural
+54.89412,-2.93227,2025,8,Jour,74.0,30.0,Urbain
+53.69826,-1.38711,2025,12,Jour,36.0,40.0,Rural
+55.80194,-4.29519,2025,19,Nuit – éclairage allumé,76.0,30.0,Urbain
+51.51978,-0.18834,2021,22,Nuit – éclairage allumé,44.0,20.0,Urbain
+53.52516,-2.54825,2021,18,Nuit – éclairage allumé,91.0,30.0,Urbain
+55.01949,-1.43072,2021,14,Jour,74.0,30.0,Urbain
+51.51144,-0.60691,2021,2,Nuit – éclairage allumé,50.0,30.0,Urbain
+50.80073,-1.89102,2021,17,Jour,95.0,30.0,Urbain
+53.41573,-2.22072,2022,14,Jour,86.0,30.0,Urbain
+53.40008,-2.05331,2023,17,Nuit – éclairage allumé,70.0,30.0,Urbain
+55.86566,-4.28711,2023,0,Nuit – éclairage allumé,39.0,30.0,Urbain
+53.55689,-2.50937,2024,18,Nuit – éclairage allumé,44.0,30.0,Rural
+52.13618,-0.47176,2024,18,Jour,25.0,30.0,Urbain
+51.49604,-0.01426,2025,14,Jour,72.0,20.0,Urbain
+51.57693,-0.34481,2025,1,Nuit – éclairage allumé,35.0,30.0,Urbain
+53.41706,-2.7108,2025,17,Nuit – éclairage allumé,25.0,30.0,Urbain
+51.19994,-1.45695,2021,8,Jour,30.0,70.0,Rural
+51.37678,1.36313,2021,0,Nuit – éclairage allumé,32.0,30.0,Urbain
+53.01592,0.0075,2022,0,Nuit – sans éclairage,45.0,60.0,Rural
+51.81928,-1.28475,2022,9,Jour,74.0,30.0,Urbain
+55.93227,-3.21495,2022,23,Nuit – éclairage allumé,35.0,20.0,Urbain
+53.81655,-3.0559,2023,23,Nuit – éclairage allumé,31.0,30.0,Urbain
+52.27054,-2.30953,2023,17,Nuit – sans éclairage,69.0,40.0,Rural
+51.55533,0.75438,2023,20,Nuit – sans éclairage,64.0,30.0,Rural
+51.53859,0.04295,2024,19,Jour,60.0,30.0,Urbain
+53.48395,-2.10424,2024,23,Nuit – éclairage allumé,40.0,30.0,Urbain
+51.37588,-0.0158,2025,0,Nuit – éclairage allumé,55.0,30.0,Urbain
+53.82684,-2.2337,2025,18,Jour,75.0,30.0,Urbain
+51.48207,-0.17336,2021,18,Nuit – éclairage éteint,29.0,30.0,Urbain
+53.41602,-1.0854,2021,23,Nuit – sans éclairage,45.0,70.0,Rural
+52.08788,0.40423,2021,22,Nuit – sans éclairage,48.0,60.0,Rural
+51.63638,0.0276,2021,11,Jour,22.0,40.0,Rural
+50.51889,-3.59105,2021,4,Nuit – sans éclairage,43.0,50.0,Urbain
+55.90122,-3.41416,2021,7,Nuit – éclairage allumé,65.0,50.0,Rural
+51.60583,-0.06167,2022,0,Nuit – éclairage allumé,62.0,20.0,Urbain
+52.48952,-1.89014,2022,21,Nuit – éclairage allumé,54.0,30.0,Urbain
+50.86432,-1.01679,2022,7,Nuit – sans éclairage,59.0,70.0,Rural
+53.38848,-1.4778,2023,22,Nuit – éclairage allumé,46.0,30.0,Urbain
+50.97939,-1.35708,2023,11,Jour,78.0,30.0,Urbain
+51.33983,-0.7464,2024,21,Nuit – éclairage allumé,35.0,30.0,Urbain
+56.24408,-4.21608,2024,10,Jour,79.0,20.0,Urbain
+51.57354,-0.344,2025,21,Nuit – éclairage allumé,42.0,30.0,Urbain
+54.11137,-3.23113,2025,16,Jour,83.0,30.0,Urbain
+53.4231,-2.83581,2025,4,Nuit – éclairage allumé,59.0,30.0,Urbain
+54.62079,-1.31568,2025,20,Nuit – sans éclairage,38.0,70.0,Rural
+53.5478,-2.46907,2021,19,Nuit – éclairage allumé,81.0,30.0,Urbain
+55.02534,-1.56104,2021,15,Jour,80.0,30.0,Urbain
+52.3462,-1.95807,2021,17,Jour,63.0,30.0,Rural
+50.72239,-1.89064,2021,13,Jour,40.0,30.0,Urbain
+51.42621,-2.56936,2022,21,Nuit – éclairage allumé,24.0,30.0,Urbain
+51.1921,-1.78446,2022,0,Nuit – sans éclairage,31.0,50.0,Rural
+55.83129,-4.45476,2022,0,Nuit – éclairage allumé,63.0,30.0,Urbain
+51.51219,0.18405,2023,5,Nuit – éclairage allumé,43.0,70.0,Rural
+53.39202,-2.14514,2023,3,Nuit – éclairage allumé,46.0,30.0,Urbain
+54.90002,-1.38118,2023,14,Jour,63.0,30.0,Urbain
+50.73043,-3.44266,2023,5,Nuit – sans éclairage,26.0,70.0,Rural
+51.54404,-1.84871,2023,18,Nuit – sans éclairage,54.0,70.0,Urbain
+55.85114,-4.2342,2023,11,Jour,82.0,30.0,Urbain
+53.53647,-2.11062,2024,15,Jour,59.0,30.0,Urbain
+55.79827,-4.00057,2024,21,Nuit – éclairage allumé,68.0,30.0,Urbain
+51.5093,-0.00312,2025,21,Nuit – éclairage inconnu,26.0,40.0,Urbain
+54.27546,-0.41595,2025,9,Jour,81.0,30.0,Urbain
+53.74843,-0.34702,2021,6,Nuit – éclairage allumé,38.0,30.0,Urbain
+52.77098,-1.21097,2021,12,Jour,88.0,30.0,Urbain
+51.62513,0.30108,2021,22,Nuit – éclairage allumé,35.0,30.0,Urbain
+51.41772,-0.51425,2021,8,Jour,85.0,40.0,Urbain
+51.54199,-3.20824,2021,3,Nuit – sans éclairage,55.0,70.0,Urbain
+51.37265,0.55766,2022,15,Jour,63.0,30.0,Urbain
+53.00941,-3.0432,2022,19,Nuit – éclairage allumé,86.0,30.0,Urbain
+51.61134,0.09622,2023,17,Nuit – éclairage allumé,48.0,30.0,Urbain
+55.89796,-4.20335,2023,21,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.40923,-1.99719,2024,21,Nuit – éclairage allumé,77.0,30.0,Urbain
+52.41556,-1.93084,2024,16,Jour,53.0,30.0,Urbain
+52.23705,-0.89495,2024,4,Nuit – éclairage allumé,29.0,20.0,Urbain
+53.80489,-1.38342,2025,13,Jour,67.0,70.0,Rural
+51.38406,1.36484,2025,10,Jour,75.0,30.0,Urbain
+53.47449,-2.1944,2021,21,Nuit – éclairage allumé,38.0,30.0,Urbain
+52.88093,-1.60274,2021,11,Jour,50.0,30.0,Rural
+51.41828,-2.58764,2021,21,Nuit – éclairage allumé,58.0,40.0,Urbain
+57.6547,-2.12516,2021,5,Nuit – sans éclairage,52.0,60.0,Rural
+50.98563,-0.96152,2022,17,Jour,63.0,70.0,Rural
+51.23602,-0.56496,2022,10,Jour,69.0,30.0,Urbain
+51.34622,0.69964,2022,23,Nuit – sans éclairage,22.0,70.0,Rural
+53.38221,-1.23976,2023,18,Nuit – sans éclairage,14.0,60.0,Rural
+52.8783,-1.62976,2023,2,Nuit – sans éclairage,18.0,70.0,Rural
+51.15595,0.25994,2023,11,Jour,51.0,30.0,Urbain
+51.53307,-0.05723,2024,10,Jour,50.0,20.0,Urbain
+53.69984,-2.28806,2024,23,Nuit – éclairage allumé,31.0,30.0,Urbain
+53.61538,-2.03243,2024,15,Jour,74.0,50.0,Rural
+52.94596,-1.18681,2024,19,Nuit – éclairage allumé,73.0,30.0,Urbain
+52.99548,-1.13792,2024,13,Jour,74.0,30.0,Urbain
+51.95135,-2.15865,2024,16,Nuit – sans éclairage,63.0,60.0,Rural
+51.8477,-4.3497,2024,4,Nuit – sans éclairage,36.0,70.0,Rural
+57.5123,-4.28816,2024,1,Nuit – sans éclairage,30.0,70.0,Rural
+55.83139,-4.20948,2024,20,Nuit – éclairage allumé,40.0,30.0,Urbain
+53.39814,-1.26161,2025,20,Nuit – éclairage allumé,84.0,30.0,Rural
+52.37422,0.48145,2025,13,Jour,21.0,30.0,Rural
+51.41747,-1.74659,2025,10,Jour,65.0,40.0,Rural
+51.57273,0.28105,2021,14,Jour,76.0,70.0,Rural
+53.4307,-2.30024,2021,7,Jour,33.0,70.0,Urbain
+53.48289,-2.11116,2021,13,Jour,72.0,30.0,Urbain
+53.52471,-0.63921,2021,5,Nuit – éclairage allumé,84.0,30.0,Rural
+53.00792,-4.38857,2021,18,Nuit – sans éclairage,74.0,60.0,Rural
+53.83419,-1.65241,2022,13,Jour,49.0,40.0,Rural
+53.37827,-1.41231,2022,21,Nuit – éclairage allumé,53.0,40.0,Urbain
+52.40096,-1.89016,2022,3,Nuit – sans éclairage,89.0,70.0,Rural
+52.30579,-0.699,2022,14,Jour,92.0,30.0,Urbain
+55.76663,-4.16617,2022,20,Nuit – éclairage allumé,50.0,50.0,Urbain
+53.80282,-1.60748,2023,15,Jour,62.0,40.0,Urbain
+52.0616,-1.33988,2023,22,Nuit – éclairage allumé,71.0,30.0,Urbain
+51.253,-0.76721,2023,17,Jour,71.0,30.0,Urbain
+51.50989,-2.16354,2023,0,Nuit – sans éclairage,41.0,70.0,Rural
+51.61123,-0.04644,2024,4,Nuit – éclairage allumé,28.0,50.0,Urbain
+53.48013,-2.28071,2024,12,Jour,25.0,30.0,Urbain
+53.52898,-1.45919,2024,11,Jour,56.0,30.0,Urbain
+56.46688,-2.87313,2024,11,Jour,93.0,20.0,Urbain
+55.76938,-4.00516,2024,3,Nuit – sans éclairage,18.0,70.0,Urbain
+53.73323,-2.4839,2025,13,Jour,68.0,30.0,Urbain
+53.00273,-0.00377,2025,4,Nuit – sans éclairage,53.0,60.0,Rural
+51.48893,0.34063,2025,19,Jour,72.0,30.0,Urbain
+51.37943,1.33809,2025,17,Nuit – éclairage allumé,72.0,40.0,Urbain
+57.5082,-1.78349,2025,8,Jour,61.0,30.0,Urbain
+51.49054,-0.19641,2021,4,Nuit – éclairage allumé,49.0,30.0,Urbain
+54.89642,-2.93585,2021,12,Jour,62.0,30.0,Urbain
+53.45622,-2.24528,2021,0,Nuit – éclairage allumé,70.0,30.0,Urbain
+56.7279,-2.47443,2021,20,Nuit – éclairage allumé,61.0,30.0,Urbain
+54.52457,-2.31972,2023,6,Jour,35.0,70.0,Rural
+53.47898,-2.1256,2023,17,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.92571,-1.46082,2023,20,Nuit – éclairage allumé,31.0,30.0,Urbain
+51.14124,0.90986,2023,17,Nuit – éclairage allumé,86.0,30.0,Urbain
+50.94282,-3.28837,2023,5,Nuit – sans éclairage,34.0,70.0,Rural
+51.45733,-2.11852,2023,17,Nuit – éclairage allumé,49.0,30.0,Rural
+53.24852,-3.13602,2023,12,Jour,62.0,30.0,Urbain
+51.5999,-0.09184,2024,1,Nuit – éclairage allumé,41.0,20.0,Urbain
+52.4868,-1.93325,2024,23,Nuit – éclairage allumé,42.0,30.0,Urbain
+50.86257,-0.08811,2024,10,Jour,22.0,70.0,Rural
+53.6983,-1.51599,2025,20,Nuit – éclairage allumé,70.0,30.0,Urbain
+51.75765,-1.84991,2025,12,Jour,81.0,60.0,Rural
+55.8599,-4.18959,2025,20,Nuit – éclairage allumé,58.0,30.0,Urbain
+55.9367,-4.69293,2025,7,Nuit – éclairage inconnu,42.0,40.0,Urbain
+52.79824,-1.40754,2021,23,Nuit – sans éclairage,76.0,60.0,Rural
+52.33568,-1.25154,2021,19,Nuit – sans éclairage,65.0,70.0,Rural
+52.25202,0.36662,2021,18,Nuit – sans éclairage,20.0,70.0,Rural
+53.51379,-2.03584,2022,15,Jour,85.0,30.0,Urbain
+51.94131,-1.54597,2022,15,Jour,73.0,30.0,Rural
+51.3737,-0.23171,2023,14,Jour,78.0,20.0,Urbain
+53.46131,-2.20727,2023,16,Jour,64.0,30.0,Urbain
+53.76931,-1.53373,2023,17,Nuit – éclairage allumé,47.0,30.0,Urbain
+52.48717,-1.99097,2023,0,Nuit – éclairage allumé,29.0,30.0,Urbain
+51.25134,-0.53037,2023,22,Nuit – éclairage allumé,86.0,50.0,Urbain
+51.5465,-0.05317,2024,17,Nuit – éclairage allumé,85.0,20.0,Urbain
+51.47547,-0.39127,2024,14,Jour,62.0,40.0,Urbain
+54.67288,-1.20985,2024,23,Nuit – éclairage allumé,79.0,40.0,Urbain
+51.99093,-2.73403,2024,7,Jour,77.0,60.0,Rural
+51.77188,0.08955,2024,11,Jour,87.0,30.0,Urbain
+51.04052,-3.03553,2024,23,Nuit – sans éclairage,17.0,70.0,Rural
+54.06478,-2.87815,2025,20,Nuit – éclairage allumé,41.0,30.0,Urbain
+54.2058,-0.43491,2025,6,Nuit – sans éclairage,67.0,60.0,Rural
+52.19412,-2.2185,2025,8,Jour,79.0,30.0,Urbain
+51.4631,-0.18626,2022,22,Nuit – éclairage allumé,27.0,20.0,Urbain
+51.48347,-0.16663,2022,6,Jour,41.0,20.0,Urbain
+53.60184,-2.43277,2022,12,Jour,80.0,30.0,Urbain
+53.03183,-1.71632,2022,21,Nuit – sans éclairage,27.0,50.0,Rural
+53.19075,0.33859,2022,13,Jour,76.0,30.0,Urbain
+52.76452,-0.88459,2022,12,Jour,76.0,30.0,Urbain
+53.31492,-4.22521,2022,15,Jour,64.0,30.0,Rural
+51.46158,-0.11549,2023,9,Jour,80.0,20.0,Urbain
+53.42007,-2.62223,2023,21,Nuit – éclairage éteint,51.0,70.0,Rural
+52.50557,-2.09563,2023,15,Jour,71.0,30.0,Urbain
+54.78516,-1.55596,2024,21,Nuit – sans éclairage,43.0,70.0,Rural
+53.11719,-1.26047,2024,9,Jour,76.0,30.0,Urbain
+53.05664,-0.78463,2024,16,Nuit – éclairage allumé,81.0,30.0,Urbain
+52.33913,0.23159,2024,10,Jour,52.0,60.0,Rural
+51.68349,-4.25584,2024,22,Nuit – éclairage allumé,66.0,30.0,Rural
+53.80235,-1.65573,2025,1,Nuit – éclairage allumé,31.0,50.0,Urbain
+52.60516,1.73272,2025,22,Nuit – éclairage allumé,33.0,30.0,Urbain
+53.11077,-4.28325,2025,20,Nuit – sans éclairage,64.0,60.0,Rural
+56.46841,-2.91254,2025,17,Nuit – éclairage allumé,85.0,40.0,Urbain
+52.48664,0.52304,2021,22,Nuit – éclairage allumé,56.0,30.0,Rural
+51.54905,0.6392,2021,14,Jour,76.0,30.0,Urbain
+53.29435,-3.58022,2021,21,Nuit – éclairage allumé,63.0,30.0,Urbain
+52.95046,-1.92466,2022,2,Nuit – éclairage allumé,32.0,30.0,Rural
+53.05241,-2.21188,2022,10,Jour,50.0,30.0,Urbain
+51.81533,-0.81313,2022,16,Jour,81.0,30.0,Urbain
+51.87616,0.17936,2023,11,Jour,62.0,30.0,Urbain
+53.35449,-3.02434,2024,19,Nuit – éclairage allumé,83.0,30.0,Urbain
+52.44827,-1.97781,2024,9,Jour,20.0,40.0,Rural
+52.52721,-2.07203,2024,16,Nuit – éclairage allumé,4.0,30.0,Urbain
+51.84262,-2.218,2024,0,Nuit – éclairage allumé,38.0,30.0,Urbain
+51.6123,-0.06481,2025,17,Nuit – éclairage allumé,75.0,20.0,Urbain
+55.83509,-4.27265,2025,19,Nuit – éclairage allumé,74.0,30.0,Urbain
+53.08907,-1.39481,2021,9,Jour,83.0,70.0,Rural
+53.29415,-1.03752,2021,12,Jour,50.0,60.0,Rural
+52.91357,-1.30015,2023,4,Nuit – éclairage allumé,23.0,70.0,Rural
+55.64028,-4.74094,2023,19,Nuit – sans éclairage,35.0,60.0,Rural
+51.54611,0.0072,2024,21,Nuit – éclairage allumé,52.0,20.0,Urbain
+51.51891,0.01261,2024,19,Nuit – éclairage allumé,82.0,20.0,Urbain
+53.52437,-1.13699,2024,13,Jour,90.0,30.0,Urbain
+52.65009,1.19212,2024,15,Jour,44.0,40.0,Rural
+51.8575,0.91046,2024,21,Nuit – éclairage allumé,13.0,30.0,Urbain
+51.67192,-3.91785,2024,18,Nuit – éclairage éteint,40.0,50.0,Urbain
+55.75742,-4.05178,2025,0,Nuit – éclairage allumé,42.0,30.0,Urbain
+53.62467,-2.20348,2021,16,Nuit – éclairage allumé,60.0,30.0,Urbain
+53.56572,-1.1142,2021,11,Jour,43.0,60.0,Rural
+50.83949,-0.22921,2021,20,Nuit – éclairage allumé,72.0,40.0,Urbain
+55.93347,-4.34972,2021,19,Nuit – éclairage allumé,37.0,40.0,Urbain
+52.66278,-1.21832,2022,22,Nuit – sans éclairage,68.0,70.0,Rural
+52.26683,0.38854,2022,20,Nuit – éclairage inconnu,30.0,70.0,Rural
+51.46417,-0.13164,2023,2,Nuit – éclairage allumé,27.0,20.0,Urbain
+53.9924,-1.5301,2023,16,Nuit – éclairage allumé,76.0,30.0,Urbain
+53.23549,-1.08245,2023,4,Nuit – sans éclairage,35.0,60.0,Rural
+52.59161,1.72524,2023,20,Jour,91.0,30.0,Urbain
+51.36119,-0.15041,2024,21,Nuit – éclairage allumé,70.0,30.0,Urbain
+53.52977,-2.13454,2024,12,Jour,86.0,30.0,Urbain
+51.75179,-0.44084,2024,23,Nuit – éclairage allumé,55.0,40.0,Urbain
+51.27376,0.52615,2024,10,Jour,78.0,30.0,Urbain
+51.45037,0.17885,2025,13,Jour,88.0,30.0,Urbain
+53.75532,-1.46632,2021,17,Nuit – éclairage allumé,86.0,60.0,Urbain
+54.57145,-1.34179,2021,16,Nuit – éclairage allumé,84.0,30.0,Urbain
+50.73547,-3.46174,2021,20,Nuit – sans éclairage,34.0,70.0,Rural
+55.44997,-4.63909,2021,16,Jour,19.0,30.0,Urbain
+52.43382,-1.81683,2022,10,Jour,91.0,30.0,Urbain
+51.5416,0.73778,2022,0,Nuit – éclairage éteint,30.0,30.0,Urbain
+51.58961,-1.41574,2022,17,Nuit – éclairage allumé,83.0,30.0,Urbain
+51.50044,0.14279,2023,5,Nuit – sans éclairage,33.0,50.0,Rural
+53.38054,-2.86642,2023,19,Nuit – éclairage allumé,91.0,30.0,Urbain
+51.73997,-0.47492,2023,18,Nuit – éclairage allumé,14.0,40.0,Urbain
+50.22816,-5.26572,2023,15,Jour,12.0,30.0,Urbain
+51.58676,-2.08872,2023,10,Jour,81.0,60.0,Rural
+52.94499,-1.91039,2024,18,Nuit – éclairage inconnu,4.0,30.0,Rural
+52.50021,-0.12858,2024,23,Nuit – sans éclairage,28.0,60.0,Rural
+52.73601,0.39885,2024,21,Nuit – sans éclairage,49.0,70.0,Rural
+51.44615,-2.62432,2024,17,Jour,53.0,40.0,Rural
+53.26229,-4.09321,2024,14,Jour,65.0,20.0,Rural
+51.51153,-0.02803,2025,23,Nuit – éclairage allumé,46.0,20.0,Urbain
+54.05576,-2.83304,2025,14,Jour,42.0,40.0,Urbain
+52.47022,-1.99497,2025,6,Nuit – éclairage allumé,62.0,40.0,Urbain
+52.6569,-1.95893,2025,10,Jour,58.0,60.0,Rural
+52.11527,-1.96556,2025,7,Jour,76.0,60.0,Rural
+52.67365,0.95669,2025,0,Nuit – sans éclairage,52.0,70.0,Urbain
+51.86357,1.08869,2025,20,Nuit – sans éclairage,22.0,60.0,Rural
+51.25483,1.09614,2021,23,Nuit – sans éclairage,22.0,70.0,Rural
+50.45794,-3.79069,2022,12,Jour,54.0,70.0,Rural
+53.4093,-2.98544,2023,15,Jour,18.0,30.0,Urbain
+52.53904,-1.9688,2023,20,Nuit – éclairage allumé,44.0,70.0,Rural
+52.24294,0.15135,2023,23,Nuit – sans éclairage,23.0,50.0,Rural
+52.38336,1.66751,2023,14,Jour,63.0,30.0,Rural
+52.05788,-2.69979,2024,20,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.75314,0.4008,2024,21,Jour,74.0,30.0,Urbain
+51.71824,0.52865,2024,8,Jour,39.0,70.0,Rural
+50.80445,0.3046,2024,17,Nuit – éclairage allumé,82.0,30.0,Urbain
+51.5177,-0.07863,2024,4,Nuit – éclairage allumé,38.0,20.0,Urbain
+50.71097,-3.55123,2024,13,Jour,84.0,20.0,Urbain
+53.55037,-2.26107,2025,21,Nuit – éclairage éteint,19.0,70.0,Rural
+54.10753,-0.21528,2025,11,Jour,81.0,60.0,Rural
+51.7109,-1.96908,2025,21,Nuit – sans éclairage,19.0,60.0,Urbain
+52.20653,-3.03412,2021,11,Jour,57.0,60.0,Rural
+52.44606,-1.67771,2021,3,Nuit – sans éclairage,37.0,70.0,Rural
+50.78296,-0.68849,2021,7,Jour,75.0,30.0,Urbain
+53.37462,-2.59818,2022,1,Nuit – éclairage allumé,27.0,30.0,Rural
+55.12902,-1.55739,2022,0,Nuit – sans éclairage,34.0,70.0,Urbain
+53.76252,-1.49113,2022,0,Nuit – éclairage allumé,38.0,70.0,Rural
+53.86204,-1.91939,2022,2,Nuit – éclairage allumé,0.0,30.0,Urbain
+53.09175,-2.97371,2022,22,Nuit – sans éclairage,40.0,70.0,Rural
+51.56507,0.11055,2023,16,Jour,45.0,30.0,Urbain
+53.39827,-2.96864,2023,17,Nuit – éclairage allumé,92.0,20.0,Urbain
+51.41572,-0.84602,2023,20,Nuit – éclairage allumé,41.0,40.0,Urbain
+51.35661,-2.09501,2023,15,Jour,55.0,60.0,Rural
+52.56075,-2.1534,2024,9,Jour,91.0,40.0,Urbain
+53.21601,-1.32504,2024,20,Nuit – sans éclairage,33.0,70.0,Rural
+51.61129,-0.04545,2025,17,Nuit – éclairage allumé,35.0,40.0,Urbain
+51.43967,0.2458,2021,18,Jour,10.0,30.0,Urbain
+51.37627,0.53742,2021,0,Nuit – éclairage allumé,46.0,30.0,Urbain
+51.48325,-3.17155,2022,11,Jour,63.0,30.0,Urbain
+52.07158,-4.61862,2022,22,Nuit – sans éclairage,27.0,40.0,Rural
+51.36705,0.04723,2023,14,Jour,86.0,40.0,Urbain
+51.37507,-0.30334,2023,21,Nuit – éclairage allumé,50.0,50.0,Urbain
+53.61365,-2.71834,2023,12,Jour,84.0,60.0,Rural
+53.42105,-2.9815,2023,8,Jour,24.0,20.0,Urbain
+53.71922,-1.87064,2023,11,Jour,9.0,30.0,Urbain
+53.32465,-0.93546,2023,17,Nuit – éclairage inconnu,56.0,30.0,Urbain
+51.41986,-0.8564,2023,11,Jour,74.0,40.0,Urbain
+55.79212,-4.08572,2023,17,Nuit – éclairage allumé,84.0,30.0,Urbain
+53.46765,-2.58651,2024,0,Nuit – éclairage allumé,36.0,50.0,Urbain
+51.96967,1.36822,2024,14,Jour,74.0,30.0,Urbain
+51.21221,-1.47606,2024,18,Nuit – éclairage allumé,15.0,30.0,Urbain
+51.54974,-0.24707,2025,12,Jour,34.0,30.0,Urbain
+52.95801,-1.14899,2025,11,Jour,82.0,20.0,Urbain
+51.12289,0.94112,2025,23,Nuit – sans éclairage,45.0,60.0,Rural
+53.4088,-2.22058,2022,0,Nuit – éclairage allumé,64.0,40.0,Urbain
+53.61096,-2.29278,2022,11,Jour,87.0,30.0,Urbain
+53.18027,-2.85355,2023,6,Nuit – sans éclairage,39.0,70.0,Rural
+53.91541,-1.17466,2023,1,Nuit – sans éclairage,18.0,70.0,Rural
+53.78701,-1.774,2023,12,Jour,63.0,30.0,Urbain
+51.77697,0.12057,2023,10,Jour,24.0,40.0,Urbain
+50.82117,-0.13712,2023,14,Jour,53.0,20.0,Urbain
+55.92284,-3.28814,2023,6,Jour,21.0,40.0,Urbain
+53.51526,-2.26188,2024,12,Jour,74.0,20.0,Urbain
+52.53973,-1.9251,2024,10,Nuit – sans éclairage,86.0,30.0,Urbain
+52.9745,-1.41089,2024,18,Nuit – sans éclairage,58.0,50.0,Rural
+50.90105,-3.49101,2024,8,Jour,79.0,30.0,Urbain
+53.71384,-1.63201,2025,9,Jour,77.0,30.0,Urbain
+52.22898,-2.19241,2025,17,Nuit – éclairage allumé,78.0,30.0,Rural
+52.62167,-1.13101,2025,23,Nuit – éclairage allumé,20.0,30.0,Urbain
+50.47929,-3.51717,2025,9,Jour,66.0,30.0,Urbain
+51.67485,-4.16048,2025,21,Jour,37.0,30.0,Urbain
+53.84657,-1.53472,2021,18,Jour,72.0,40.0,Urbain
+52.64825,-1.93492,2021,16,Jour,0.0,30.0,Urbain
+53.12363,-1.19038,2021,9,Jour,71.0,30.0,Urbain
+52.25266,-0.87748,2021,21,Nuit – éclairage allumé,45.0,30.0,Urbain
+52.24211,-0.89844,2021,13,Jour,59.0,30.0,Urbain
+51.68463,0.05088,2022,23,Nuit – sans éclairage,29.0,70.0,Rural
+51.46137,-0.11573,2023,2,Nuit – éclairage allumé,28.0,20.0,Urbain
+51.47393,-0.06833,2023,15,Jour,66.0,20.0,Urbain
+53.44317,-2.26314,2023,0,Nuit – éclairage allumé,52.0,30.0,Urbain
+54.58608,-1.56318,2023,5,Nuit – éclairage éteint,34.0,50.0,Rural
+52.58177,-0.25206,2023,17,Nuit – éclairage allumé,45.0,40.0,Urbain
+58.0914,-6.60633,2023,3,Nuit – éclairage éteint,62.0,40.0,Rural
+54.54959,-1.19078,2024,13,Jour,74.0,30.0,Urbain
+52.65846,-1.15948,2024,10,Jour,66.0,30.0,Urbain
+50.73267,-1.84262,2024,8,Jour,78.0,30.0,Urbain
+53.72328,-2.28786,2025,22,Nuit – éclairage allumé,57.0,30.0,Urbain
+53.53805,-2.09538,2025,5,Nuit – éclairage allumé,20.0,30.0,Urbain
+53.51013,-2.35437,2025,19,Nuit – éclairage allumé,51.0,30.0,Urbain
+51.24026,-1.65249,2025,19,Jour,10.0,30.0,Rural
+55.00055,-3.30419,2021,23,Nuit – sans éclairage,82.0,60.0,Rural
+50.81493,-1.8985,2022,11,Jour,54.0,30.0,Urbain
+55.94746,-2.91115,2022,0,Nuit – sans éclairage,28.0,70.0,Rural
+53.56347,-2.33192,2023,18,Nuit – éclairage allumé,55.0,30.0,Urbain
+52.09846,1.32411,2023,0,Nuit – éclairage allumé,29.0,30.0,Urbain
+52.24437,0.72606,2024,1,Nuit – sans éclairage,16.0,70.0,Rural
+51.66536,-3.22412,2024,13,Jour,84.0,20.0,Urbain
+51.44413,-1.02539,2025,6,Nuit – éclairage allumé,61.0,30.0,Urbain
+53.2343,-4.1226,2025,12,Jour,79.0,20.0,Urbain
+51.41042,0.14305,2021,20,Nuit – éclairage inconnu,44.0,50.0,Rural
+51.45618,-1.04484,2022,10,Jour,84.0,30.0,Urbain
+51.43188,0.19735,2022,2,Nuit – sans éclairage,42.0,70.0,Rural
+50.79097,0.00147,2022,23,Nuit – éclairage allumé,27.0,30.0,Urbain
+51.48682,0.17062,2023,22,Nuit – éclairage inconnu,28.0,30.0,Urbain
+55.15928,-1.6116,2023,20,Nuit – éclairage allumé,75.0,40.0,Rural
+52.91658,-1.46942,2023,21,Nuit – éclairage allumé,55.0,30.0,Urbain
+51.47031,-3.25628,2023,21,Nuit – éclairage allumé,15.0,30.0,Urbain
+51.56415,0.13743,2024,13,Jour,45.0,20.0,Urbain
+53.69483,-2.46724,2024,10,Jour,70.0,30.0,Urbain
+53.80082,-1.54712,2024,14,Jour,65.0,20.0,Urbain
+53.45573,-1.339,2024,20,Nuit – éclairage allumé,80.0,30.0,Urbain
+53.49428,-0.79605,2024,9,Jour,75.0,60.0,Rural
+50.84064,-0.42252,2024,19,Nuit – sans éclairage,69.0,70.0,Rural
+53.53566,-1.05165,2025,12,Jour,77.0,30.0,Urbain
+51.42923,-0.84817,2025,4,Nuit – sans éclairage,18.0,70.0,Rural
+51.52142,-0.04824,2021,19,Jour,48.0,30.0,Urbain
+53.60328,-2.24902,2021,17,Jour,37.0,30.0,Urbain
+51.32675,-0.23346,2021,5,Jour,40.0,30.0,Urbain
+51.52478,-0.35326,2022,5,Nuit – éclairage allumé,59.0,20.0,Urbain
+51.47915,-0.3627,2022,9,Jour,84.0,40.0,Urbain
+53.33903,-2.85022,2022,23,Nuit – éclairage allumé,36.0,40.0,Urbain
+50.97351,0.22476,2022,15,Jour,82.0,40.0,Rural
+51.50233,-0.18895,2023,20,Nuit – éclairage allumé,37.0,20.0,Urbain
+53.45992,-2.29083,2023,22,Nuit – éclairage allumé,41.0,30.0,Urbain
+53.22686,-0.55029,2023,22,Nuit – éclairage allumé,76.0,30.0,Urbain
+51.82928,-1.83556,2023,15,Jour,86.0,30.0,Rural
+51.57637,0.05261,2024,21,Nuit – éclairage allumé,57.0,40.0,Urbain
+52.62396,-1.69483,2024,19,Nuit – éclairage allumé,28.0,70.0,Rural
+53.85253,-1.53261,2025,12,Jour,81.0,40.0,Urbain
+51.79753,1.14996,2025,10,Jour,69.0,30.0,Urbain
+51.51633,-0.3793,2021,1,Nuit – éclairage éteint,41.0,20.0,Urbain
+53.91953,-1.1552,2021,0,Nuit – sans éclairage,23.0,70.0,Rural
+51.51374,-3.4118,2021,5,Nuit – sans éclairage,34.0,70.0,Rural
+55.5143,-4.61567,2021,23,Nuit – sans éclairage,42.0,50.0,Rural
+55.18005,-2.81258,2021,15,Jour,73.0,20.0,Rural
+53.94967,-2.01717,2022,19,Nuit – éclairage allumé,77.0,30.0,Urbain
+55.9573,-3.16176,2022,22,Nuit – éclairage allumé,62.0,20.0,Urbain
+53.46203,-2.27717,2023,21,Nuit – éclairage allumé,55.0,30.0,Urbain
+53.96019,-2.02,2023,15,Jour,80.0,30.0,Urbain
+53.74956,-0.35169,2023,11,Jour,74.0,30.0,Urbain
+51.66982,0.09944,2023,22,Nuit – sans éclairage,79.0,30.0,Rural
+53.34551,-1.42667,2024,20,Nuit – éclairage allumé,41.0,40.0,Urbain
+51.07993,1.18573,2024,12,Jour,75.0,30.0,Urbain
+51.51206,-0.00447,2025,13,Jour,77.0,30.0,Urbain
+53.6756,-1.35989,2021,12,Jour,80.0,30.0,Urbain
+53.79076,-0.36421,2021,22,Nuit – éclairage allumé,43.0,40.0,Urbain
+52.45011,-1.84666,2021,14,Jour,3.0,20.0,Urbain
+52.78919,-2.15828,2021,23,Nuit – sans éclairage,52.0,60.0,Rural
+52.32888,-1.20562,2021,8,Jour,82.0,30.0,Rural
+51.523,0.06697,2022,11,Jour,34.0,50.0,Urbain
+53.16618,-2.10411,2022,15,Jour,23.0,60.0,Rural
+52.14648,0.13433,2022,12,Jour,71.0,30.0,Urbain
+51.8574,0.96314,2022,12,Jour,70.0,30.0,Rural
+51.49262,-0.53834,2022,4,Nuit – sans éclairage,37.0,50.0,Urbain
+51.44152,-2.86046,2022,9,Jour,85.0,30.0,Urbain
+53.39199,-3.17781,2023,18,Nuit – éclairage allumé,83.0,30.0,Urbain
+53.72343,-1.73884,2023,21,Nuit – éclairage allumé,12.0,70.0,Rural
+53.07022,-1.36932,2023,9,Jour,92.0,30.0,Urbain
+54.85602,-2.87896,2024,20,Nuit – sans éclairage,22.0,70.0,Rural
+53.39986,-2.92561,2024,19,Nuit – éclairage allumé,71.0,30.0,Urbain
+53.67805,-1.52388,2024,13,Jour,80.0,30.0,Urbain
+53.53669,-1.42243,2024,10,Jour,85.0,40.0,Urbain
+52.27536,-0.74875,2024,1,Nuit – sans éclairage,35.0,40.0,Rural
+57.21021,-3.82368,2024,21,Nuit – sans éclairage,30.0,60.0,Rural
+51.52236,-0.22463,2025,13,Jour,89.0,20.0,Urbain
+51.4823,-0.0287,2025,8,Jour,39.0,20.0,Urbain
+54.53386,-1.12434,2025,17,Jour,74.0,70.0,Rural
+53.11656,-2.17707,2025,10,Jour,80.0,30.0,Urbain
+52.39683,-1.15207,2025,21,Nuit – sans éclairage,21.0,70.0,Rural
+51.20955,-0.12537,2025,6,Jour,54.0,70.0,Rural
+50.02098,-5.11588,2025,17,Jour,88.0,60.0,Rural
+53.26717,-3.51554,2025,5,Nuit – sans éclairage,35.0,70.0,Rural
+51.48161,-0.34786,2021,21,Nuit – éclairage allumé,55.0,40.0,Urbain
+52.49472,0.0732,2021,7,Nuit – sans éclairage,32.0,60.0,Rural
+53.11579,-2.29515,2022,23,Nuit – éclairage allumé,23.0,30.0,Rural
+53.553,-1.48828,2022,15,Jour,58.0,30.0,Urbain
+52.56808,-1.98,2022,9,Jour,5.0,30.0,Urbain
+51.17734,-1.8143,2022,2,Nuit – sans éclairage,24.0,60.0,Rural
+51.69195,-4.94028,2022,12,Jour,71.0,30.0,Rural
+52.39559,-0.74982,2023,23,Nuit – éclairage allumé,34.0,60.0,Rural
+55.85056,-4.14726,2023,18,Jour,75.0,30.0,Urbain
+54.91322,-1.46044,2024,20,Nuit – sans éclairage,48.0,70.0,Urbain
+51.27589,0.18549,2024,16,Nuit – éclairage allumé,93.0,30.0,Urbain
+55.88044,-4.29752,2024,7,Nuit – éclairage allumé,65.0,30.0,Urbain
+53.45452,-2.19805,2025,20,Jour,64.0,30.0,Urbain
+55.81012,-4.2443,2025,17,Nuit – éclairage allumé,66.0,30.0,Urbain
+51.62167,-0.25936,2021,16,Jour,89.0,50.0,Urbain
+53.80965,-1.463,2021,17,Nuit – éclairage allumé,20.0,40.0,Urbain
+53.44857,-1.29975,2021,16,Jour,81.0,30.0,Urbain
+51.58749,-0.09996,2022,15,Jour,82.0,20.0,Urbain
+53.40704,-2.25819,2022,15,Jour,91.0,30.0,Urbain
+51.33728,0.27401,2022,8,Jour,41.0,70.0,Rural
+51.06565,-0.34149,2022,13,Jour,75.0,30.0,Urbain
+53.85596,-2.1777,2023,20,Nuit – éclairage allumé,62.0,20.0,Urbain
+51.67534,-0.4863,2023,18,Jour,62.0,60.0,Rural
+51.46108,0.02617,2024,8,Jour,73.0,20.0,Urbain
+51.56834,0.0089,2024,14,Jour,79.0,20.0,Urbain
+54.99867,-1.60952,2024,11,Jour,74.0,30.0,Urbain
+53.64073,-0.44818,2024,22,Nuit – sans éclairage,40.0,70.0,Rural
+54.56663,-1.3162,2024,1,Nuit – éclairage allumé,38.0,30.0,Urbain
+52.67746,-2.46485,2024,17,Nuit – éclairage allumé,15.0,40.0,Rural
+51.48366,-0.53313,2024,17,Nuit – éclairage allumé,18.0,60.0,Urbain
+51.35922,1.41891,2024,12,Jour,26.0,30.0,Urbain
+51.46353,-2.60944,2024,11,Jour,74.0,20.0,Urbain
+51.81677,-3.00836,2024,16,Nuit – sans éclairage,79.0,40.0,Urbain
+53.54882,-2.67191,2025,5,Nuit – éclairage allumé,31.0,20.0,Urbain
+51.5035,-0.31748,2021,20,Nuit – éclairage allumé,66.0,20.0,Urbain
+51.51109,-0.07518,2021,1,Nuit – éclairage allumé,32.0,20.0,Urbain
+51.48862,-0.11115,2022,8,Jour,82.0,30.0,Urbain
+53.19636,-1.00266,2022,22,Nuit – éclairage allumé,52.0,30.0,Rural
+53.38776,-2.3572,2023,5,Jour,18.0,30.0,Urbain
+54.8455,-1.7972,2023,13,Jour,18.0,60.0,Rural
+53.83183,-1.71333,2023,19,Nuit – éclairage allumé,75.0,30.0,Urbain
+51.66436,0.04665,2023,16,Jour,34.0,40.0,Rural
+51.56396,-0.05224,2024,13,Jour,78.0,20.0,Urbain
+53.25951,-2.4611,2024,0,Nuit – sans éclairage,31.0,70.0,Rural
+51.83138,-1.35057,2025,2,Nuit – éclairage allumé,23.0,20.0,Rural
+53.64506,-1.7357,2021,9,Jour,53.0,30.0,Urbain
+52.46324,-1.87627,2021,22,Nuit – éclairage allumé,53.0,30.0,Urbain
+50.72458,-2.93347,2021,16,Jour,88.0,30.0,Rural
+53.80713,-2.44668,2022,12,Jour,80.0,30.0,Rural
+55.85227,-4.02024,2022,19,Nuit – éclairage allumé,72.0,30.0,Urbain
+55.85834,-4.21926,2023,10,Jour,44.0,30.0,Urbain
+51.58391,-0.26481,2024,0,Nuit – éclairage allumé,65.0,30.0,Urbain
+53.60412,-2.16286,2025,17,Jour,6.0,30.0,Urbain
+53.60982,-2.47045,2025,6,Nuit – sans éclairage,59.0,50.0,Rural
+52.57471,-2.12374,2025,22,Nuit – éclairage allumé,23.0,30.0,Urbain
+52.47989,-1.87691,2025,6,Nuit – éclairage allumé,66.0,30.0,Urbain
+51.88497,-2.19085,2025,16,Nuit – éclairage allumé,75.0,30.0,Urbain
+53.09224,-2.43088,2021,17,Nuit – éclairage allumé,23.0,30.0,Urbain
+50.51658,-4.23936,2021,22,Jour,67.0,30.0,Rural
+53.47978,-1.42108,2022,13,Jour,65.0,30.0,Rural
+53.84457,-3.05376,2023,17,Nuit – éclairage allumé,44.0,30.0,Rural
+56.41636,-5.47407,2023,1,Nuit – éclairage allumé,39.0,30.0,Urbain
+53.78558,-2.28096,2024,16,Jour,86.0,30.0,Urbain
+52.50267,-1.99869,2024,21,Nuit – éclairage allumé,54.0,40.0,Urbain
+52.5355,-1.9105,2024,17,Jour,75.0,30.0,Urbain
+54.73321,-3.43583,2025,22,Nuit – éclairage allumé,68.0,40.0,Rural
+53.83425,-3.02743,2025,19,Nuit – éclairage allumé,74.0,30.0,Urbain
+52.95875,-1.1261,2025,9,Jour,71.0,30.0,Urbain
+51.4229,-0.40866,2025,1,Nuit – éclairage éteint,52.0,50.0,Rural
+50.77269,0.29894,2025,17,Nuit – éclairage allumé,92.0,30.0,Urbain
+55.83502,-4.42334,2025,20,Nuit – éclairage allumé,74.0,30.0,Urbain
+51.4931,-0.04796,2021,11,Jour,72.0,20.0,Urbain
+53.49061,-2.09695,2021,14,Jour,75.0,30.0,Urbain
+53.72533,-1.88128,2021,8,Nuit – éclairage éteint,32.0,30.0,Urbain
+51.15397,1.28851,2021,19,Nuit – éclairage allumé,13.0,50.0,Urbain
+50.34905,-3.88674,2021,11,Jour,93.0,30.0,Rural
+55.06502,-3.60934,2021,20,Jour,45.0,20.0,Urbain
+57.4164,-4.3286,2021,16,Jour,16.0,60.0,Rural
+51.52685,-0.39479,2022,4,Nuit – éclairage allumé,37.0,30.0,Urbain
+54.68502,-3.52516,2022,0,Nuit – éclairage allumé,31.0,40.0,Rural
+53.28338,-2.94464,2022,18,Nuit – éclairage allumé,55.0,30.0,Urbain
+52.55326,-1.93399,2022,1,Nuit – éclairage allumé,51.0,70.0,Rural
+51.68571,-0.02074,2022,21,Nuit – sans éclairage,49.0,40.0,Urbain
+50.85827,-1.11866,2022,0,Nuit – sans éclairage,29.0,40.0,Rural
+51.37744,0.54982,2022,12,Jour,73.0,30.0,Urbain
+55.90881,-3.08939,2022,9,Jour,37.0,60.0,Rural
+53.16018,-2.24055,2023,2,Nuit – éclairage allumé,35.0,30.0,Urbain
+54.97921,-1.98836,2023,9,Jour,81.0,70.0,Rural
+55.86295,-4.26846,2023,20,Nuit – éclairage allumé,64.0,30.0,Urbain
+55.9461,-3.21724,2023,17,Nuit – éclairage allumé,79.0,20.0,Urbain
+54.30698,-2.73472,2024,16,Jour,53.0,40.0,Rural
+53.63551,-2.12821,2024,15,Jour,70.0,30.0,Urbain
+54.94424,-1.50135,2024,1,Nuit – sans éclairage,36.0,70.0,Rural
+52.23925,-0.91455,2024,8,Jour,75.0,30.0,Urbain
+50.74122,-1.74387,2025,8,Jour,73.0,30.0,Urbain
+53.47944,-2.14461,2021,19,Nuit – éclairage allumé,33.0,30.0,Urbain
+50.77981,-1.08736,2021,14,Jour,76.0,30.0,Rural
+51.43707,0.09914,2022,11,Jour,35.0,30.0,Urbain
+52.60593,-0.25655,2022,20,Nuit – éclairage allumé,41.0,30.0,Urbain
+53.8009,-1.54332,2023,22,Nuit – éclairage allumé,46.0,30.0,Urbain
+51.88532,-0.4388,2023,12,Jour,79.0,40.0,Urbain
+51.49871,-0.10599,2024,0,Nuit – éclairage allumé,67.0,20.0,Urbain
+50.82318,-1.88749,2024,7,Nuit – éclairage allumé,84.0,30.0,Urbain
+51.61106,-0.27881,2025,13,Jour,60.0,30.0,Urbain
+53.18357,-3.42202,2025,9,Jour,81.0,20.0,Rural
+55.93497,-3.16844,2025,14,Jour,76.0,30.0,Urbain
+53.56838,-2.07197,2021,17,Nuit – éclairage allumé,10.0,30.0,Urbain
+53.89596,-1.97942,2021,21,Nuit – sans éclairage,9.0,30.0,Rural
+51.83338,-2.26814,2021,17,Nuit – éclairage allumé,74.0,30.0,Urbain
+53.19018,-3.13462,2021,16,Jour,74.0,30.0,Rural
+51.62452,-2.67629,2021,5,Jour,37.0,60.0,Rural
+51.39505,-0.17348,2022,11,Jour,63.0,20.0,Urbain
+54.06491,-2.83553,2022,21,Nuit – éclairage allumé,84.0,30.0,Urbain
+51.56415,0.50649,2022,13,Jour,92.0,30.0,Urbain
+51.46911,-0.14199,2023,22,Nuit – éclairage allumé,42.0,20.0,Urbain
+51.42796,-0.16812,2023,12,Jour,77.0,20.0,Urbain
+54.70262,-1.43363,2023,17,Nuit – éclairage allumé,73.0,30.0,Rural
+52.1114,-2.32833,2023,12,Jour,89.0,30.0,Urbain
+52.62578,1.29333,2023,11,Jour,92.0,20.0,Urbain
+51.48805,-1.37905,2023,9,Jour,40.0,60.0,Rural
+50.77575,0.2668,2023,19,Jour,75.0,30.0,Urbain
+51.49393,-3.16686,2023,11,Jour,80.0,20.0,Urbain
+52.63541,-1.1413,2025,14,Jour,87.0,30.0,Urbain
+52.05181,-0.71065,2025,19,Nuit – éclairage éteint,63.0,30.0,Urbain
+50.82972,-1.06272,2025,8,Jour,25.0,30.0,Urbain
+51.35073,-2.02517,2025,18,Nuit – éclairage éteint,84.0,60.0,Rural
+55.60666,-4.49621,2025,14,Nuit – éclairage éteint,93.0,30.0,Urbain
+51.45001,0.10734,2021,12,Jour,52.0,30.0,Urbain
+52.81561,-1.24524,2021,22,Nuit – éclairage allumé,67.0,30.0,Rural
+53.72448,-1.56226,2022,16,Jour,75.0,30.0,Urbain
+53.83662,-1.74007,2022,12,Jour,83.0,30.0,Urbain
+51.1008,0.66461,2022,12,Jour,72.0,50.0,Rural
+51.48762,-2.50515,2022,9,Jour,56.0,30.0,Urbain
+55.65673,-4.68975,2023,5,Nuit – éclairage allumé,79.0,30.0,Urbain
+53.5447,-2.39956,2024,16,Jour,43.0,30.0,Urbain
+51.30135,1.1219,2024,12,Jour,87.0,30.0,Rural
+53.74522,-2.48951,2025,15,Jour,86.0,30.0,Urbain
+56.05394,-3.30115,2025,9,Jour,82.0,20.0,Rural
+52.59022,-0.41657,2021,1,Nuit – sans éclairage,29.0,70.0,Rural
+53.59502,-2.20496,2022,13,Jour,84.0,30.0,Urbain
+53.0748,-2.03642,2022,18,Nuit – éclairage allumé,83.0,40.0,Rural
+53.3527,-1.18621,2023,21,Nuit – sans éclairage,26.0,60.0,Rural
+51.51262,-0.38708,2024,10,Jour,84.0,20.0,Urbain
+52.37025,-1.56058,2024,13,Jour,93.0,60.0,Rural
+52.95519,-1.14569,2024,5,Nuit – éclairage allumé,34.0,20.0,Urbain
+51.43829,0.7923,2024,18,Nuit – éclairage allumé,27.0,40.0,Rural
+53.2313,-3.1402,2024,13,Jour,52.0,30.0,Rural
+55.85214,-4.36438,2024,3,Nuit – éclairage allumé,45.0,30.0,Urbain
+51.38779,-0.18227,2025,14,Jour,84.0,20.0,Urbain
+53.51467,-2.09673,2025,14,Jour,70.0,30.0,Rural
+54.07928,-1.73882,2025,3,Nuit – sans éclairage,19.0,60.0,Rural
+53.73316,-0.35751,2025,4,Nuit – éclairage allumé,41.0,40.0,Urbain
+52.44935,-1.89582,2021,20,Nuit – éclairage allumé,46.0,30.0,Urbain
+54.85844,-3.00973,2022,16,Nuit – éclairage allumé,89.0,50.0,Rural
+53.80865,-1.51662,2022,0,Nuit – éclairage allumé,46.0,30.0,Urbain
+53.81936,-1.45874,2022,14,Jour,82.0,30.0,Urbain
+52.93016,-0.99509,2022,8,Jour,46.0,50.0,Rural
+52.03262,-0.62973,2022,20,Nuit – sans éclairage,56.0,70.0,Rural
+52.04429,-0.79417,2022,3,Nuit – éclairage inconnu,24.0,70.0,Urbain
+51.49252,-2.60426,2022,17,Nuit – éclairage allumé,85.0,30.0,Urbain
+55.95688,-4.56382,2022,19,Jour,59.0,40.0,Urbain
+51.53869,-0.35939,2023,0,Nuit – éclairage allumé,28.0,40.0,Urbain
+56.19285,-3.07152,2023,18,Nuit – sans éclairage,43.0,60.0,Rural
+55.93138,-3.25183,2023,13,Jour,62.0,30.0,Urbain
+51.54069,0.69534,2024,17,Nuit – éclairage allumé,52.0,30.0,Urbain
+50.83164,-0.15788,2024,0,Nuit – éclairage allumé,43.0,20.0,Urbain
+50.41032,-4.17985,2024,9,Jour,5.0,30.0,Urbain
+50.20664,-5.4747,2024,19,Jour,83.0,30.0,Rural
+51.52496,0.22991,2025,5,Nuit – sans éclairage,28.0,40.0,Rural
+51.48876,-0.31193,2025,17,Nuit – éclairage allumé,75.0,40.0,Urbain
+52.51012,-1.88888,2025,11,Jour,89.0,40.0,Urbain
+50.86548,-0.05038,2025,3,Nuit – sans éclairage,44.0,70.0,Rural
+51.49416,-0.09267,2021,16,Jour,33.0,20.0,Urbain
+53.75539,-2.36324,2021,8,Jour,85.0,30.0,Urbain
+53.25997,-2.14733,2021,19,Nuit – éclairage allumé,58.0,30.0,Urbain
+52.02942,-0.21476,2021,21,Nuit – éclairage éteint,33.0,70.0,Rural
+56.69441,-4.17563,2022,14,Jour,69.0,60.0,Rural
+53.46505,-3.01414,2023,23,Nuit – éclairage allumé,43.0,40.0,Urbain
+53.72681,-0.99106,2023,17,Nuit – sans éclairage,41.0,60.0,Rural
+55.67367,-3.77703,2023,14,Jour,83.0,30.0,Urbain
+51.57469,-0.01117,2024,21,Nuit – éclairage allumé,86.0,30.0,Urbain
+51.54423,-0.28641,2024,18,Nuit – éclairage allumé,1.0,20.0,Urbain
+52.4969,-1.47239,2024,20,Nuit – éclairage allumé,64.0,50.0,Rural
+51.28376,0.58251,2024,13,Jour,61.0,60.0,Rural
+51.59143,-0.57594,2025,17,Nuit – sans éclairage,87.0,50.0,Rural
+51.12927,0.90576,2025,18,Nuit – éclairage allumé,42.0,40.0,Rural
+55.39513,-4.18458,2025,15,Jour,85.0,30.0,Rural
+53.54633,-2.77528,2021,21,Nuit – éclairage allumé,32.0,40.0,Rural
+53.48114,-2.16671,2021,9,Jour,78.0,30.0,Urbain
+53.48168,-2.29324,2021,2,Nuit – éclairage allumé,30.0,70.0,Urbain
+50.81034,-0.08426,2021,23,Nuit – sans éclairage,40.0,50.0,Rural
+50.80808,-1.21114,2022,13,Jour,81.0,30.0,Rural
+50.87566,-4.48421,2022,12,Jour,90.0,30.0,Rural
+51.1154,-2.99962,2022,14,Jour,75.0,30.0,Urbain
+51.57739,0.26495,2023,13,Jour,48.0,70.0,Rural
+53.77299,-2.38567,2023,11,Jour,81.0,30.0,Urbain
+53.55022,-2.12024,2023,13,Jour,16.0,30.0,Urbain
+52.97729,-3.07471,2023,0,Nuit – éclairage allumé,60.0,20.0,Urbain
+54.05993,-2.83301,2025,3,Nuit – éclairage allumé,18.0,40.0,Urbain
+51.4941,-0.19507,2021,10,Jour,69.0,20.0,Urbain
+51.48482,-0.52871,2021,17,Nuit – éclairage allumé,41.0,30.0,Urbain
+51.20336,-0.16724,2021,9,Jour,39.0,40.0,Urbain
+51.52569,-0.41631,2022,10,Jour,54.0,20.0,Urbain
+54.84842,-3.06865,2022,5,Jour,38.0,60.0,Rural
+52.48859,-0.47471,2022,9,Jour,33.0,30.0,Rural
+52.43918,-0.68515,2022,17,Nuit – éclairage allumé,83.0,30.0,Rural
+50.74991,-1.66069,2022,19,Nuit – éclairage allumé,75.0,30.0,Urbain
+55.82837,-3.70566,2022,15,Jour,77.0,30.0,Urbain
+51.631,-0.09666,2023,18,Jour,8.0,20.0,Urbain
+52.99248,-2.09827,2023,23,Nuit – éclairage allumé,33.0,30.0,Urbain
+51.63201,-0.07364,2024,19,Nuit – éclairage allumé,28.0,40.0,Urbain
+51.59719,-0.10961,2024,16,Jour,50.0,30.0,Urbain
+51.526,0.02954,2024,15,Jour,18.0,20.0,Urbain
+53.5419,-2.11872,2024,21,Jour,15.0,30.0,Urbain
+53.50914,-2.107,2024,21,Nuit – éclairage allumé,83.0,30.0,Urbain
+51.45443,-0.98264,2024,8,Jour,4.0,30.0,Urbain
+50.37674,-4.70242,2024,16,Jour,5.0,60.0,Rural
+51.60045,-0.00401,2025,20,Jour,60.0,50.0,Urbain
+53.77811,-1.7635,2025,18,Nuit – éclairage allumé,10.0,30.0,Urbain
+52.44684,-1.44515,2025,16,Jour,78.0,30.0,Rural
+52.47437,-1.96196,2025,13,Jour,62.0,30.0,Urbain
+51.47505,-0.96715,2025,7,Jour,68.0,30.0,Urbain
+53.45854,-2.16112,2021,1,Nuit – éclairage allumé,56.0,30.0,Urbain
+54.87573,-1.36597,2021,19,Jour,64.0,30.0,Urbain
+53.80089,-1.52552,2021,0,Nuit – éclairage allumé,44.0,30.0,Urbain
+51.81219,-0.22568,2021,16,Nuit – éclairage inconnu,53.0,60.0,Rural
+53.64443,-2.09707,2023,11,Jour,87.0,30.0,Urbain
+54.69857,-1.749,2023,1,Nuit – éclairage allumé,36.0,60.0,Rural
+52.20939,-0.9437,2024,22,Nuit – éclairage allumé,37.0,70.0,Rural
+51.3622,1.10139,2024,20,Nuit – éclairage allumé,60.0,60.0,Urbain
+51.73822,-3.51178,2024,18,Nuit – éclairage allumé,13.0,20.0,Rural
+51.52976,-0.12434,2025,20,Nuit – éclairage allumé,45.0,20.0,Urbain
+53.68371,-2.98082,2025,4,Nuit – sans éclairage,55.0,50.0,Rural
+52.49195,-1.86075,2025,20,Nuit – éclairage allumé,59.0,30.0,Urbain
+53.07611,-2.11288,2025,12,Jour,90.0,30.0,Urbain
+52.63628,1.30136,2025,1,Nuit – éclairage allumé,28.0,30.0,Urbain
+53.45461,-2.23401,2021,17,Jour,48.0,20.0,Urbain
+51.20377,-0.79384,2021,22,Nuit – éclairage allumé,47.0,30.0,Urbain
+51.30756,-2.44319,2021,5,Nuit – éclairage inconnu,28.0,50.0,Rural
+55.88096,-4.19227,2021,7,Nuit – éclairage allumé,33.0,50.0,Urbain
+51.52828,-0.35168,2022,14,Jour,73.0,20.0,Urbain
+52.89389,-2.14626,2022,20,Nuit – éclairage allumé,41.0,40.0,Urbain
+51.51508,-0.1006,2022,10,Jour,27.0,20.0,Urbain
+52.40169,-4.06736,2023,14,Jour,51.0,20.0,Urbain
+51.53773,0.16877,2024,8,Jour,63.0,30.0,Urbain
+52.45845,-1.90452,2024,16,Jour,67.0,30.0,Urbain
+51.26426,-0.78,2025,6,Nuit – sans éclairage,76.0,60.0,Rural
+51.80766,-2.64492,2025,22,Nuit – sans éclairage,54.0,60.0,Rural
+55.60456,-4.62419,2025,18,Nuit – sans éclairage,49.0,70.0,Rural
+54.06005,-2.86498,2021,2,Nuit – éclairage allumé,36.0,30.0,Urbain
+53.3962,-2.15577,2021,19,Nuit – éclairage allumé,45.0,30.0,Urbain
+53.36866,-1.39571,2021,11,Jour,82.0,30.0,Urbain
+51.89564,-0.47043,2021,19,Nuit – sans éclairage,23.0,70.0,Urbain
+51.68867,0.45735,2021,1,Nuit – sans éclairage,41.0,70.0,Rural
+57.46748,-1.78732,2021,0,Nuit – sans éclairage,31.0,60.0,Rural
+51.53031,-0.02164,2022,17,Jour,65.0,20.0,Urbain
+53.69248,-2.71748,2022,18,Nuit – éclairage allumé,60.0,30.0,Urbain
+54.55497,-0.98507,2022,22,Nuit – éclairage allumé,50.0,30.0,Rural
+54.53361,-1.06021,2022,16,Nuit – éclairage allumé,39.0,30.0,Urbain
+51.49356,-2.63647,2023,14,Jour,78.0,30.0,Urbain
+53.45392,-2.21121,2024,21,Nuit – éclairage allumé,33.0,30.0,Urbain
+53.56236,-0.12685,2024,23,Nuit – éclairage allumé,30.0,30.0,Urbain
+51.69564,-0.98546,2024,4,Nuit – sans éclairage,49.0,70.0,Rural
+51.4136,-0.75244,2024,22,Nuit – éclairage allumé,57.0,30.0,Urbain
+54.21477,-1.30696,2025,8,Jour,45.0,60.0,Rural
+52.44814,-2.14046,2025,15,Jour,77.0,30.0,Urbain
+51.25402,-0.27786,2025,20,Nuit – sans éclairage,57.0,30.0,Rural
+52.49872,-1.71319,2021,0,Nuit – sans éclairage,42.0,70.0,Rural
+51.61232,-3.40939,2021,11,Jour,77.0,30.0,Urbain
+53.53296,-2.40049,2022,22,Nuit – éclairage allumé,32.0,30.0,Urbain
+52.91191,-1.36931,2022,23,Nuit – éclairage allumé,19.0,70.0,Rural
+51.24191,-1.13168,2022,15,Jour,49.0,40.0,Urbain
+55.66117,-4.83174,2022,14,Jour,81.0,60.0,Rural
+52.59174,0.38093,2023,11,Jour,77.0,60.0,Rural
+51.14232,0.25331,2023,17,Nuit – éclairage allumé,75.0,20.0,Urbain
+53.54791,-2.08715,2024,15,Jour,81.0,30.0,Urbain
+52.12279,-1.51965,2024,5,Nuit – sans éclairage,55.0,60.0,Rural
+52.21394,0.26392,2024,13,Jour,58.0,70.0,Rural
+50.83869,-0.3933,2024,16,Nuit – éclairage allumé,75.0,40.0,Urbain
+55.83681,-4.51265,2024,16,Nuit – éclairage allumé,87.0,30.0,Urbain
+53.78928,-2.26834,2025,21,Nuit – sans éclairage,34.0,70.0,Urbain
+53.79943,-1.71655,2025,17,Jour,72.0,30.0,Urbain
+53.6642,-1.55997,2025,22,Nuit – éclairage allumé,46.0,30.0,Urbain
+50.72673,-3.06524,2025,8,Nuit – éclairage allumé,79.0,30.0,Rural
+53.54015,-2.56597,2021,21,Nuit – éclairage allumé,50.0,30.0,Urbain
+53.98511,-1.08417,2021,1,Nuit – sans éclairage,49.0,60.0,Rural
+55.88155,-4.17756,2021,22,Nuit – éclairage allumé,55.0,30.0,Urbain
+51.52433,-0.08039,2022,8,Jour,33.0,20.0,Urbain
+53.68763,-1.78136,2022,20,Nuit – éclairage allumé,71.0,40.0,Urbain
+51.64399,0.0613,2022,14,Jour,47.0,30.0,Urbain
+50.8226,-1.07494,2022,18,Jour,64.0,30.0,Urbain
+51.49441,-2.68475,2022,0,Nuit – éclairage inconnu,59.0,30.0,Urbain
+52.43777,-1.42823,2023,13,Jour,52.0,70.0,Rural
+52.62171,-1.21491,2023,17,Jour,86.0,30.0,Urbain
+53.54141,-1.08881,2024,16,Nuit – éclairage allumé,80.0,40.0,Urbain
+55.94293,-3.29135,2024,17,Nuit – éclairage allumé,87.0,20.0,Urbain
+53.69831,-2.63918,2025,22,Nuit – éclairage allumé,68.0,40.0,Urbain
+53.01164,-2.12709,2025,18,Nuit – éclairage allumé,17.0,30.0,Urbain
+51.8292,0.75748,2025,21,Nuit – sans éclairage,41.0,60.0,Rural
+53.5343,-2.15261,2021,22,Nuit – éclairage allumé,59.0,40.0,Urbain
+53.72004,-1.66418,2021,19,Jour,68.0,30.0,Urbain
+53.79853,-1.44229,2021,9,Jour,68.0,40.0,Urbain
+53.77757,-0.39816,2021,7,Jour,60.0,30.0,Urbain
+52.40537,-1.9786,2021,5,Jour,43.0,30.0,Urbain
+53.25502,-1.37064,2021,16,Jour,67.0,30.0,Urbain
+51.8304,-0.84835,2021,17,Jour,27.0,40.0,Rural
+51.43821,0.17471,2021,0,Nuit – éclairage éteint,62.0,70.0,Rural
+53.63789,-1.80829,2022,20,Nuit – éclairage allumé,58.0,30.0,Urbain
+53.3216,-3.48911,2022,9,Jour,82.0,30.0,Urbain
+55.81337,-4.22027,2022,18,Nuit – éclairage allumé,55.0,30.0,Urbain
+51.42617,-0.23191,2023,9,Jour,7.0,20.0,Urbain
+53.71629,-0.44684,2023,20,Nuit – éclairage allumé,56.0,70.0,Urbain
+53.15517,0.30157,2023,23,Nuit – sans éclairage,31.0,60.0,Rural
+53.61153,-0.2304,2024,20,Nuit – éclairage allumé,19.0,60.0,Rural
+52.49806,-1.97519,2024,15,Jour,49.0,20.0,Urbain
+52.51055,-1.96887,2024,20,Nuit – éclairage allumé,44.0,30.0,Urbain
+53.13141,-1.20291,2024,22,Nuit – éclairage allumé,87.0,30.0,Urbain
+52.62703,1.39964,2024,21,Nuit – sans éclairage,20.0,70.0,Rural
+54.95565,-1.56917,2025,21,Nuit – éclairage allumé,54.0,40.0,Urbain
+52.61878,1.29991,2025,15,Nuit – éclairage allumé,64.0,20.0,Urbain
+53.68974,-2.44917,2021,18,Jour,44.0,30.0,Urbain
+53.87043,-3.04277,2021,18,Nuit – éclairage allumé,68.0,30.0,Urbain
+54.30846,-1.82572,2021,0,Nuit – éclairage éteint,47.0,30.0,Rural
+51.79419,-0.81237,2021,18,Jour,45.0,30.0,Urbain
+51.60231,-0.3873,2022,17,Jour,88.0,30.0,Urbain
+51.58133,-1.81332,2022,8,Jour,14.0,30.0,Rural
+53.56733,-2.43595,2023,11,Jour,62.0,20.0,Urbain
+52.53553,-2.10607,2023,20,Nuit – éclairage allumé,64.0,30.0,Urbain
+52.21569,0.31068,2023,22,Nuit – sans éclairage,31.0,70.0,Rural
+51.65983,0.43592,2023,8,Jour,15.0,30.0,Urbain
+51.43848,-2.05182,2023,18,Nuit – éclairage allumé,80.0,50.0,Rural
+50.81458,-0.10841,2024,2,Nuit – éclairage allumé,20.0,30.0,Urbain
+55.87211,-3.62331,2024,19,Jour,81.0,30.0,Urbain
+53.59282,-1.83833,2025,14,Jour,60.0,30.0,Rural
+51.28338,1.07519,2021,12,Jour,70.0,30.0,Urbain
+54.9991,-1.42981,2022,2,Nuit – éclairage allumé,39.0,20.0,Urbain
+56.02588,-3.81971,2022,0,Nuit – éclairage allumé,36.0,30.0,Urbain
+53.74322,-0.36126,2023,17,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.80033,-1.64204,2023,9,Jour,78.0,30.0,Urbain
+53.01782,-1.31467,2023,16,Nuit – éclairage allumé,87.0,30.0,Urbain
+51.18343,-1.78298,2023,19,Nuit – éclairage allumé,88.0,40.0,Rural
+51.61658,-3.10957,2023,10,Jour,91.0,30.0,Urbain
+53.24484,-1.90313,2024,18,Nuit – éclairage allumé,82.0,30.0,Urbain
+51.91486,-0.45967,2024,18,Nuit – éclairage allumé,39.0,30.0,Urbain
+51.56064,-0.49196,2024,22,Nuit – éclairage allumé,50.0,70.0,Rural
+54.88918,-1.45824,2025,22,Nuit – sans éclairage,69.0,70.0,Rural
+52.56241,-1.09921,2025,6,Nuit – sans éclairage,23.0,50.0,Rural
+51.68673,0.0067,2021,10,Jour,50.0,30.0,Urbain
+53.44668,-2.99741,2022,15,Jour,63.0,30.0,Urbain
+53.4088,-2.22058,2022,0,Nuit – éclairage allumé,71.0,40.0,Urbain
+51.88739,-0.45145,2022,15,Jour,88.0,20.0,Urbain
+51.67617,-0.4219,2022,13,Jour,89.0,30.0,Urbain
+51.07935,1.17694,2022,10,Jour,72.0,30.0,Urbain
+50.49027,-3.53987,2022,0,Nuit – éclairage allumé,46.0,30.0,Urbain
+51.67013,-3.36284,2022,20,Nuit – éclairage allumé,76.0,30.0,Urbain
+51.48101,-0.46281,2023,21,Nuit – éclairage allumé,52.0,50.0,Urbain
+53.59769,-0.19784,2023,2,Nuit – sans éclairage,35.0,70.0,Rural
+50.83622,-0.16629,2023,11,Jour,82.0,20.0,Urbain
+51.59618,0.26873,2024,11,Jour,28.0,70.0,Rural
+53.44364,-2.97717,2024,19,Nuit – éclairage allumé,72.0,30.0,Urbain
+54.98931,-1.61456,2024,2,Nuit – éclairage allumé,40.0,40.0,Urbain
+52.91472,1.12811,2024,16,Nuit – sans éclairage,81.0,30.0,Rural
+52.91472,1.12811,2024,16,Nuit – sans éclairage,82.0,30.0,Rural
+51.8936,0.09794,2024,20,Jour,62.0,60.0,Rural
+55.81696,-4.54273,2024,8,Nuit – sans éclairage,85.0,40.0,Urbain
+51.52344,-0.14526,2025,19,Nuit – éclairage allumé,39.0,20.0,Urbain
+54.83525,-1.36693,2025,12,Jour,70.0,30.0,Urbain
+52.41606,-2.12616,2025,12,Jour,65.0,60.0,Rural
+51.37327,-0.97638,2025,0,Nuit – sans éclairage,33.0,40.0,Rural
+51.76533,-3.15886,2025,11,Jour,65.0,20.0,Urbain
+51.17836,-3.35906,2021,18,Jour,46.0,60.0,Rural
+51.53327,0.05629,2022,1,Nuit – éclairage allumé,78.0,30.0,Urbain
+53.41343,-2.94483,2022,20,Nuit – éclairage allumé,22.0,30.0,Urbain
+52.38001,-1.73366,2022,23,Nuit – sans éclairage,24.0,40.0,Rural
+52.69174,-2.01128,2022,18,Nuit – éclairage éteint,15.0,50.0,Rural
+53.31958,-0.94285,2022,18,Nuit – éclairage allumé,44.0,30.0,Urbain
+51.17678,-1.32393,2022,22,Nuit – sans éclairage,55.0,70.0,Rural
+51.39312,0.24284,2022,22,Nuit – éclairage allumé,58.0,30.0,Rural
+55.82539,-4.28592,2022,23,Nuit – éclairage allumé,69.0,30.0,Urbain
+54.80739,-1.43393,2023,10,Jour,84.0,30.0,Urbain
+54.95263,-1.65892,2024,10,Jour,83.0,50.0,Rural
+52.68583,-1.80846,2024,18,Jour,13.0,30.0,Urbain
+53.15896,-1.59567,2024,17,Nuit – éclairage allumé,73.0,60.0,Rural
+51.38196,0.73201,2024,1,Nuit – sans éclairage,34.0,60.0,Rural
+55.63781,-4.66417,2024,0,Nuit – sans éclairage,37.0,70.0,Rural
+51.07046,0.18672,2025,22,Jour,47.0,50.0,Rural
+53.44997,-2.93681,2021,17,Nuit – éclairage allumé,58.0,40.0,Urbain
+51.28916,0.16772,2021,13,Jour,67.0,30.0,Urbain
+53.77556,-1.57634,2022,19,Nuit – éclairage allumé,59.0,30.0,Urbain
+53.19983,-2.94048,2022,3,Nuit – sans éclairage,50.0,50.0,Rural
+51.67158,-0.03754,2023,19,Nuit – éclairage inconnu,45.0,30.0,Urbain
+51.49133,-0.22053,2024,12,Jour,67.0,30.0,Urbain
+53.54296,-2.17661,2024,19,Nuit – éclairage allumé,78.0,30.0,Urbain
+50.97162,-2.18757,2024,19,Jour,62.0,50.0,Rural
+57.13387,-2.14549,2024,19,Nuit – éclairage allumé,68.0,30.0,Urbain
+56.41355,-3.47785,2024,0,Jour,53.0,70.0,Rural
+53.75454,-2.86623,2025,7,Jour,75.0,20.0,Rural
+53.41171,-2.96794,2025,19,Nuit – éclairage allumé,78.0,30.0,Urbain
+54.28488,-0.40122,2025,1,Nuit – éclairage inconnu,24.0,30.0,Urbain
+52.77746,0.15819,2025,22,Nuit – sans éclairage,70.0,50.0,Rural
+52.74623,-1.47837,2025,21,Nuit – éclairage allumé,79.0,30.0,Urbain
+51.67046,-1.29525,2025,12,Jour,87.0,20.0,Urbain
+53.22977,-1.50599,2021,22,Nuit – sans éclairage,27.0,60.0,Rural
+52.67682,0.96863,2021,1,Nuit – sans éclairage,30.0,70.0,Urbain
+52.0214,-0.58223,2021,7,Jour,66.0,70.0,Rural
+51.65849,-3.83002,2021,2,Nuit – sans éclairage,21.0,60.0,Rural
+53.63647,-2.12493,2022,15,Jour,92.0,30.0,Urbain
+54.65368,-1.67768,2022,14,Jour,86.0,30.0,Urbain
+51.53201,-0.26461,2023,3,Nuit – éclairage allumé,53.0,20.0,Urbain
+53.49073,-2.63217,2023,14,Jour,66.0,30.0,Urbain
+54.96841,-2.46816,2023,14,Jour,79.0,30.0,Rural
+51.32857,-0.7839,2023,19,Nuit – éclairage allumé,88.0,30.0,Urbain
+50.43515,-3.56516,2023,11,Jour,69.0,30.0,Urbain
+51.64561,-3.28475,2023,17,Jour,66.0,30.0,Rural
+51.50087,-0.38282,2024,18,Nuit – éclairage éteint,8.0,20.0,Urbain
+53.13021,-0.81139,2024,7,Nuit – sans éclairage,84.0,70.0,Rural
+52.91626,-0.64982,2024,18,Jour,40.0,30.0,Urbain
+52.2909,-0.58129,2024,19,Nuit – sans éclairage,30.0,60.0,Rural
+50.74962,-1.55622,2024,13,Jour,77.0,30.0,Urbain
+55.77262,-4.03763,2024,0,Nuit – éclairage allumé,69.0,30.0,Urbain
+51.4652,-0.25352,2025,7,Jour,62.0,20.0,Urbain
+54.64432,-2.61107,2025,0,Nuit – sans éclairage,32.0,40.0,Rural
+53.46716,-2.22962,2025,8,Nuit – éclairage allumé,72.0,30.0,Urbain
+54.86415,-1.81089,2025,6,Nuit – éclairage allumé,83.0,30.0,Urbain
+53.00057,-2.20331,2025,20,Nuit – éclairage allumé,51.0,30.0,Urbain
+51.4182,-0.73516,2025,22,Nuit – éclairage allumé,47.0,30.0,Urbain
+51.84861,-1.35688,2025,17,Jour,95.0,20.0,Rural
+53.63903,-3.01795,2021,16,Nuit – éclairage allumé,79.0,30.0,Urbain
+53.50067,-2.07825,2021,23,Nuit – éclairage allumé,56.0,30.0,Urbain
+53.51031,-2.60458,2022,4,Nuit – éclairage allumé,35.0,30.0,Rural
+51.6924,-0.29455,2023,7,Jour,55.0,60.0,Rural
+51.50402,-0.04367,2024,12,Jour,65.0,20.0,Urbain
+51.59973,-3.42201,2024,18,Jour,62.0,20.0,Urbain
+53.50437,-2.52282,2025,14,Jour,69.0,30.0,Urbain
+53.72335,-1.8995,2025,22,Nuit – éclairage allumé,54.0,30.0,Urbain
+52.39615,-1.98145,2025,23,Nuit – éclairage allumé,34.0,30.0,Urbain
+51.3733,-0.22712,2022,18,Nuit – éclairage allumé,78.0,30.0,Urbain
+52.98955,-2.14179,2022,23,Nuit – éclairage allumé,55.0,50.0,Urbain
+50.71552,-1.30452,2022,22,Nuit – éclairage allumé,61.0,40.0,Urbain
+51.42588,-2.84394,2022,0,Nuit – sans éclairage,29.0,70.0,Rural
+51.46344,-0.1688,2023,21,Nuit – éclairage allumé,25.0,20.0,Urbain
+52.658,-1.19837,2023,22,Nuit – éclairage allumé,41.0,40.0,Urbain
+55.8917,-4.2595,2023,18,Nuit – éclairage allumé,79.0,30.0,Urbain
+53.49313,-1.06051,2024,19,Nuit – éclairage allumé,68.0,50.0,Urbain
+52.27744,-0.90403,2024,22,Nuit – éclairage allumé,75.0,30.0,Urbain
+52.10679,-0.42919,2024,11,Jour,14.0,30.0,Rural
+53.76872,-2.73923,2025,13,Jour,88.0,30.0,Urbain
+52.46168,-1.95851,2025,22,Nuit – éclairage allumé,72.0,30.0,Urbain
+53.43924,-1.3989,2021,10,Jour,84.0,30.0,Urbain
+52.08577,-1.77651,2021,1,Nuit – sans éclairage,22.0,60.0,Rural
+51.49098,-0.23182,2022,0,Nuit – éclairage allumé,22.0,30.0,Rural
+51.6431,-0.16485,2022,22,Nuit – éclairage allumé,53.0,30.0,Urbain
+54.68502,-3.52516,2022,0,Nuit – éclairage allumé,43.0,40.0,Rural
+53.79969,-1.71541,2022,6,Nuit – éclairage allumé,57.0,30.0,Urbain
+52.50029,-2.12119,2022,16,Nuit – éclairage allumé,74.0,30.0,Urbain
+51.46242,-0.13632,2023,4,Nuit – éclairage allumé,26.0,20.0,Urbain
+52.5971,-1.08071,2023,8,Jour,82.0,30.0,Urbain
+51.89668,-0.53601,2023,22,Nuit – éclairage allumé,60.0,30.0,Urbain
+51.68627,0.00144,2023,21,Nuit – éclairage allumé,51.0,30.0,Urbain
+53.83082,-2.2272,2024,20,Nuit – éclairage allumé,51.0,30.0,Urbain
+53.42694,-2.35353,2024,19,Nuit – éclairage allumé,60.0,30.0,Urbain
+53.52961,-1.46947,2024,21,Nuit – éclairage allumé,69.0,30.0,Urbain
+52.80883,-1.66203,2025,20,Jour,30.0,70.0,Urbain
+51.55655,0.70074,2025,11,Jour,83.0,40.0,Urbain
+52.55083,-1.91326,2021,18,Nuit – éclairage allumé,14.0,40.0,Rural
+52.11741,1.10184,2022,20,Nuit – éclairage inconnu,39.0,70.0,Rural
+51.09731,-1.33178,2022,14,Jour,39.0,60.0,Rural
+51.24772,-0.58372,2022,11,Jour,56.0,40.0,Urbain
+52.9096,-0.64598,2023,16,Nuit – éclairage allumé,91.0,30.0,Urbain
+50.86388,0.24864,2023,22,Nuit – sans éclairage,24.0,30.0,Urbain
+51.50718,-2.55852,2023,20,Nuit – éclairage allumé,26.0,40.0,Urbain
+53.42283,-2.55196,2024,0,Nuit – éclairage allumé,52.0,70.0,Rural
+53.5301,-2.1955,2025,9,Jour,67.0,30.0,Urbain
+52.05064,-0.80663,2025,20,Nuit – éclairage éteint,82.0,60.0,Rural
+51.75247,-0.97164,2025,13,Jour,58.0,40.0,Urbain
+53.4622,-2.11696,2021,0,Nuit – éclairage éteint,49.0,30.0,Urbain
+53.06303,-2.25207,2021,0,Nuit – éclairage allumé,64.0,70.0,Rural
+53.14987,-1.15823,2021,22,Nuit – éclairage allumé,65.0,30.0,Urbain
+51.61461,-0.0695,2022,9,Jour,21.0,30.0,Urbain
+52.45173,-1.77139,2022,19,Nuit – éclairage allumé,41.0,40.0,Urbain
+53.00373,-1.72346,2022,15,Jour,56.0,50.0,Rural
+56.03612,-3.91777,2022,0,Nuit – sans éclairage,53.0,40.0,Rural
+53.46565,-1.46476,2023,16,Jour,50.0,30.0,Urbain
+51.62564,-3.34904,2023,18,Nuit – éclairage allumé,32.0,50.0,Rural
+53.17245,-2.86243,2024,17,Jour,40.0,70.0,Rural
+53.32292,-3.83152,2025,9,Jour,89.0,20.0,Urbain
+52.23123,-3.08647,2025,17,Nuit – sans éclairage,72.0,40.0,Rural
+53.36402,-1.46839,2021,13,Jour,42.0,30.0,Urbain
+51.59441,-0.76013,2021,14,Jour,67.0,70.0,Rural
+51.89356,-2.0906,2021,22,Nuit – éclairage allumé,32.0,40.0,Urbain
+51.54975,0.02468,2022,10,Jour,75.0,30.0,Urbain
+51.45618,-1.04484,2022,10,Jour,84.0,30.0,Urbain
+51.43367,0.34504,2022,8,Jour,11.0,30.0,Urbain
+50.77433,-1.83208,2023,21,Nuit – éclairage allumé,16.0,40.0,Rural
+54.90968,-1.41775,2024,4,Nuit – éclairage allumé,41.0,30.0,Urbain
+50.41032,-4.17985,2024,9,Jour,24.0,30.0,Urbain
+56.13511,-3.86756,2024,19,Nuit – sans éclairage,65.0,60.0,Rural
+51.50722,-0.13272,2025,10,Jour,86.0,20.0,Urbain
+51.59058,-0.10304,2021,10,Jour,98.0,20.0,Urbain
+53.4331,-2.97651,2021,0,Nuit – éclairage allumé,76.0,30.0,Urbain
+52.37802,-1.46687,2021,18,Nuit – éclairage allumé,32.0,40.0,Rural
+51.88059,-2.16839,2021,9,Jour,78.0,30.0,Urbain
+52.46622,-1.84714,2022,14,Jour,57.0,30.0,Urbain
+52.11423,-2.32701,2022,11,Jour,78.0,30.0,Urbain
+52.30368,0.05244,2022,11,Jour,30.0,30.0,Rural
+57.08566,-5.88098,2022,22,Nuit – sans éclairage,33.0,60.0,Rural
+52.81404,-1.65597,2023,7,Nuit – sans éclairage,30.0,70.0,Rural
+52.44453,-2.12976,2024,13,Jour,67.0,40.0,Urbain
+50.89779,-1.01616,2024,10,Jour,90.0,30.0,Urbain
+51.89826,-2.07866,2024,9,Jour,82.0,30.0,Urbain
+57.70935,-3.29045,2024,0,Nuit – sans éclairage,33.0,60.0,Rural
+53.63164,-3.03801,2025,19,Nuit – sans éclairage,50.0,50.0,Urbain
+53.26222,-2.12847,2025,11,Jour,59.0,30.0,Urbain
+51.59836,-1.4272,2025,8,Jour,60.0,30.0,Urbain
+57.21726,-2.21127,2025,22,Nuit – sans éclairage,34.0,60.0,Rural
+51.4688,-0.50854,2021,15,Jour,45.0,30.0,Rural
+52.31222,-0.22672,2021,8,Jour,89.0,60.0,Rural
+50.85385,-0.7257,2021,16,Nuit – sans éclairage,44.0,70.0,Rural
+50.85471,-0.99489,2022,14,Jour,78.0,30.0,Urbain
+53.78777,-2.27592,2023,1,Nuit – sans éclairage,20.0,70.0,Urbain
+53.13455,-1.22759,2023,11,Jour,67.0,40.0,Rural
+51.28704,-0.72551,2023,3,Jour,85.0,30.0,Urbain
+53.76495,-2.71822,2024,20,Nuit – éclairage allumé,49.0,30.0,Urbain
+53.2778,-1.25359,2025,9,Jour,83.0,30.0,Rural
+53.4132,-2.25866,2021,19,Nuit – éclairage allumé,45.0,70.0,Rural
+53.42184,-2.55971,2021,16,Jour,85.0,30.0,Urbain
+52.23936,-0.90043,2021,13,Jour,39.0,30.0,Urbain
+52.55802,-0.13032,2021,17,Nuit – éclairage allumé,76.0,30.0,Urbain
+55.61763,-4.4682,2021,1,Nuit – sans éclairage,21.0,70.0,Rural
+55.86478,-4.25001,2021,15,Jour,71.0,30.0,Urbain
+54.64426,-2.84296,2022,11,Jour,93.0,70.0,Rural
+53.23348,-1.42911,2022,17,Nuit – éclairage allumé,45.0,30.0,Urbain
+52.43819,0.31386,2022,19,Nuit – sans éclairage,33.0,60.0,Rural
+50.8768,0.55703,2022,12,Jour,86.0,30.0,Urbain
+53.87576,-3.0331,2023,10,Jour,90.0,30.0,Urbain
+53.35555,-1.47835,2023,10,Jour,69.0,30.0,Urbain
+51.07248,1.13699,2023,17,Nuit – éclairage allumé,7.0,30.0,Urbain
+50.76093,-3.29492,2023,11,Jour,60.0,60.0,Rural
+51.51274,-0.04131,2024,17,Nuit – éclairage allumé,86.0,20.0,Urbain
+53.37438,-1.46273,2024,19,Nuit – éclairage allumé,36.0,30.0,Urbain
+52.64042,-1.70162,2024,19,Nuit – éclairage allumé,47.0,30.0,Urbain
+52.9317,-1.10382,2024,18,Nuit – éclairage allumé,24.0,40.0,Rural
+53.4716,-2.22606,2025,0,Nuit – éclairage allumé,45.0,30.0,Urbain
+53.10129,-2.02402,2025,17,Jour,82.0,30.0,Urbain
+56.44994,-5.4106,2025,21,Nuit – sans éclairage,37.0,60.0,Rural
+53.75436,-1.46855,2021,13,Jour,63.0,30.0,Urbain
+53.47476,-3.02636,2022,22,Nuit – éclairage allumé,79.0,30.0,Urbain
+53.80994,-1.65109,2023,21,Nuit – éclairage allumé,75.0,30.0,Urbain
+52.03612,-2.67331,2023,2,Nuit – sans éclairage,55.0,60.0,Urbain
+51.63689,0.21684,2023,23,Nuit – sans éclairage,61.0,70.0,Rural
+51.07839,-4.05598,2023,23,Nuit – éclairage allumé,66.0,30.0,Urbain
+51.41114,-2.74498,2023,19,Nuit – éclairage allumé,18.0,30.0,Urbain
+51.49053,-0.21322,2024,18,Nuit – éclairage inconnu,58.0,30.0,Urbain
+51.54659,-0.08415,2025,14,Jour,79.0,20.0,Urbain
+51.58719,-0.04055,2025,0,Nuit – éclairage allumé,26.0,20.0,Urbain
+55.39626,-1.69818,2025,18,Nuit – sans éclairage,35.0,70.0,Rural
+53.31289,-1.48046,2025,5,Nuit – sans éclairage,40.0,70.0,Rural
+51.34142,0.73205,2025,21,Nuit – éclairage allumé,32.0,30.0,Urbain
+51.73227,-2.52022,2025,21,Nuit – éclairage allumé,58.0,40.0,Rural
+57.38111,-2.59572,2025,7,Nuit – sans éclairage,76.0,60.0,Rural
+52.49609,-1.87834,2021,16,Nuit – sans éclairage,71.0,30.0,Urbain
+55.87741,-3.63366,2021,2,Nuit – sans éclairage,44.0,70.0,Rural
+51.2869,-0.22126,2022,10,Jour,72.0,40.0,Rural
+51.35655,-0.09776,2023,19,Nuit – éclairage allumé,34.0,30.0,Urbain
+51.58429,-0.02055,2023,17,Jour,74.0,20.0,Urbain
+53.35675,-1.31131,2023,6,Jour,56.0,30.0,Urbain
+55.98592,-4.30692,2023,23,Nuit – éclairage allumé,64.0,20.0,Rural
+54.20013,-1.58279,2024,14,Jour,83.0,60.0,Rural
+51.86513,-2.63707,2024,17,Jour,49.0,60.0,Rural
+51.92424,0.75625,2024,12,Jour,77.0,30.0,Rural
+50.73949,-2.03005,2024,9,Jour,92.0,30.0,Urbain
+51.70236,-0.19909,2021,8,Jour,53.0,30.0,Urbain
+53.64531,-2.31947,2022,13,Jour,73.0,30.0,Urbain
+53.79602,-1.75698,2022,11,Jour,78.0,20.0,Urbain
+51.55444,-0.53723,2022,15,Jour,83.0,60.0,Rural
+53.42715,-1.48565,2023,0,Nuit – éclairage allumé,32.0,30.0,Urbain
+52.8042,-2.11555,2023,11,Jour,88.0,30.0,Urbain
+50.37364,-4.14495,2024,18,Nuit – éclairage allumé,54.0,30.0,Urbain
+53.42036,-2.11051,2025,22,Nuit – éclairage allumé,23.0,30.0,Urbain
+53.51364,-1.09282,2025,23,Nuit – éclairage allumé,55.0,40.0,Urbain
+52.8102,-1.9201,2025,21,Nuit – sans éclairage,25.0,60.0,Rural
+50.70654,-3.20427,2025,15,Jour,75.0,60.0,Rural
+51.5341,-0.1357,2021,1,Nuit – éclairage allumé,26.0,20.0,Urbain
+51.60034,-0.30648,2022,0,Nuit – éclairage allumé,61.0,30.0,Urbain
+51.52722,-0.01132,2022,17,Nuit – éclairage allumé,30.0,40.0,Urbain
+54.01907,-0.39875,2022,5,Nuit – sans éclairage,68.0,60.0,Rural
+52.46664,-1.83767,2022,22,Nuit – éclairage allumé,45.0,30.0,Urbain
+52.47606,-1.41943,2022,19,Nuit – éclairage allumé,73.0,30.0,Urbain
+50.96311,-1.38688,2022,23,Nuit – sans éclairage,54.0,70.0,Rural
+54.9919,-1.61534,2023,1,Nuit – éclairage allumé,35.0,40.0,Urbain
+52.47018,-2.11123,2023,20,Jour,27.0,30.0,Urbain
+52.93437,-1.13593,2023,16,Jour,74.0,30.0,Urbain
+51.5932,-2.76659,2023,2,Nuit – sans éclairage,56.0,70.0,Urbain
+51.58648,-3.23122,2023,1,Nuit – sans éclairage,28.0,60.0,Urbain
+51.511,-0.31873,2024,13,Jour,79.0,20.0,Urbain
+51.00855,-0.97901,2024,22,Nuit – sans éclairage,43.0,40.0,Rural
+51.55982,-0.25069,2025,17,Jour,73.0,30.0,Urbain
+51.40781,-0.1544,2025,21,Nuit – éclairage allumé,57.0,20.0,Urbain
+53.11107,-2.39699,2025,2,Nuit – sans éclairage,45.0,60.0,Rural
+51.92411,0.89575,2025,18,Jour,18.0,70.0,Rural
+50.76882,0.11309,2025,11,Jour,71.0,20.0,Urbain
+51.55374,-3.38806,2025,17,Nuit – éclairage éteint,45.0,40.0,Rural
+52.23085,0.17623,2021,9,Jour,33.0,70.0,Rural
+55.89298,-4.26026,2021,18,Nuit – éclairage allumé,33.0,30.0,Urbain
+57.29835,-2.04949,2021,15,Jour,62.0,60.0,Rural
+52.485,-2.02941,2022,12,Jour,81.0,30.0,Urbain
+50.83627,-1.06349,2022,20,Nuit – sans éclairage,29.0,70.0,Urbain
+50.86306,0.55069,2022,9,Jour,72.0,30.0,Urbain
+50.8218,-0.13861,2022,0,Nuit – éclairage allumé,48.0,20.0,Urbain
+51.46211,-2.15031,2022,5,Nuit – éclairage allumé,35.0,60.0,Urbain
+53.73304,-2.70739,2023,16,Jour,8.0,30.0,Urbain
+52.93787,-1.22629,2023,18,Nuit – éclairage allumé,74.0,40.0,Urbain
+52.59595,-0.85079,2023,10,Jour,38.0,60.0,Rural
+55.98334,-3.58522,2023,10,Jour,89.0,40.0,Urbain
+53.87641,-3.03702,2024,19,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.56468,-1.6998,2024,23,Nuit – sans éclairage,64.0,70.0,Rural
+55.83739,-4.41275,2024,18,Nuit – éclairage allumé,70.0,30.0,Urbain
+51.51223,-0.11716,2025,11,Jour,20.0,20.0,Urbain
+51.42413,-0.04333,2025,17,Jour,89.0,20.0,Urbain
+54.87143,-1.39507,2025,12,Jour,86.0,30.0,Urbain
+52.48769,-1.80618,2025,21,Nuit – éclairage allumé,71.0,30.0,Urbain
+58.33051,-6.65017,2025,16,Jour,32.0,60.0,Rural
+51.48988,0.06879,2021,10,Jour,77.0,20.0,Urbain
+53.63903,-3.01795,2021,16,Nuit – éclairage allumé,85.0,30.0,Urbain
+52.69351,-2.52362,2021,8,Jour,59.0,40.0,Urbain
+52.42928,-1.79835,2022,18,Nuit – éclairage allumé,87.0,30.0,Urbain
+52.80956,-2.11536,2022,12,Jour,79.0,30.0,Urbain
+52.61425,-1.16793,2022,11,Jour,14.0,30.0,Urbain
+51.75948,-0.47668,2022,22,Nuit – éclairage allumé,42.0,50.0,Rural
+51.74266,-0.44808,2022,18,Nuit – éclairage allumé,52.0,30.0,Urbain
+53.27356,-3.5572,2022,21,Nuit – sans éclairage,71.0,60.0,Rural
+56.06262,-3.55869,2022,23,Nuit – sans éclairage,15.0,60.0,Rural
+51.48436,-0.39376,2023,19,Nuit – éclairage allumé,39.0,20.0,Urbain
+52.52243,-1.87058,2023,17,Jour,4.0,20.0,Urbain
+52.86187,-3.02924,2023,5,Nuit – sans éclairage,34.0,60.0,Rural
+55.87072,-4.39478,2023,7,Jour,81.0,30.0,Urbain
+51.51729,-0.02977,2024,0,Nuit – éclairage allumé,24.0,30.0,Urbain
+51.59777,-0.0919,2024,21,Nuit – éclairage allumé,35.0,30.0,Urbain
+54.66148,-1.67574,2024,10,Jour,81.0,30.0,Urbain
+52.64231,1.19232,2024,11,Jour,53.0,70.0,Rural
+54.01581,-2.79608,2025,17,Nuit – éclairage allumé,49.0,40.0,Rural
+53.38946,-2.27186,2025,16,Jour,61.0,30.0,Urbain
+51.78699,-4.11741,2025,17,Nuit – éclairage allumé,81.0,20.0,Urbain
+52.30451,-0.68968,2021,17,Nuit – éclairage allumé,83.0,30.0,Urbain
+50.47303,-3.55232,2021,15,Jour,11.0,30.0,Urbain
+53.47636,-2.08058,2022,12,Jour,81.0,30.0,Urbain
+51.31994,0.44306,2022,5,Nuit – éclairage éteint,20.0,50.0,Rural
+53.05296,-3.01268,2023,0,Nuit – sans éclairage,45.0,70.0,Urbain
+51.62702,0.04493,2024,7,Nuit – éclairage inconnu,65.0,30.0,Urbain
+50.99113,-0.25291,2024,1,Nuit – sans éclairage,44.0,60.0,Rural
+50.87786,-2.95584,2024,14,Jour,87.0,30.0,Urbain
+53.26229,-4.09321,2024,14,Jour,65.0,20.0,Rural
+54.77176,-1.59436,2025,1,Nuit – éclairage allumé,22.0,40.0,Urbain
+53.75126,-1.55894,2025,22,Nuit – éclairage allumé,19.0,30.0,Urbain
+51.73376,-0.02334,2025,18,Nuit – éclairage allumé,58.0,30.0,Urbain
+51.23118,-3.83449,2025,13,Jour,23.0,30.0,Rural
+54.94318,-3.93287,2025,18,Jour,90.0,30.0,Urbain
+53.44846,-2.9302,2021,18,Jour,76.0,30.0,Urbain
+52.26395,0.17928,2021,15,Jour,0.0,50.0,Rural
+53.80508,-1.68811,2022,14,Jour,26.0,40.0,Urbain
+51.75175,-2.2223,2022,11,Jour,86.0,40.0,Rural
+51.5687,-1.75377,2022,20,Nuit – éclairage allumé,38.0,40.0,Urbain
+51.5076,-0.00645,2023,2,Nuit – éclairage allumé,29.0,40.0,Urbain
+53.35421,-2.4705,2023,20,Nuit – sans éclairage,85.0,50.0,Rural
+52.57514,-2.13669,2024,19,Jour,42.0,30.0,Urbain
+53.38877,-0.77178,2024,10,Jour,94.0,30.0,Urbain
+51.93547,1.27193,2024,7,Nuit – sans éclairage,81.0,30.0,Urbain
+51.59384,-0.75991,2024,6,Nuit – sans éclairage,54.0,70.0,Rural
+55.94861,-3.18869,2024,19,Nuit – éclairage allumé,74.0,20.0,Urbain
+52.44645,-1.88801,2025,16,Nuit – éclairage allumé,79.0,20.0,Urbain
+53.47777,-2.32487,2021,0,Nuit – éclairage allumé,63.0,40.0,Urbain
+54.84752,-1.82483,2021,11,Jour,76.0,30.0,Urbain
+53.63326,-1.81768,2021,3,Nuit – éclairage allumé,26.0,30.0,Urbain
+52.53758,-2.80166,2021,16,Nuit – éclairage allumé,78.0,30.0,Rural
+51.42974,-0.38691,2022,13,Jour,65.0,20.0,Urbain
+52.74675,-1.47273,2022,5,Nuit – éclairage allumé,81.0,30.0,Urbain
+51.41054,-0.67197,2022,11,Jour,91.0,20.0,Urbain
+55.87524,-3.62416,2022,0,Nuit – éclairage allumé,65.0,20.0,Urbain
+53.55452,-3.06121,2023,16,Jour,76.0,20.0,Urbain
+54.01355,-1.55731,2023,17,Nuit – sans éclairage,90.0,40.0,Rural
+53.66443,-0.44917,2023,20,Nuit – sans éclairage,74.0,70.0,Rural
+50.62695,-2.45889,2023,17,Nuit – éclairage allumé,73.0,30.0,Urbain
+51.57566,-3.23078,2023,19,Nuit – éclairage allumé,58.0,30.0,Urbain
+54.98815,-1.59157,2024,1,Nuit – éclairage allumé,50.0,40.0,Urbain
+53.5745,-0.43539,2024,1,Nuit – éclairage inconnu,31.0,60.0,Rural
+50.72028,-1.30431,2024,5,Nuit – éclairage allumé,53.0,40.0,Rural
+51.56095,-0.07388,2025,14,Jour,72.0,20.0,Urbain
+51.45949,-0.21167,2025,17,Jour,75.0,20.0,Urbain
+53.76896,-0.28069,2025,22,Nuit – éclairage allumé,36.0,30.0,Urbain
+52.57742,-2.1245,2025,13,Jour,59.0,30.0,Urbain
+52.36443,-1.52151,2025,4,Nuit – éclairage éteint,64.0,70.0,Rural
+50.87899,-1.68558,2025,3,Nuit – sans éclairage,25.0,70.0,Rural
+50.94809,-2.78008,2025,21,Nuit – sans éclairage,47.0,70.0,Rural
+51.85819,-2.23283,2025,22,Nuit – éclairage allumé,35.0,30.0,Urbain
+52.4812,-2.08111,2021,0,Nuit – éclairage allumé,37.0,30.0,Urbain
+51.63906,-0.75454,2021,22,Nuit – éclairage allumé,56.0,30.0,Urbain
+51.28354,-0.70346,2021,14,Jour,70.0,40.0,Rural
+55.85086,-4.25975,2021,8,Jour,26.0,30.0,Urbain
+57.16341,-2.11576,2021,14,Jour,48.0,30.0,Urbain
+53.08527,-0.19123,2022,17,Nuit – sans éclairage,40.0,60.0,Rural
+50.72381,-1.97807,2022,9,Jour,89.0,30.0,Urbain
+55.86233,-4.28896,2022,22,Nuit – éclairage allumé,33.0,50.0,Urbain
+53.6735,-2.17156,2023,14,Jour,75.0,30.0,Urbain
+53.13957,-0.39838,2023,16,Nuit – sans éclairage,76.0,30.0,Rural
+53.19965,0.33679,2023,12,Jour,53.0,40.0,Rural
+51.76786,-1.30125,2023,23,Nuit – sans éclairage,34.0,70.0,Rural
+55.86295,-4.27021,2023,19,Nuit – éclairage allumé,33.0,30.0,Urbain
+53.85744,-2.17168,2024,11,Jour,85.0,20.0,Urbain
+53.56926,-1.01224,2024,15,Jour,74.0,40.0,Urbain
+51.41964,0.79349,2024,7,Nuit – éclairage inconnu,86.0,30.0,Urbain
+56.81148,-2.51254,2024,5,Jour,44.0,70.0,Rural
+53.47915,-2.24162,2025,9,Jour,3.0,20.0,Urbain
+52.42579,0.63481,2025,10,Jour,73.0,60.0,Rural
+53.75501,-2.96475,2021,21,Nuit – sans éclairage,54.0,60.0,Rural
+55.87061,-3.69299,2021,0,Nuit – sans éclairage,21.0,70.0,Rural
+51.69806,-0.38407,2022,17,Nuit – éclairage allumé,71.0,50.0,Urbain
+51.26187,-1.11409,2022,0,Nuit – éclairage allumé,37.0,30.0,Urbain
+51.12017,-0.20511,2022,14,Jour,12.0,50.0,Urbain
+51.3984,-0.10025,2023,23,Nuit – éclairage allumé,65.0,30.0,Urbain
+53.46841,-2.23559,2023,22,Nuit – éclairage allumé,20.0,30.0,Urbain
+53.58348,-2.52043,2023,9,Jour,86.0,40.0,Urbain
+53.51127,-1.44383,2023,19,Nuit – éclairage allumé,38.0,70.0,Urbain
+51.88467,-0.40775,2023,14,Jour,51.0,30.0,Urbain
+50.91637,-0.15497,2023,18,Nuit – sans éclairage,82.0,50.0,Rural
+53.43708,-2.22755,2024,11,Jour,22.0,20.0,Urbain
+53.5387,-2.40978,2024,22,Nuit – éclairage éteint,21.0,70.0,Urbain
+54.97416,-1.64472,2024,19,Nuit – éclairage allumé,77.0,30.0,Urbain
+55.89106,-4.38658,2024,17,Nuit – éclairage allumé,56.0,30.0,Urbain
+53.55092,-1.08534,2021,14,Jour,22.0,30.0,Urbain
+52.48648,-1.92689,2021,18,Jour,41.0,30.0,Urbain
+52.9193,-1.48299,2021,21,Nuit – éclairage allumé,19.0,40.0,Urbain
+52.24905,-0.12872,2021,6,Nuit – sans éclairage,24.0,60.0,Rural
+51.39813,-0.25548,2022,15,Jour,74.0,30.0,Urbain
+52.45042,1.52528,2022,20,Nuit – sans éclairage,66.0,50.0,Rural
+51.42617,-0.23191,2023,9,Jour,8.0,20.0,Urbain
+50.88304,-1.44579,2023,18,Nuit – sans éclairage,68.0,40.0,Rural
+51.97229,-0.52628,2024,2,Nuit – sans éclairage,30.0,70.0,Rural
+51.55564,-1.76603,2024,17,Jour,59.0,20.0,Urbain
+50.73651,-2.0006,2024,20,Jour,24.0,70.0,Rural
+57.05587,-2.4346,2024,19,Nuit – sans éclairage,52.0,60.0,Rural
+51.39917,0.01722,2025,16,Jour,91.0,30.0,Urbain
+53.60982,-2.47045,2025,6,Nuit – sans éclairage,57.0,50.0,Rural
+52.42627,-1.31622,2025,18,Nuit – sans éclairage,47.0,70.0,Rural
+51.88673,-0.51804,2025,14,Jour,75.0,30.0,Urbain
+53.39725,-2.94585,2021,19,Jour,34.0,30.0,Urbain
+53.47017,-2.87067,2021,16,Nuit – éclairage allumé,79.0,30.0,Urbain
+51.0152,0.24606,2021,22,Nuit – sans éclairage,62.0,50.0,Rural
+52.25549,-0.783,2022,22,Nuit – sans éclairage,26.0,70.0,Rural
+50.84922,0.48035,2022,19,Jour,79.0,30.0,Urbain
+51.42668,-0.33545,2024,14,Jour,76.0,20.0,Urbain
+53.32256,-3.10226,2024,13,Jour,28.0,30.0,Urbain
+52.5569,-2.0231,2024,6,Nuit – éclairage éteint,79.0,30.0,Urbain
+54.19371,-2.72252,2025,14,Jour,22.0,60.0,Rural
+55.79537,-2.02997,2025,19,Nuit – sans éclairage,49.0,60.0,Rural
+52.20512,-0.29508,2025,7,Jour,45.0,70.0,Rural
+51.44952,-2.47043,2025,8,Jour,83.0,30.0,Urbain
+52.59954,1.34163,2021,18,Nuit – sans éclairage,63.0,60.0,Rural
+51.52913,-0.99918,2021,2,Nuit – sans éclairage,40.0,60.0,Rural
+55.79418,-3.98435,2021,20,Nuit – éclairage allumé,58.0,30.0,Urbain
+53.41614,-2.98207,2022,2,Nuit – éclairage allumé,19.0,30.0,Urbain
+54.52205,-1.55684,2022,16,Nuit – éclairage allumé,60.0,30.0,Urbain
+52.6028,0.37651,2022,11,Jour,85.0,30.0,Urbain
+52.90394,-4.40067,2022,2,Nuit – sans éclairage,27.0,40.0,Rural
+52.45469,-1.78196,2023,14,Jour,15.0,30.0,Urbain
+52.75012,-1.82139,2023,19,Nuit – éclairage inconnu,85.0,30.0,Rural
+50.85421,-0.72379,2023,1,Nuit – sans éclairage,26.0,70.0,Rural
+57.91763,-4.39374,2023,11,Jour,85.0,60.0,Rural
+53.7388,-1.54245,2024,21,Nuit – éclairage inconnu,35.0,30.0,Urbain
+51.566,0.56411,2024,23,Nuit – éclairage allumé,85.0,30.0,Urbain
+51.59741,-0.24137,2025,14,Jour,67.0,30.0,Urbain
+51.61945,-0.25444,2025,7,Nuit – éclairage allumé,39.0,30.0,Urbain
+53.79712,-2.28237,2025,17,Jour,66.0,30.0,Urbain
+53.51331,-2.68755,2025,10,Jour,73.0,70.0,Rural
+50.8247,-1.07136,2025,7,Jour,46.0,30.0,Urbain
+50.92742,-1.0172,2025,21,Jour,14.0,40.0,Rural
+53.53924,-1.18076,2021,3,Nuit – éclairage allumé,33.0,40.0,Urbain
+53.73892,-0.34829,2021,22,Nuit – sans éclairage,51.0,40.0,Urbain
+53.06737,-2.14993,2021,19,Jour,6.0,30.0,Urbain
+55.77278,-4.02902,2021,13,Jour,65.0,30.0,Urbain
+51.39865,0.91167,2022,16,Nuit – éclairage éteint,71.0,40.0,Rural
+51.56494,-3.42092,2022,3,Nuit – sans éclairage,35.0,60.0,Rural
+55.85849,-4.09955,2022,19,Nuit – éclairage allumé,49.0,70.0,Urbain
+53.47922,-2.67426,2023,16,Nuit – éclairage allumé,63.0,40.0,Rural
+52.73646,-1.77231,2023,3,Nuit – sans éclairage,18.0,60.0,Rural
+51.53412,-0.17967,2024,13,Jour,86.0,20.0,Urbain
+54.96464,-1.77595,2024,6,Nuit – éclairage éteint,42.0,60.0,Rural
+53.34144,-1.37426,2024,7,Jour,29.0,30.0,Urbain
+52.30652,0.48094,2024,22,Nuit – sans éclairage,31.0,70.0,Rural
+51.23879,0.71705,2024,13,Jour,80.0,30.0,Rural
+52.50552,-1.9488,2025,17,Jour,80.0,30.0,Urbain
+53.61842,-1.71727,2021,0,Nuit – éclairage allumé,18.0,40.0,Urbain
+51.43347,-0.92953,2021,14,Jour,84.0,30.0,Urbain
+50.3925,-4.0906,2021,6,Nuit – éclairage éteint,21.0,70.0,Rural
+53.12052,-1.1229,2022,15,Jour,71.0,30.0,Rural
+52.71086,0.41075,2022,19,Nuit – éclairage allumé,19.0,30.0,Rural
+55.4851,-4.61766,2022,9,Jour,83.0,30.0,Urbain
+51.43165,-0.307,2023,11,Jour,86.0,20.0,Urbain
+53.67918,-1.63817,2023,10,Jour,1.0,30.0,Urbain
+50.79085,-0.66004,2023,17,Nuit – éclairage allumé,59.0,40.0,Rural
+51.49094,-0.10332,2024,15,Jour,57.0,20.0,Urbain
+54.58986,-3.55066,2025,3,Nuit – sans éclairage,20.0,70.0,Rural
+53.23205,-0.55302,2025,19,Jour,55.0,30.0,Urbain
+51.37253,-2.88679,2025,23,Nuit – sans éclairage,18.0,70.0,Rural
+52.238,0.7855,2021,17,Jour,25.0,70.0,Rural
+51.90502,1.18998,2021,15,Jour,73.0,30.0,Rural
+50.1909,-5.41094,2021,15,Jour,19.0,30.0,Rural
+51.46183,0.02618,2022,21,Nuit – éclairage allumé,44.0,30.0,Urbain
+53.67719,-1.63628,2022,19,Nuit – éclairage allumé,15.0,30.0,Urbain
+52.54077,-0.30418,2022,23,Nuit – éclairage inconnu,29.0,70.0,Rural
+50.8386,-0.21464,2022,20,Nuit – éclairage allumé,44.0,30.0,Urbain
+51.53178,-0.10986,2023,5,Nuit – éclairage allumé,87.0,20.0,Urbain
+52.21261,-2.17988,2023,21,Nuit – éclairage allumé,52.0,40.0,Urbain
+52.47068,-0.93289,2023,14,Jour,32.0,30.0,Urbain
+51.819,-0.81254,2023,20,Jour,57.0,30.0,Urbain
+50.82454,-0.17106,2023,22,Nuit – éclairage allumé,82.0,30.0,Urbain
+51.57566,-3.23078,2023,19,Nuit – éclairage allumé,67.0,30.0,Urbain
+52.61616,-0.44745,2024,0,Nuit – sans éclairage,27.0,70.0,Rural
+55.81409,-4.0213,2024,21,Nuit – éclairage allumé,41.0,30.0,Urbain
+51.57703,0.04685,2025,23,Nuit – éclairage allumé,20.0,30.0,Urbain
+53.73238,-1.35442,2025,14,Jour,74.0,30.0,Rural
+52.09448,-0.71964,2025,18,Nuit – sans éclairage,78.0,40.0,Rural
+51.28239,-0.57567,2025,17,Nuit – sans éclairage,66.0,50.0,Rural
+51.58031,0.10433,2021,20,Nuit – éclairage allumé,54.0,40.0,Urbain
+53.7616,-2.73672,2021,18,Jour,82.0,30.0,Urbain
+51.48348,-0.18526,2022,12,Jour,67.0,20.0,Urbain
+52.80357,-1.66758,2022,19,Nuit – sans éclairage,38.0,70.0,Rural
+52.16466,0.09582,2022,20,Nuit – sans éclairage,22.0,70.0,Rural
+50.73778,-1.74517,2022,11,Jour,79.0,30.0,Urbain
+56.11434,-3.79404,2022,16,Jour,90.0,30.0,Urbain
+52.59805,-2.16491,2023,3,Nuit – éclairage inconnu,49.0,30.0,Urbain
+52.40679,-1.51563,2023,5,Jour,38.0,20.0,Urbain
+51.33076,-0.27029,2023,0,Nuit – éclairage allumé,44.0,30.0,Urbain
+51.90728,-2.10921,2023,12,Jour,62.0,30.0,Urbain
+55.83614,-4.25246,2023,17,Jour,5.0,30.0,Urbain
+55.82545,-4.08702,2023,10,Jour,79.0,40.0,Urbain
+51.4631,-1.50584,2024,21,Nuit – sans éclairage,86.0,70.0,Rural
+53.47077,-2.25102,2025,0,Nuit – éclairage allumé,25.0,30.0,Urbain
+51.42138,-0.2529,2021,5,Jour,82.0,50.0,Urbain
+53.2426,-1.4398,2021,16,Jour,32.0,30.0,Urbain
+51.53926,0.69719,2021,16,Jour,84.0,30.0,Urbain
+57.58713,-3.87935,2021,16,Nuit – éclairage allumé,91.0,30.0,Urbain
+53.3714,-1.48874,2022,1,Nuit – éclairage allumé,60.0,30.0,Urbain
+52.47579,-1.96632,2023,8,Jour,82.0,30.0,Urbain
+51.05449,0.44634,2023,17,Nuit – éclairage allumé,75.0,50.0,Rural
+55.84088,-4.42442,2023,22,Nuit – éclairage allumé,37.0,30.0,Urbain
+51.53269,-0.08725,2025,5,Nuit – éclairage allumé,68.0,20.0,Urbain
+51.43029,-0.13655,2025,12,Jour,11.0,20.0,Urbain
+56.13426,-3.14263,2025,21,Nuit – éclairage allumé,74.0,40.0,Urbain
+53.7795,-1.5879,2022,22,Nuit – éclairage allumé,75.0,40.0,Urbain
+51.28056,1.29063,2022,6,Nuit – sans éclairage,80.0,60.0,Rural
+51.49338,-0.19841,2023,15,Jour,81.0,30.0,Urbain
+51.64611,-0.18661,2023,6,Nuit – éclairage inconnu,49.0,30.0,Urbain
+54.8117,-1.70688,2023,19,Nuit – sans éclairage,37.0,60.0,Rural
+53.37679,-1.50885,2023,13,Jour,70.0,40.0,Urbain
+52.15748,-2.26582,2023,18,Nuit – éclairage éteint,70.0,50.0,Rural
+51.62564,-3.34904,2023,18,Nuit – éclairage allumé,32.0,50.0,Rural
+53.53551,-1.08123,2024,1,Nuit – éclairage allumé,43.0,40.0,Rural
+54.56427,-1.12319,2024,15,Jour,28.0,70.0,Rural
+51.32102,-2.79832,2024,12,Jour,62.0,30.0,Rural
+53.36811,-2.87834,2025,9,Jour,86.0,30.0,Urbain
+53.48277,-1.59488,2025,0,Nuit – éclairage allumé,63.0,30.0,Urbain
+52.32071,-2.24578,2021,17,Nuit – sans éclairage,71.0,40.0,Rural
+50.54832,-3.4925,2021,12,Jour,82.0,30.0,Urbain
+55.96819,-3.16705,2021,20,Nuit – éclairage allumé,78.0,20.0,Urbain
+52.96517,-2.15359,2022,17,Jour,5.0,30.0,Urbain
+50.7947,-1.06686,2022,10,Jour,70.0,30.0,Urbain
+51.9229,-2.12462,2022,21,Nuit – sans éclairage,23.0,50.0,Rural
+57.50423,-1.77571,2022,13,Jour,77.0,30.0,Urbain
+53.78159,-1.75862,2023,20,Nuit – éclairage allumé,42.0,30.0,Urbain
+52.75708,-1.49142,2023,8,Jour,27.0,60.0,Rural
+52.18181,-1.24089,2023,2,Nuit – sans éclairage,36.0,50.0,Rural
+52.04039,-0.7511,2023,19,Nuit – éclairage inconnu,43.0,40.0,Urbain
+50.84804,-2.77134,2023,20,Nuit – éclairage allumé,48.0,30.0,Rural
+53.47534,-2.26144,2024,2,Nuit – éclairage allumé,28.0,40.0,Urbain
+53.47966,-1.14767,2024,6,Nuit – éclairage éteint,38.0,70.0,Rural
+51.47245,0.28345,2024,6,Nuit – sans éclairage,62.0,30.0,Urbain
+51.56922,-3.01606,2024,16,Jour,84.0,20.0,Urbain
+57.13554,-2.10768,2024,11,Jour,83.0,30.0,Urbain
+51.54314,0.00403,2025,16,Jour,76.0,20.0,Urbain
+53.77975,-1.78836,2025,10,Jour,42.0,30.0,Urbain
+53.74346,-1.89728,2025,1,Nuit – éclairage allumé,0.0,30.0,Rural
+51.78111,-1.0039,2025,5,Nuit – sans éclairage,62.0,60.0,Rural
+51.13453,-3.04442,2025,23,Nuit – sans éclairage,31.0,40.0,Rural
+57.64311,-3.27167,2025,3,Nuit – sans éclairage,40.0,60.0,Rural
+51.88474,0.91942,2021,2,Nuit – éclairage allumé,17.0,30.0,Urbain
+51.33728,0.27401,2022,8,Jour,35.0,70.0,Rural
+51.63138,-3.22939,2022,20,Nuit – sans éclairage,37.0,70.0,Rural
+55.89074,-3.1712,2022,5,Nuit – sans éclairage,25.0,70.0,Rural
+52.54548,-1.9359,2023,21,Jour,54.0,30.0,Urbain
+52.49088,-1.87776,2023,9,Jour,46.0,40.0,Urbain
+52.94858,-1.22779,2023,15,Jour,70.0,20.0,Urbain
+50.69976,-1.29576,2023,15,Jour,81.0,30.0,Urbain
+51.14475,-2.97461,2023,22,Nuit – éclairage allumé,34.0,70.0,Rural
+56.48212,-3.00175,2023,22,Nuit – éclairage allumé,28.0,50.0,Urbain
+51.44958,-0.1371,2024,0,Nuit – éclairage allumé,47.0,20.0,Urbain
+53.82866,-2.23176,2024,20,Nuit – éclairage allumé,57.0,30.0,Rural
+54.9547,-1.5636,2024,23,Nuit – éclairage éteint,47.0,40.0,Urbain
+52.72877,0.33258,2024,7,Jour,26.0,60.0,Rural
+52.86035,-1.34139,2025,8,Jour,73.0,70.0,Rural
+51.44505,-0.0022,2021,12,Jour,65.0,30.0,Urbain
+51.33862,-0.07352,2021,16,Nuit – éclairage allumé,93.0,30.0,Urbain
+51.54894,-0.36681,2021,20,Nuit – éclairage allumé,16.0,20.0,Urbain
+53.98844,-1.50578,2021,16,Nuit – éclairage allumé,81.0,30.0,Urbain
+53.80141,-1.73305,2021,14,Jour,39.0,30.0,Urbain
+52.52581,-1.17556,2021,18,Nuit – sans éclairage,35.0,70.0,Rural
+51.62542,-2.67727,2021,17,Jour,19.0,50.0,Urbain
+50.72311,-1.94958,2022,17,Nuit – éclairage allumé,32.0,30.0,Urbain
+51.31079,0.44874,2023,20,Nuit – éclairage allumé,90.0,30.0,Urbain
+51.61129,-0.04526,2024,14,Jour,84.0,40.0,Urbain
+55.9398,-3.22031,2024,17,Nuit – éclairage allumé,20.0,20.0,Urbain
+54.87873,-4.37371,2025,22,Nuit – sans éclairage,18.0,60.0,Rural
+53.89596,-1.95742,2021,11,Jour,42.0,30.0,Urbain
+52.20653,-3.03412,2021,11,Jour,70.0,60.0,Rural
+53.81271,-3.05542,2022,0,Nuit – éclairage allumé,55.0,30.0,Urbain
+54.6733,-1.69582,2022,2,Nuit – éclairage allumé,19.0,60.0,Rural
+55.83523,-3.97404,2022,1,Nuit – sans éclairage,29.0,70.0,Urbain
+55.88927,-3.50661,2022,22,Nuit – éclairage allumé,62.0,30.0,Urbain
+51.6343,-0.06979,2023,13,Jour,54.0,40.0,Urbain
+52.72469,-2.11714,2023,12,Jour,84.0,30.0,Rural
+51.33476,-0.80275,2023,7,Jour,58.0,40.0,Rural
+51.11795,-2.74321,2023,17,Jour,83.0,30.0,Urbain
+55.80429,-4.23798,2023,19,Nuit – éclairage allumé,58.0,30.0,Urbain
+55.80372,-4.29522,2023,16,Jour,73.0,30.0,Urbain
+53.84345,-3.03284,2024,11,Jour,81.0,30.0,Urbain
+53.59748,-2.54085,2024,14,Jour,72.0,20.0,Urbain
+53.82882,-1.94987,2025,17,Jour,81.0,30.0,Urbain
+51.76827,-0.4486,2025,16,Jour,47.0,40.0,Urbain
+51.63774,-3.65025,2025,0,Nuit – éclairage allumé,58.0,20.0,Urbain
+53.39923,-2.35974,2021,21,Nuit – éclairage allumé,18.0,30.0,Urbain
+51.24192,-0.73632,2021,0,Nuit – éclairage allumé,15.0,70.0,Rural
+51.44955,0.49558,2021,2,Nuit – sans éclairage,27.0,40.0,Rural
+53.82638,-3.02149,2022,17,Nuit – éclairage allumé,67.0,30.0,Urbain
+53.35682,-3.00292,2022,9,Jour,67.0,30.0,Urbain
+54.58183,-1.39661,2022,8,Jour,83.0,60.0,Rural
+53.2264,-1.21027,2022,4,Nuit – éclairage allumé,68.0,30.0,Rural
+50.79576,-1.10298,2022,22,Nuit – éclairage allumé,18.0,30.0,Urbain
+50.7511,-3.45631,2022,4,Nuit – sans éclairage,33.0,70.0,Rural
+53.7473,-2.47094,2023,9,Jour,88.0,30.0,Urbain
+51.48193,0.36879,2023,21,Nuit – éclairage allumé,57.0,30.0,Urbain
+51.63544,-0.05217,2024,10,Jour,80.0,30.0,Urbain
+54.97341,-1.40519,2024,11,Jour,88.0,30.0,Urbain
+51.71282,-1.33536,2024,22,Nuit – sans éclairage,37.0,60.0,Rural
+51.49929,-0.11705,2025,18,Jour,84.0,20.0,Urbain
+53.32629,-1.36337,2025,16,Jour,11.0,30.0,Urbain
+52.40316,-0.7404,2025,16,Nuit – éclairage allumé,61.0,30.0,Urbain
+52.58938,-0.44559,2025,21,Nuit – sans éclairage,37.0,60.0,Rural
+53.80861,-1.76386,2021,21,Nuit – éclairage éteint,48.0,20.0,Urbain
+52.41475,-1.1841,2021,6,Jour,61.0,70.0,Rural
+51.09074,-0.87552,2021,5,Nuit – sans éclairage,47.0,60.0,Rural
+53.29316,-4.53824,2021,23,Nuit – sans éclairage,40.0,60.0,Rural
+51.5709,-4.01187,2021,16,Jour,85.0,30.0,Urbain
+55.39795,-4.18365,2021,15,Jour,36.0,30.0,Rural
+52.49309,-1.82108,2022,16,Jour,80.0,30.0,Urbain
+52.6336,-1.69076,2022,20,Nuit – éclairage allumé,69.0,30.0,Urbain
+53.84718,-2.74449,2023,13,Jour,6.0,40.0,Rural
+53.38535,-2.12884,2023,11,Jour,77.0,30.0,Urbain
+51.92254,-2.57643,2023,15,Jour,71.0,30.0,Urbain
+52.42421,-0.72974,2023,14,Jour,62.0,40.0,Rural
+60.22357,-1.56923,2023,13,Jour,72.0,20.0,Rural
+51.59396,0.18096,2024,16,Jour,81.0,30.0,Urbain
+55.05014,-1.74195,2024,11,Jour,73.0,30.0,Urbain
+54.63584,-1.27465,2024,21,Nuit – sans éclairage,38.0,70.0,Rural
+54.51428,-1.22027,2024,7,Nuit – sans éclairage,32.0,40.0,Rural
+53.00514,-1.43406,2024,7,Jour,64.0,30.0,Rural
+53.50671,-2.93356,2025,6,Nuit – sans éclairage,50.0,20.0,Urbain
+54.70487,-1.27428,2025,16,Jour,24.0,60.0,Rural
+51.41971,-2.75028,2025,10,Jour,77.0,20.0,Rural
+53.4831,-2.183,2021,6,Jour,46.0,30.0,Urbain
+53.59399,-2.22497,2021,7,Jour,65.0,30.0,Urbain
+53.59708,-0.65574,2021,17,Nuit – éclairage allumé,50.0,30.0,Urbain
+52.52071,-1.46827,2021,23,Nuit – éclairage allumé,30.0,30.0,Urbain
+51.19994,-1.45695,2021,8,Jour,58.0,70.0,Rural
+51.38936,0.55955,2021,21,Nuit – éclairage inconnu,16.0,30.0,Urbain
+50.91773,-1.37533,2022,22,Nuit – éclairage allumé,45.0,30.0,Urbain
+52.95793,-1.14574,2023,3,Nuit – éclairage allumé,31.0,30.0,Urbain
+51.72121,-0.35969,2023,16,Jour,77.0,70.0,Urbain
+50.93559,-1.34322,2023,15,Jour,42.0,70.0,Rural
+52.34447,-1.49573,2024,20,Nuit – sans éclairage,42.0,50.0,Rural
+53.34054,-1.39112,2025,18,Nuit – éclairage allumé,61.0,30.0,Rural
+52.33478,-1.56976,2025,20,Nuit – éclairage allumé,30.0,30.0,Urbain
+51.0955,-0.21578,2025,17,Jour,19.0,30.0,Urbain
+51.4472,-2.00297,2021,12,Jour,3.0,30.0,Urbain
+53.40566,-2.97047,2022,14,Jour,60.0,30.0,Urbain
+53.5411,-2.10314,2022,19,Nuit – éclairage allumé,38.0,30.0,Urbain
+57.62187,-3.31278,2022,9,Jour,42.0,60.0,Rural
+51.37659,0.51071,2023,7,Jour,91.0,30.0,Urbain
+53.04954,-3.05148,2023,21,Nuit – sans éclairage,43.0,50.0,Rural
+52.96809,-2.06642,2024,16,Nuit – éclairage allumé,50.0,30.0,Urbain
+52.59682,1.73557,2024,21,Nuit – éclairage allumé,40.0,30.0,Urbain
+50.73811,-1.78876,2024,17,Nuit – éclairage allumé,85.0,30.0,Urbain
+55.83673,-4.39556,2024,8,Jour,50.0,30.0,Urbain
+55.82816,-4.20352,2024,16,Jour,16.0,30.0,Urbain
+55.95954,-3.18332,2025,1,Nuit – éclairage allumé,81.0,20.0,Urbain
+51.57638,-0.3011,2021,17,Nuit – éclairage allumé,61.0,30.0,Urbain
+53.64168,-2.11,2021,11,Jour,28.0,30.0,Urbain
+52.47768,-1.88024,2021,11,Jour,61.0,20.0,Urbain
+52.53336,-1.22953,2021,15,Jour,67.0,30.0,Rural
+56.40958,-5.46948,2021,18,Nuit – éclairage allumé,69.0,30.0,Urbain
+51.64958,0.11501,2022,17,Nuit – éclairage allumé,55.0,30.0,Rural
+51.25083,-0.56338,2022,1,Nuit – sans éclairage,24.0,70.0,Rural
+51.67734,-3.94648,2022,20,Nuit – sans éclairage,41.0,70.0,Rural
+53.4806,-2.23792,2023,13,Nuit – éclairage éteint,77.0,30.0,Urbain
+52.5399,-2.089,2023,9,Jour,79.0,30.0,Urbain
+51.89938,-0.50331,2023,16,Nuit – éclairage allumé,90.0,30.0,Urbain
+53.16869,-2.901,2024,17,Nuit – éclairage allumé,12.0,40.0,Rural
+52.24466,-1.4931,2025,15,Jour,58.0,60.0,Rural
+51.24987,-0.58841,2025,9,Jour,75.0,30.0,Urbain
+53.48091,-2.23525,2022,21,Jour,55.0,30.0,Urbain
+53.79832,-1.75695,2023,16,Nuit – éclairage allumé,21.0,30.0,Urbain
+51.40575,-1.3142,2023,11,Jour,81.0,40.0,Urbain
+51.41956,0.43395,2024,10,Jour,86.0,50.0,Rural
+55.93989,-3.06012,2024,20,Nuit – éclairage allumé,70.0,20.0,Urbain
+55.9341,-4.00145,2024,8,Jour,49.0,40.0,Urbain
+51.50706,-0.37837,2025,11,Jour,64.0,20.0,Urbain
+52.93266,-1.41576,2025,15,Jour,69.0,60.0,Rural
+52.53833,1.07261,2025,13,Jour,37.0,70.0,Rural
+51.6636,0.1143,2025,18,Jour,59.0,60.0,Rural
+51.59789,-0.05287,2021,0,Nuit – éclairage allumé,33.0,40.0,Rural
+53.39336,-1.41736,2021,14,Jour,30.0,30.0,Urbain
+51.49659,-0.1416,2022,9,Jour,66.0,20.0,Urbain
+53.40636,-2.53116,2022,21,Nuit – éclairage allumé,20.0,30.0,Urbain
+53.78209,-0.25857,2022,16,Nuit – éclairage éteint,66.0,30.0,Urbain
+51.78743,-0.22912,2022,15,Jour,66.0,30.0,Rural
+51.0083,-0.93084,2022,13,Jour,76.0,30.0,Urbain
+51.82234,-2.40164,2022,0,Nuit – sans éclairage,41.0,50.0,Rural
+51.63811,-0.27361,2023,18,Nuit – sans éclairage,18.0,70.0,Rural
+53.59718,-2.5715,2023,21,Nuit – sans éclairage,45.0,70.0,Rural
+50.79782,-1.16687,2023,12,Jour,74.0,40.0,Rural
+51.41134,-2.62263,2023,19,Nuit – éclairage allumé,70.0,30.0,Urbain
+51.52061,0.01892,2024,19,Nuit – éclairage allumé,41.0,30.0,Urbain
+51.6212,-0.106,2024,17,Jour,58.0,30.0,Urbain
+53.50334,-2.2537,2024,2,Nuit – éclairage allumé,51.0,30.0,Urbain
+52.90971,-1.86334,2024,2,Nuit – éclairage allumé,24.0,70.0,Rural
+53.32819,-0.95885,2024,9,Jour,81.0,30.0,Urbain
+55.84384,-3.99666,2024,17,Nuit – éclairage allumé,57.0,30.0,Urbain
+51.53731,-0.38942,2025,19,Jour,35.0,30.0,Urbain
+54.97174,-1.62992,2025,8,Jour,64.0,30.0,Urbain
+52.35261,-0.50296,2025,0,Nuit – sans éclairage,24.0,60.0,Rural
+51.45364,0.02572,2021,15,Jour,14.0,30.0,Urbain
+52.46581,-2.11495,2021,16,Jour,50.0,30.0,Urbain
+52.23046,-1.01608,2021,5,Nuit – sans éclairage,42.0,70.0,Rural
+50.94794,-2.81324,2021,10,Jour,98.0,30.0,Rural
+51.5457,-0.27323,2022,2,Nuit – éclairage allumé,18.0,30.0,Urbain
+51.49064,0.08231,2023,19,Nuit – éclairage allumé,8.0,30.0,Urbain
+51.49057,-0.30684,2023,3,Nuit – éclairage éteint,22.0,40.0,Urbain
+53.55082,-2.2006,2023,13,Jour,76.0,20.0,Urbain
+53.85295,-2.39685,2024,14,Jour,75.0,40.0,Rural
+53.59494,-1.29034,2024,9,Jour,79.0,20.0,Urbain
+52.5493,-1.84148,2024,22,Nuit – éclairage allumé,47.0,30.0,Urbain
+52.39401,-1.89604,2024,23,Nuit – sans éclairage,51.0,50.0,Rural
+51.88242,-0.42652,2024,0,Nuit – sans éclairage,47.0,40.0,Urbain
+51.19943,-1.56018,2024,15,Jour,80.0,30.0,Rural
+55.98022,-3.20576,2024,17,Jour,59.0,20.0,Urbain
+52.55301,-1.93176,2025,0,Nuit – éclairage allumé,46.0,70.0,Urbain
+51.52576,-0.19739,2022,9,Jour,38.0,30.0,Urbain
+53.42322,-2.86846,2022,15,Jour,12.0,30.0,Urbain
+51.44889,-0.13149,2023,17,Nuit – éclairage allumé,71.0,20.0,Urbain
+54.99519,-1.68374,2023,16,Jour,19.0,30.0,Urbain
+51.34931,0.508,2023,17,Jour,62.0,40.0,Urbain
+53.05701,-3.04001,2023,22,Nuit – sans éclairage,63.0,60.0,Rural
+52.41007,-1.83509,2024,15,Jour,89.0,20.0,Urbain
+55.9075,-3.2271,2024,20,Nuit – éclairage allumé,74.0,30.0,Urbain
+53.79808,-1.54007,2025,13,Jour,79.0,30.0,Urbain
+51.20338,0.75715,2025,22,Nuit – sans éclairage,71.0,70.0,Rural
+53.74283,-0.33297,2021,23,Nuit – éclairage allumé,31.0,30.0,Urbain
+50.8654,0.57322,2021,16,Jour,78.0,30.0,Urbain
+54.90193,-4.96488,2021,20,Nuit – sans éclairage,20.0,60.0,Rural
+53.4631,-2.258,2022,18,Nuit – éclairage éteint,48.0,30.0,Urbain
+51.59388,-0.10615,2023,11,Jour,83.0,20.0,Urbain
+53.55337,-2.29748,2023,13,Jour,76.0,30.0,Urbain
+53.18557,-2.84558,2023,12,Jour,42.0,70.0,Urbain
+51.55038,-2.64164,2023,5,Nuit – sans éclairage,69.0,70.0,Rural
+53.13354,-4.25004,2023,23,Nuit – sans éclairage,19.0,30.0,Rural
+55.9524,-3.17406,2023,10,Jour,66.0,20.0,Urbain
+51.54339,0.20847,2024,14,Jour,61.0,30.0,Urbain
+53.79341,-1.60698,2024,18,Jour,42.0,20.0,Urbain
+53.02414,-2.1312,2024,18,Nuit – éclairage allumé,78.0,30.0,Urbain
+50.86793,0.59879,2024,13,Jour,65.0,30.0,Urbain
+53.74878,-0.32167,2025,19,Nuit – éclairage allumé,63.0,30.0,Urbain
+52.53637,-2.42314,2021,11,Jour,92.0,30.0,Urbain
+53.25476,-1.44338,2021,23,Nuit – éclairage allumé,27.0,30.0,Urbain
+54.88827,-2.93947,2022,3,Nuit – éclairage allumé,21.0,30.0,Urbain
+53.71401,-1.91424,2022,17,Jour,20.0,30.0,Urbain
+52.65964,1.31112,2022,16,Jour,56.0,30.0,Urbain
+50.88425,-1.00608,2022,20,Nuit – sans éclairage,25.0,70.0,Rural
+55.75871,-4.17552,2022,18,Nuit – éclairage allumé,35.0,50.0,Urbain
+54.77345,-1.57121,2023,23,Nuit – éclairage allumé,65.0,30.0,Urbain
+53.81228,-1.53793,2023,8,Nuit – éclairage éteint,27.0,30.0,Urbain
+52.41053,0.73947,2023,11,Jour,15.0,30.0,Urbain
+51.55285,0.6874,2023,16,Jour,75.0,30.0,Urbain
+51.49622,-0.14402,2024,8,Jour,56.0,20.0,Urbain
+51.3527,-0.66284,2024,2,Nuit – sans éclairage,59.0,70.0,Rural
+51.25137,-0.19821,2024,13,Jour,64.0,40.0,Urbain
+55.85998,-4.25972,2024,14,Jour,40.0,30.0,Urbain
+51.38733,-0.19358,2025,18,Nuit – éclairage allumé,49.0,20.0,Urbain
+51.56084,-0.33303,2025,11,Jour,68.0,30.0,Urbain
+55.67528,-1.92302,2025,5,Nuit – sans éclairage,31.0,60.0,Rural
+53.555,-1.47485,2025,19,Nuit – éclairage allumé,40.0,40.0,Urbain
+50.39273,-3.5214,2025,12,Jour,79.0,30.0,Urbain
+52.91695,-3.58338,2025,23,Nuit – sans éclairage,43.0,60.0,Rural
+52.5409,-2.05116,2021,13,Jour,43.0,30.0,Urbain
+52.21578,0.93143,2021,22,Nuit – sans éclairage,28.0,70.0,Rural
+51.19994,-1.45695,2021,8,Jour,28.0,70.0,Rural
+51.35944,-0.69546,2021,8,Jour,63.0,40.0,Rural
+51.55547,-1.81957,2021,17,Jour,57.0,40.0,Rural
+51.66129,-3.80138,2022,15,Jour,75.0,30.0,Urbain
+54.56428,-1.22968,2023,16,Nuit – éclairage allumé,30.0,30.0,Urbain
+55.69204,-4.07724,2023,10,Jour,28.0,60.0,Rural
+57.26789,-2.19207,2023,0,Nuit – éclairage allumé,28.0,30.0,Rural
+51.57592,0.07024,2024,16,Nuit – éclairage allumé,60.0,40.0,Urbain
+53.44344,-2.9281,2024,18,Nuit – éclairage allumé,0.0,30.0,Urbain
+53.41091,-2.15887,2024,10,Jour,76.0,30.0,Urbain
+51.28376,0.58251,2024,13,Jour,68.0,60.0,Rural
+50.8453,0.39868,2024,20,Nuit – sans éclairage,82.0,60.0,Rural
+51.59404,-0.26288,2025,0,Nuit – éclairage allumé,40.0,20.0,Urbain
+52.93766,-1.23468,2025,22,Nuit – éclairage allumé,71.0,40.0,Urbain
+50.79211,-1.1319,2025,17,Nuit – éclairage allumé,69.0,30.0,Urbain
+51.37372,-2.13718,2025,13,Jour,79.0,30.0,Urbain
+51.46841,-0.36886,2021,13,Jour,81.0,20.0,Urbain
+53.51645,-1.12422,2021,17,Nuit – éclairage allumé,65.0,40.0,Urbain
+50.84344,-1.06757,2021,12,Jour,85.0,30.0,Urbain
+50.72725,-1.18762,2021,10,Jour,77.0,30.0,Urbain
+51.10292,1.21683,2021,17,Nuit – éclairage allumé,79.0,40.0,Rural
+51.48828,0.09439,2022,14,Jour,61.0,20.0,Urbain
+51.50978,-0.05063,2022,11,Jour,32.0,30.0,Urbain
+53.46871,-2.24037,2022,0,Nuit – éclairage allumé,36.0,20.0,Urbain
+53.66728,-1.48703,2022,10,Jour,85.0,30.0,Urbain
+53.78094,-1.55163,2022,20,Jour,1.0,20.0,Urbain
+51.5357,0.73417,2023,16,Nuit – éclairage allumé,78.0,30.0,Urbain
+50.84741,-1.18157,2023,21,Nuit – éclairage allumé,81.0,30.0,Urbain
+51.38447,0.52412,2023,14,Jour,84.0,20.0,Urbain
+51.61406,-0.01733,2024,14,Jour,62.0,20.0,Urbain
+52.49124,-1.91079,2024,15,Jour,60.0,30.0,Urbain
+51.84084,-2.24146,2024,8,Jour,44.0,40.0,Urbain
+51.24582,-2.21822,2024,16,Jour,8.0,30.0,Urbain
+53.8483,-0.42661,2025,7,Jour,81.0,30.0,Urbain
+51.3919,0.56878,2025,12,Jour,89.0,40.0,Urbain
+55.86981,-4.32092,2025,20,Nuit – éclairage allumé,26.0,30.0,Urbain
+53.84977,-2.19584,2021,13,Jour,40.0,30.0,Urbain
+53.5126,-1.14176,2021,19,Nuit – éclairage allumé,42.0,40.0,Urbain
+51.4055,-0.16408,2022,16,Nuit – éclairage allumé,79.0,30.0,Urbain
+51.46094,-0.11686,2022,15,Jour,87.0,20.0,Urbain
+52.14108,-0.46165,2022,8,Jour,57.0,30.0,Urbain
+51.51196,-0.60938,2022,14,Jour,48.0,30.0,Urbain
+50.81517,-0.48722,2022,15,Jour,81.0,30.0,Urbain
+51.61571,-0.08256,2023,9,Jour,32.0,50.0,Urbain
+54.92433,-1.57813,2023,16,Nuit – éclairage allumé,82.0,30.0,Urbain
+52.61278,-1.9813,2023,19,Jour,13.0,20.0,Rural
+53.71833,-2.64247,2024,18,Nuit – éclairage allumé,37.0,30.0,Urbain
+53.37311,-2.31415,2024,17,Nuit – éclairage allumé,40.0,30.0,Urbain
+51.43876,0.13497,2025,23,Nuit – éclairage allumé,70.0,30.0,Urbain
+52.4836,-1.98423,2025,21,Nuit – éclairage allumé,62.0,30.0,Urbain
+52.72777,-2.73451,2025,12,Jour,83.0,30.0,Urbain
+51.80533,0.61787,2025,10,Jour,48.0,60.0,Rural
+51.12088,-0.18856,2025,20,Nuit – éclairage allumé,25.0,30.0,Urbain
+55.56492,-4.41548,2025,17,Jour,14.0,60.0,Rural
+51.46798,-0.11857,2021,23,Nuit – éclairage allumé,25.0,30.0,Urbain
+52.77363,1.50395,2022,16,Jour,20.0,50.0,Rural
+51.1762,-0.9888,2022,23,Nuit – sans éclairage,47.0,60.0,Rural
+51.53872,-2.41184,2023,17,Jour,49.0,30.0,Urbain
+55.9012,-4.40464,2023,11,Nuit – éclairage éteint,82.0,30.0,Urbain
+51.53135,0.04437,2024,5,Nuit – éclairage inconnu,35.0,30.0,Urbain
+53.77066,-1.16318,2024,17,Nuit – éclairage allumé,76.0,30.0,Rural
+52.97343,-1.15493,2024,22,Nuit – éclairage allumé,23.0,30.0,Urbain
+52.57707,-0.2856,2024,7,Nuit – éclairage allumé,26.0,70.0,Urbain
+50.39302,-4.16013,2024,18,Nuit – éclairage allumé,81.0,30.0,Urbain
+51.57364,-0.12701,2025,11,Jour,55.0,20.0,Urbain
+52.95637,-2.04281,2021,18,Jour,64.0,70.0,Rural
+53.22692,-1.42485,2021,14,Jour,60.0,30.0,Urbain
+51.34819,-0.65496,2021,14,Jour,74.0,70.0,Rural
+50.91742,-0.12473,2022,1,Nuit – sans éclairage,22.0,60.0,Rural
+55.8637,-3.95848,2022,20,Jour,80.0,30.0,Urbain
+56.3523,-2.84583,2022,19,Nuit – sans éclairage,42.0,50.0,Rural
+51.30382,-0.14866,2023,11,Jour,90.0,40.0,Rural
+53.6411,-1.84288,2023,17,Jour,7.0,30.0,Urbain
+52.962,-2.19464,2023,15,Jour,21.0,50.0,Rural
+52.95784,-2.02623,2023,20,Nuit – éclairage allumé,62.0,40.0,Rural
+51.54263,-1.90334,2023,12,Jour,69.0,30.0,Urbain
+55.93681,-3.24985,2023,15,Jour,70.0,30.0,Urbain
+51.49117,-0.26806,2024,13,Jour,81.0,20.0,Urbain
+51.53262,0.09088,2024,9,Jour,64.0,30.0,Urbain
+51.54544,0.28334,2024,3,Nuit – sans éclairage,64.0,70.0,Rural
+53.44664,-2.23942,2024,17,Nuit – éclairage allumé,39.0,30.0,Urbain
+53.25808,-2.11204,2024,9,Jour,92.0,40.0,Urbain
+52.45944,-1.96113,2024,11,Jour,95.0,30.0,Urbain
+53.49242,-2.30553,2025,21,Nuit – éclairage allumé,71.0,30.0,Urbain
+53.09561,-1.38812,2025,11,Jour,78.0,30.0,Urbain
+53.31972,-0.99896,2025,7,Nuit – éclairage allumé,42.0,50.0,Rural
+53.24133,-0.45491,2025,23,Nuit – éclairage allumé,36.0,30.0,Rural
+54.94945,-1.59387,2021,22,Nuit – éclairage allumé,55.0,30.0,Urbain
+51.61848,0.04577,2021,19,Nuit – éclairage allumé,19.0,30.0,Urbain
+50.79495,-1.08315,2021,21,Nuit – éclairage allumé,55.0,30.0,Urbain
+50.99762,-3.08426,2021,18,Nuit – sans éclairage,28.0,70.0,Urbain
+52.65407,1.16892,2022,12,Jour,26.0,70.0,Rural
+53.8038,-1.61285,2023,8,Jour,28.0,40.0,Urbain
+53.54502,-1.47292,2023,20,Nuit – éclairage allumé,24.0,30.0,Urbain
+52.6353,-1.15682,2023,2,Nuit – éclairage allumé,42.0,30.0,Urbain
+53.77351,-1.73019,2024,10,Jour,78.0,40.0,Urbain
+53.00087,-0.91954,2024,22,Nuit – sans éclairage,49.0,70.0,Rural
+53.96157,-1.20277,2025,5,Nuit – sans éclairage,54.0,60.0,Rural
+53.77761,-1.76787,2025,23,Nuit – éclairage allumé,68.0,30.0,Urbain
+52.41079,-0.74793,2025,8,Jour,44.0,70.0,Urbain
+51.51508,-0.06995,2021,19,Nuit – éclairage allumé,85.0,30.0,Urbain
+53.1451,-1.27301,2021,6,Nuit – éclairage inconnu,65.0,30.0,Urbain
+52.18385,0.13082,2021,18,Nuit – éclairage allumé,52.0,30.0,Rural
+50.85398,-2.15371,2021,0,Nuit – éclairage éteint,17.0,60.0,Rural
+51.72367,-3.45413,2021,22,Nuit – sans éclairage,43.0,60.0,Rural
+53.26482,-0.50542,2022,12,Jour,73.0,60.0,Rural
+52.34543,-0.34835,2022,1,Nuit – sans éclairage,31.0,70.0,Rural
+53.16813,-3.12643,2022,5,Nuit – sans éclairage,31.0,60.0,Rural
+51.59869,0.02064,2023,16,Jour,66.0,30.0,Urbain
+52.66951,-1.78531,2023,22,Nuit – sans éclairage,16.0,60.0,Rural
+50.59705,-2.47771,2023,12,Jour,94.0,30.0,Urbain
+55.9872,-2.53067,2023,2,Nuit – sans éclairage,45.0,70.0,Rural
+51.47936,-0.11174,2024,18,Nuit – éclairage allumé,55.0,20.0,Urbain
+52.68096,-1.12554,2024,19,Jour,65.0,40.0,Urbain
+55.8556,-4.41614,2024,15,Jour,85.0,30.0,Urbain
+52.12807,-0.29627,2025,7,Jour,92.0,30.0,Urbain
+51.75842,-0.59427,2025,5,Nuit – sans éclairage,27.0,70.0,Rural
+53.82226,-3.01732,2022,11,Jour,48.0,30.0,Urbain
+53.47109,-1.35893,2022,13,Jour,43.0,40.0,Urbain
+53.41465,-2.53991,2023,21,Nuit – éclairage allumé,16.0,70.0,Rural
+57.09168,-2.12459,2023,1,Nuit – sans éclairage,41.0,70.0,Rural
+53.49249,-1.28805,2024,18,Nuit – éclairage allumé,75.0,40.0,Urbain
+53.08032,-0.81232,2024,13,Jour,61.0,30.0,Urbain
+50.65608,-1.15028,2024,17,Nuit – éclairage allumé,48.0,30.0,Urbain
+51.60035,0.21743,2025,19,Nuit – éclairage allumé,41.0,30.0,Urbain
+53.51479,-2.09654,2025,14,Jour,70.0,30.0,Rural
+54.21099,-0.291,2025,9,Jour,84.0,30.0,Rural
+52.48791,-1.48461,2025,1,Nuit – sans éclairage,54.0,60.0,Rural
+50.8569,-3.39286,2021,10,Jour,87.0,30.0,Rural
+51.53797,-1.78471,2021,5,Nuit – sans éclairage,19.0,70.0,Rural
+52.46335,-2.7379,2022,3,Nuit – sans éclairage,26.0,60.0,Rural
+51.7347,-4.24065,2022,10,Jour,61.0,50.0,Rural
+51.61191,-0.0434,2023,14,Jour,63.0,40.0,Urbain
+51.41758,-0.25046,2023,3,Nuit – éclairage inconnu,19.0,50.0,Urbain
+51.69311,-0.32246,2023,13,Jour,87.0,30.0,Rural
+51.73331,-3.36363,2023,22,Nuit – sans éclairage,18.0,70.0,Rural
+51.49749,-0.28207,2024,2,Nuit – éclairage allumé,39.0,40.0,Urbain
+53.53347,-1.14503,2024,15,Jour,80.0,30.0,Urbain
+52.51934,-1.46701,2024,13,Jour,68.0,40.0,Urbain
+52.56723,-0.27592,2024,19,Nuit – sans éclairage,36.0,70.0,Rural
+51.39752,0.17488,2024,9,Jour,57.0,30.0,Urbain
+51.06273,-1.79439,2024,5,Nuit – éclairage allumé,71.0,30.0,Urbain
+56.13382,-3.20447,2024,11,Jour,57.0,40.0,Urbain
+52.45045,-1.8191,2025,18,Jour,39.0,30.0,Urbain
+52.56232,-1.82609,2025,23,Nuit – éclairage allumé,21.0,30.0,Urbain
+53.45658,-2.10198,2021,7,Nuit – sans éclairage,47.0,70.0,Urbain
+53.04758,-2.258,2021,13,Jour,69.0,30.0,Urbain
+52.19695,-2.22314,2021,22,Nuit – éclairage allumé,51.0,30.0,Urbain
+51.31499,-0.81682,2021,17,Nuit – sans éclairage,39.0,40.0,Rural
+56.12951,-3.3672,2021,18,Nuit – sans éclairage,41.0,60.0,Rural
+53.4548,-2.02909,2022,22,Nuit – sans éclairage,34.0,70.0,Rural
+53.843,-1.95954,2022,22,Nuit – éclairage allumé,61.0,30.0,Urbain
+51.11585,-0.13502,2022,20,Nuit – sans éclairage,55.0,40.0,Urbain
+51.74659,-3.38144,2022,22,Nuit – éclairage allumé,82.0,20.0,Urbain
+55.96436,-3.17052,2022,2,Nuit – éclairage allumé,20.0,20.0,Urbain
+53.47586,-2.39907,2023,0,Nuit – sans éclairage,34.0,70.0,Rural
+50.79394,-3.21037,2023,6,Nuit – sans éclairage,49.0,70.0,Rural
+53.56904,-0.08684,2024,19,Nuit – éclairage allumé,44.0,20.0,Urbain
+52.37487,-0.68485,2024,11,Jour,52.0,70.0,Rural
+51.94036,-4.30604,2024,19,Nuit – éclairage allumé,38.0,20.0,Rural
+52.40956,-1.87474,2025,19,Nuit – éclairage allumé,79.0,30.0,Urbain
+51.26426,-0.78,2025,6,Nuit – sans éclairage,77.0,60.0,Rural
+54.9729,-1.75905,2021,17,Nuit – éclairage allumé,91.0,30.0,Urbain
+53.31293,-1.35015,2021,15,Jour,94.0,30.0,Rural
+51.5863,-3.20787,2021,12,Jour,84.0,30.0,Urbain
+53.50556,-2.52397,2022,1,Nuit – éclairage allumé,51.0,30.0,Urbain
+54.52886,-1.56588,2022,10,Jour,49.0,30.0,Urbain
+53.43038,-1.0206,2022,0,Nuit – éclairage allumé,30.0,30.0,Rural
+50.92756,-1.33604,2022,22,Nuit – éclairage allumé,53.0,30.0,Urbain
+50.79221,0.05072,2022,20,Nuit – éclairage allumé,84.0,30.0,Urbain
+51.72656,-0.41274,2023,0,Nuit – sans éclairage,70.0,40.0,Urbain
+56.69517,-3.00166,2023,8,Nuit – sans éclairage,38.0,60.0,Rural
+54.56549,-1.14709,2024,7,Nuit – éclairage allumé,76.0,30.0,Urbain
+50.89837,-1.37573,2024,19,Nuit – éclairage allumé,51.0,30.0,Urbain
+55.68812,-2.52696,2024,8,Jour,11.0,60.0,Rural
+52.58135,-1.87538,2025,18,Jour,49.0,30.0,Urbain
+52.5017,-1.92631,2025,11,Jour,54.0,30.0,Urbain
+51.36245,1.02821,2025,20,Nuit – éclairage allumé,2.0,30.0,Urbain
+52.26889,-2.08003,2021,8,Jour,83.0,60.0,Rural
+52.89282,-1.44001,2021,20,Jour,17.0,40.0,Urbain
+52.59163,-0.72142,2021,6,Nuit – éclairage inconnu,55.0,30.0,Rural
+51.48703,-0.5245,2021,19,Nuit – éclairage allumé,38.0,60.0,Urbain
+51.33762,-0.25871,2021,7,Jour,17.0,30.0,Urbain
+50.94036,-2.92549,2021,23,Nuit – sans éclairage,31.0,60.0,Rural
+50.75277,-1.94186,2021,21,Nuit – éclairage allumé,23.0,50.0,Rural
+55.06983,-3.59826,2021,18,Jour,2.0,30.0,Urbain
+52.7153,-0.2277,2022,11,Jour,54.0,50.0,Rural
+52.62128,0.0014,2022,23,Nuit – sans éclairage,34.0,60.0,Rural
+51.86967,0.98059,2022,2,Nuit – sans éclairage,18.0,60.0,Rural
+51.86319,0.55485,2022,20,Nuit – sans éclairage,35.0,70.0,Rural
+51.33231,1.41879,2022,21,Nuit – éclairage allumé,81.0,30.0,Urbain
+51.57341,-0.29445,2023,11,Jour,79.0,20.0,Urbain
+53.00594,-2.21014,2023,9,Jour,59.0,30.0,Urbain
+52.19421,-1.59557,2023,21,Nuit – éclairage allumé,20.0,30.0,Rural
+53.13933,0.30438,2023,8,Jour,45.0,60.0,Rural
+56.11369,-3.34504,2023,20,Nuit – éclairage allumé,46.0,30.0,Urbain
+51.43652,0.15684,2024,23,Nuit – éclairage allumé,60.0,30.0,Urbain
+53.33443,-2.57249,2024,20,Nuit – éclairage allumé,60.0,70.0,Rural
+53.78101,-1.54711,2024,9,Jour,80.0,30.0,Urbain
+57.40296,-1.99338,2024,14,Jour,45.0,60.0,Rural
+51.50039,-0.09914,2025,5,Jour,57.0,20.0,Urbain
+53.8598,-2.17031,2025,10,Jour,66.0,30.0,Urbain
+53.47866,-2.04521,2025,10,Jour,80.0,30.0,Rural
+51.4665,-0.42242,2021,15,Jour,27.0,40.0,Urbain
+53.61238,-2.29318,2021,21,Nuit – éclairage allumé,34.0,30.0,Urbain
+53.79652,-1.53404,2021,17,Nuit – éclairage allumé,58.0,30.0,Urbain
+55.88649,-4.32558,2021,0,Nuit – éclairage allumé,18.0,30.0,Urbain
+53.45728,-2.91402,2022,19,Jour,13.0,40.0,Urbain
+53.53157,-2.40046,2022,14,Jour,74.0,30.0,Urbain
+53.85291,-1.37876,2022,21,Nuit – éclairage inconnu,46.0,40.0,Rural
+51.64094,-0.31958,2022,12,Jour,48.0,70.0,Rural
+51.47429,-0.12253,2024,12,Jour,25.0,20.0,Urbain
+51.32637,0.53814,2024,19,Nuit – éclairage allumé,42.0,50.0,Rural
+52.97769,-2.22774,2025,21,Nuit – éclairage allumé,58.0,70.0,Rural
+52.47096,-1.56206,2025,20,Nuit – sans éclairage,40.0,70.0,Rural
+52.98406,-1.19765,2025,14,Jour,86.0,30.0,Urbain
+53.53854,-2.29056,2021,11,Jour,45.0,70.0,Urbain
+50.88284,0.61891,2021,17,Nuit – éclairage allumé,40.0,40.0,Urbain
+51.53536,-3.58068,2021,5,Nuit – éclairage allumé,48.0,50.0,Rural
+56.0459,-3.41656,2021,1,Nuit – sans éclairage,55.0,70.0,Urbain
+53.81082,-3.03689,2022,18,Nuit – éclairage allumé,72.0,30.0,Urbain
+54.5636,-0.97888,2022,14,Jour,4.0,30.0,Rural
+50.724,-3.53118,2022,13,Jour,86.0,20.0,Urbain
+52.66951,-1.78531,2023,22,Nuit – sans éclairage,16.0,60.0,Rural
+53.09354,-0.78644,2023,21,Nuit – sans éclairage,29.0,70.0,Urbain
+52.64068,1.28815,2023,17,Nuit – éclairage allumé,71.0,30.0,Urbain
+51.38852,-1.32002,2023,19,Jour,30.0,50.0,Urbain
+55.78489,-4.0491,2023,8,Jour,75.0,30.0,Rural
+52.46533,-1.88585,2024,21,Nuit – éclairage allumé,3.0,20.0,Urbain
+50.96099,-2.72549,2024,21,Nuit – sans éclairage,35.0,60.0,Rural
+51.57923,-0.37157,2025,13,Jour,79.0,30.0,Urbain
+53.44195,-2.94159,2025,13,Jour,77.0,20.0,Urbain
+51.07121,1.08778,2025,14,Jour,86.0,30.0,Urbain
