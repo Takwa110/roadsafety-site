@@ -5,7 +5,18 @@
 {% block entete %}
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="{% static 'hotspots/hotspots.css' %}">
-<link rel="stylesheet" href="{% static 'police/police.css' %}">
+<link rel="stylesheet" href="{% static 'police/police.css' %}?v=2">
+<style>
+  /* Profils à gauche, carte à droite qui reste visible pendant qu'on clique (mis ici pour éviter le cache du navigateur) */
+  .profils-et-carte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; }
+  .profils-et-carte .cartes-profils { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .carte-collante { position: sticky; top: 180px; }
+  .carte-collante .carte { height: 520px; }
+  @media (max-width: 1000px) {
+    .profils-et-carte { grid-template-columns: 1fr; }
+    .carte-collante { position: static; }
+  }
+</style>
 {% endblock %}
 
 {% block contenu %}{% localize off %}
@@ -49,6 +60,7 @@
         {{ d.acp.cumul }} % de la variance), avant un K-means. Tous les profils ont presque le même centre géographique :
         la géographie ne sépare pas les groupes.</p>
 
+      <div class="profils-et-carte">
       <div class="cartes-profils" role="group" aria-label="Choisir un profil à afficher sur la carte">
         {% for p in d.profils %}
         <button type="button" class="profil" data-cluster="{{ p.id }}" data-num="{{ p.num }}" aria-pressed="false">
@@ -61,9 +73,10 @@
         {% endfor %}
       </div>
 
-      <div class="plaque-blanche carte-cadre" style="margin-top: 18px">
+      <div class="plaque-blanche carte-cadre carte-collante">
         <div id="carte-profils" class="carte" role="img" aria-label="Carte des collisions colorées par profil"></div>
         <p class="note" id="legende-profils">Cliquez sur un profil pour le faire ressortir sur la carte (échantillon de {{ d.points|length }} collisions).</p>
+      </div>
       </div>
 
       <div class="deux" style="margin-top: 24px">
@@ -212,5 +225,5 @@
 {% block scripts %}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="{% static 'police/police.js' %}"></script>
+<script src="{% static 'police/police.js' %}?v=2"></script>
 {% endblock %}

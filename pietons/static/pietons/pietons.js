@@ -198,6 +198,7 @@
         document.getElementById("legende-nuage").textContent = actif
           ? "Profil " + k + " (" + d.noms_profils[k] + ") en couleur, les autres en gris."
           : "Échantillon de 3 000 piétons, coloré par profil.";
+        if (actif && window.amenerEnVue) window.amenerEnVue(document.getElementById("g-nuage"));
       });
     });
 

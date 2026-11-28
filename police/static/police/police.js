@@ -39,7 +39,16 @@
         "Profil " + (bouton ? bouton.dataset.num : k) + " en rouge (" + n + " collisions de l'échantillon) ; les autres en gris. "
         + "Les points rouges couvrent tout le pays : le profil dépend du moment et de la météo, pas du lieu.";
     }
-    boutons.forEach(function (b) { b.addEventListener("click", function () { choisir(Number(b.dataset.cluster)); }); });
+    boutons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        choisir(Number(b.dataset.cluster));
+        var el = document.getElementById("carte-profils"), r = el.getBoundingClientRect();
+        var entete = document.querySelector(".entete"), haut = entete ? entete.getBoundingClientRect().bottom : 0;
+        if (r.top < haut || r.bottom > window.innerHeight) {      // carte hors de l'écran (petit écran) : on y va
+          window.scrollTo({ top: window.scrollY + r.top - haut - 16, behavior: "smooth" });
+        }
+      });
+    });
     if (boutons.length) choisir(Number(boutons[0].dataset.cluster));
   }
 

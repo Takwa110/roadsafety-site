@@ -32,3 +32,13 @@
   .simu-police, .grille-simu { grid-template-columns: 1fr; }
   .resultat-police { position: static; }
 }
+
+/* profils à gauche, carte à droite qui reste visible pendant qu'on clique */
+.profils-et-carte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; }
+.profils-et-carte .cartes-profils { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.carte-collante { position: sticky; top: 180px; }
+.carte-collante .carte { height: 520px; }
+@media (max-width: 1000px) {
+  .profils-et-carte { grid-template-columns: 1fr; }
+  .carte-collante { position: static; }
+}

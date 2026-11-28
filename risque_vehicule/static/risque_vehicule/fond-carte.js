@@ -69,6 +69,19 @@
     }, 6000);
   };
 
+  /* Fait défiler la page jusqu'à un élément (carte, graphique) s'il n'est pas entièrement visible :
+     utile quand un clic plus haut dans la page change ce qu'il affiche. */
+  window.amenerEnVue = function (el) {
+    if (!el) return;
+    var r = el.getBoundingClientRect(), entete0 = document.querySelector(".entete");
+    var haut = entete0 ? entete0.getBoundingClientRect().bottom : 0;
+    if (r.top >= haut && r.bottom <= window.innerHeight) return;           // déjà entièrement visible
+    var doux = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    var entete = document.querySelector(".entete");
+    var marge = (entete ? entete.getBoundingClientRect().height : 0) + 16;   // sous l'en-tête fixe
+    window.scrollTo({ top: window.scrollY + r.top - marge, behavior: doux ? "smooth" : "auto" });
+  };
+
   window.addEventListener("load", function () {
     if (typeof L !== "undefined") return;
     document.querySelectorAll(".carte").forEach(function (c) {
